@@ -1,0 +1,11 @@
+PS1 target {'g': 16.952, 'r': 16.286, 'i': 15.999, 'z': 15.884} sep 0.05"; neighbours <45": [{'sep_arcsec': 14.1, 'g': 18.36, 'r': 17.74}, {'sep_arcsec': 20.3, 'g': nan, 'r': 19.23}, {'sep_arcsec': 22.0, 'g': 16.15, 'r': 15.73}, {'sep_arcsec': 27.4, 'g': 18.89, 'r': 18.44}, {'sep_arcsec': 34.0, 'g': 18.31, 'r': 17.88}, {'sep_arcsec': 37.2, 'g': 20.69, 'r': 19.46}, {'sep_arcsec': 41.4, 'g': 18.98, 'r': 18.53}]
+POSS-I O           1954-06-30 plate A3VD  g: plate 16.82 vs PS1 16.95 -> dmag +0.135 +/- 0.212 (64 comps, LOO range -0.53..+0.32); 6": +0.105 +/- 0.147; peak/max 0.83; pix 1.01"
+   control: 25 stars, dmag median +0.167, sd 0.175, range -0.42..+0.32
+POSS-I E           1954-06-30 plate A2MC  r: plate 16.30 vs PS1 16.29 -> dmag -0.012 +/- 0.161 (67 comps, LOO range -0.44..+0.25); 6": -0.013 +/- 0.111; peak/max 0.95; pix 1.01"
+   control: 25 stars, dmag median +0.127, sd 0.149, range -0.38..+0.24
+SERC-J             1977-07-21 plate 04NW  g: plate 16.88 vs PS1 16.95 -> dmag +0.076 +/- 0.088 (61 comps, LOO range -0.21..+0.19); 6": +0.036 +/- 0.092; peak/max 0.77; pix 1.70"
+   control: 25 stars, dmag median +0.025, sd 0.094, range -0.21..+0.19
+SERC-ER (AAO-SES)  1992-06-05 plate A0I4  r: plate 16.17 vs PS1 16.29 -> dmag +0.114 +/- 0.102 (67 comps, LOO range -0.24..+0.27); 6": +0.109 +/- 0.080; peak/max 0.92; pix 1.02"
+   control: 25 stars, dmag median +0.067, sd 0.054, range -0.01..+0.27
+SERC-I             1994-08-12 plate A37B  i: plate 15.94 vs PS1 16.00 -> dmag +0.060 +/- 0.094 (67 comps, LOO range -0.25..+0.14); 6": +0.056 +/- 0.080; peak/max 0.55; pix 1.01"
+   control: 25 stars, dmag median +0.080, sd 0.063, range -0.02..+0.33

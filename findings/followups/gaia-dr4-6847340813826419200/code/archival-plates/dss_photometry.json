@@ -1,0 +1,288 @@
+{
+ "target_ps1": {
+  "g": 16.952,
+  "r": 16.286,
+  "i": 15.999,
+  "z": 15.884
+ },
+ "target_ps1_sep_arcsec": 0.05,
+ "ps1_neighbours_within_45arcsec": [
+  {
+   "sep_arcsec": 14.1,
+   "g": 18.36,
+   "r": 17.74
+  },
+  {
+   "sep_arcsec": 20.3,
+   "g": NaN,
+   "r": 19.23
+  },
+  {
+   "sep_arcsec": 22.0,
+   "g": 16.15,
+   "r": 15.73
+  },
+  {
+   "sep_arcsec": 27.4,
+   "g": 18.89,
+   "r": 18.44
+  },
+  {
+   "sep_arcsec": 34.0,
+   "g": 18.31,
+   "r": 17.88
+  },
+  {
+   "sep_arcsec": 37.2,
+   "g": 20.69,
+   "r": 19.46
+  },
+  {
+   "sep_arcsec": 41.4,
+   "g": 18.98,
+   "r": 18.53
+  }
+ ],
+ "plates": {
+  "poss1_blue": {
+   "series": "POSS-I O",
+   "plate": "A3VD",
+   "date_obs": "1954-06-30T08:97:00",
+   "mjd_mid": 34923.3779,
+   "year": 1954.4942,
+   "emulsion": "103aO",
+   "filter": "",
+   "exposure_min": 12.0,
+   "ps1_band": "g",
+   "colour": "g-r",
+   "ps1_target_mag": 16.952,
+   "pixel_arcsec": 1.01,
+   "peak_over_plate_max": 0.827,
+   "aperture_4arcsec": {
+    "plate_mag": 16.817,
+    "dmag": 0.135,
+    "dmag_err": 0.212,
+    "dmag_err_nmad": 0.2,
+    "n_comp": 64,
+    "slope": 1.831,
+    "colour_coef": -0.726,
+    "loo_min": -0.527,
+    "loo_max": 0.317,
+    "frac_comp_fainter_than_target": 0.734
+   },
+   "aperture_6arcsec": {
+    "plate_mag": 16.847,
+    "dmag": 0.105,
+    "dmag_err": 0.147,
+    "dmag_err_nmad": 0.149,
+    "n_comp": 61,
+    "slope": 1.846,
+    "colour_coef": -0.968,
+    "loo_min": -0.348,
+    "loo_max": 0.338,
+    "frac_comp_fainter_than_target": 0.77
+   },
+   "control_4arcsec": {
+    "n": 25,
+    "median": 0.167,
+    "sd": 0.175,
+    "min": -0.425,
+    "max": 0.317,
+    "n_fainter_than_minus_0p5": 0
+   },
+   "target_minus_control_median": -0.032
+  },
+  "poss1_red": {
+   "series": "POSS-I E",
+   "plate": "A2MC",
+   "date_obs": "1954-06-30T09:23:00",
+   "mjd_mid": 34923.4019,
+   "year": 1954.4943,
+   "emulsion": "103aE",
+   "filter": "plexi",
+   "exposure_min": 50.0,
+   "ps1_band": "r",
+   "colour": "r-i",
+   "ps1_target_mag": 16.286,
+   "pixel_arcsec": 1.01,
+   "peak_over_plate_max": 0.954,
+   "aperture_4arcsec": {
+    "plate_mag": 16.297,
+    "dmag": -0.012,
+    "dmag_err": 0.161,
+    "dmag_err_nmad": 0.18,
+    "n_comp": 67,
+    "slope": 2.229,
+    "colour_coef": 0.155,
+    "loo_min": -0.437,
+    "loo_max": 0.247,
+    "frac_comp_fainter_than_target": 0.388
+   },
+   "aperture_6arcsec": {
+    "plate_mag": 16.299,
+    "dmag": -0.013,
+    "dmag_err": 0.111,
+    "dmag_err_nmad": 0.095,
+    "n_comp": 67,
+    "slope": 2.018,
+    "colour_coef": 0.39,
+    "loo_min": -0.258,
+    "loo_max": 0.245,
+    "frac_comp_fainter_than_target": 0.388
+   },
+   "control_4arcsec": {
+    "n": 25,
+    "median": 0.127,
+    "sd": 0.149,
+    "min": -0.383,
+    "max": 0.236,
+    "n_fainter_than_minus_0p5": 0
+   },
+   "target_minus_control_median": -0.139
+  },
+  "poss2ukstu_blue": {
+   "series": "SERC-J",
+   "plate": "04NW",
+   "date_obs": "1977-07-21T14:08",
+   "mjd_mid": 43345.5889,
+   "year": 1977.5523,
+   "emulsion": "IIIaJ",
+   "filter": "GG395",
+   "exposure_min": 75.0,
+   "ps1_band": "g",
+   "colour": "g-r",
+   "ps1_target_mag": 16.952,
+   "pixel_arcsec": 1.7,
+   "peak_over_plate_max": 0.772,
+   "aperture_4arcsec": {
+    "plate_mag": 16.876,
+    "dmag": 0.076,
+    "dmag_err": 0.088,
+    "dmag_err_nmad": 0.087,
+    "n_comp": 61,
+    "slope": 2.387,
+    "colour_coef": -0.435,
+    "loo_min": -0.207,
+    "loo_max": 0.191,
+    "frac_comp_fainter_than_target": 0.803
+   },
+   "aperture_6arcsec": {
+    "plate_mag": 16.916,
+    "dmag": 0.036,
+    "dmag_err": 0.092,
+    "dmag_err_nmad": 0.083,
+    "n_comp": 63,
+    "slope": 2.019,
+    "colour_coef": -0.36,
+    "loo_min": -0.219,
+    "loo_max": 0.171,
+    "frac_comp_fainter_than_target": 0.714
+   },
+   "control_4arcsec": {
+    "n": 25,
+    "median": 0.025,
+    "sd": 0.094,
+    "min": -0.207,
+    "max": 0.191,
+    "n_fainter_than_minus_0p5": 0
+   },
+   "target_minus_control_median": 0.051
+  },
+  "poss2ukstu_red": {
+   "series": "SERC-ER (AAO-SES)",
+   "plate": "A0I4",
+   "date_obs": "1992-06-05T15:57:00",
+   "mjd_mid": 48778.6646,
+   "year": 1992.428,
+   "emulsion": "IIIaF",
+   "filter": "RG610",
+   "exposure_min": 60.0,
+   "ps1_band": "r",
+   "colour": "r-i",
+   "ps1_target_mag": 16.286,
+   "pixel_arcsec": 1.02,
+   "peak_over_plate_max": 0.918,
+   "aperture_4arcsec": {
+    "plate_mag": 16.171,
+    "dmag": 0.114,
+    "dmag_err": 0.102,
+    "dmag_err_nmad": 0.094,
+    "n_comp": 67,
+    "slope": 1.91,
+    "colour_coef": 0.198,
+    "loo_min": -0.236,
+    "loo_max": 0.269,
+    "frac_comp_fainter_than_target": 0.925
+   },
+   "aperture_6arcsec": {
+    "plate_mag": 16.177,
+    "dmag": 0.109,
+    "dmag_err": 0.08,
+    "dmag_err_nmad": 0.092,
+    "n_comp": 67,
+    "slope": 1.716,
+    "colour_coef": 0.171,
+    "loo_min": -0.193,
+    "loo_max": 0.255,
+    "frac_comp_fainter_than_target": 0.955
+   },
+   "control_4arcsec": {
+    "n": 25,
+    "median": 0.067,
+    "sd": 0.054,
+    "min": -0.005,
+    "max": 0.269,
+    "n_fainter_than_minus_0p5": 0
+   },
+   "target_minus_control_median": 0.047
+  },
+  "poss2ukstu_ir": {
+   "series": "SERC-I",
+   "plate": "A37B",
+   "date_obs": "1994-08-12T13:45:00",
+   "mjd_mid": 49576.5729,
+   "year": 1994.6125,
+   "emulsion": "IVN",
+   "filter": "RG715",
+   "exposure_min": 90.0,
+   "ps1_band": "i",
+   "colour": "i-z",
+   "ps1_target_mag": 15.999,
+   "pixel_arcsec": 1.009,
+   "peak_over_plate_max": 0.554,
+   "aperture_4arcsec": {
+    "plate_mag": 15.939,
+    "dmag": 0.06,
+    "dmag_err": 0.094,
+    "dmag_err_nmad": 0.098,
+    "n_comp": 67,
+    "slope": 1.351,
+    "colour_coef": 0.457,
+    "loo_min": -0.254,
+    "loo_max": 0.135,
+    "frac_comp_fainter_than_target": 0.672
+   },
+   "aperture_6arcsec": {
+    "plate_mag": 15.944,
+    "dmag": 0.056,
+    "dmag_err": 0.08,
+    "dmag_err_nmad": 0.086,
+    "n_comp": 67,
+    "slope": 1.292,
+    "colour_coef": 0.65,
+    "loo_min": -0.228,
+    "loo_max": 0.151,
+    "frac_comp_fainter_than_target": 0.731
+   },
+   "control_4arcsec": {
+    "n": 25,
+    "median": 0.08,
+    "sd": 0.063,
+    "min": -0.018,
+    "max": 0.329,
+    "n_fainter_than_minus_0p5": 0
+   },
+   "target_minus_control_median": -0.02
+  }
+ }
+}

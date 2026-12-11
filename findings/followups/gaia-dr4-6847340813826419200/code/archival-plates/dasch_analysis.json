@@ -1,0 +1,356 @@
+{
+ "dasch_reference_mag": 17.27,
+ "n_plates": 1942,
+ "n_detections": 15,
+ "year_range": [
+  1889.5,
+  1989.7
+ ],
+ "limiting_mag_local_percentiles_10_50_90_99": [
+  11.8,
+  13.17,
+  16.02,
+  17.25
+ ],
+ "n_limit_fainter_than_15.0": 353,
+ "n_limit_fainter_than_16.0": 195,
+ "n_limit_fainter_than_16.77": 90,
+ "n_limit_fainter_than_17.0": 59,
+ "n_limit_fainter_than_17.27": 12,
+ "n_limit_fainter_than_17.57": 0,
+ "deep_plates": [
+  {
+   "series": "mf",
+   "platenum": 21208,
+   "year": 1935.821,
+   "limit": 17.31,
+   "mag": null,
+   "aflags": null
+  },
+  {
+   "series": "mf",
+   "platenum": 21613,
+   "year": 1936.295,
+   "limit": 17.29,
+   "mag": null,
+   "aflags": null
+  },
+  {
+   "series": "mf",
+   "platenum": 22028,
+   "year": 1936.538,
+   "limit": 17.27,
+   "mag": 16.84,
+   "aflags": 532480
+  },
+  {
+   "series": "mf",
+   "platenum": 22031,
+   "year": 1936.538,
+   "limit": 17.38,
+   "mag": null,
+   "aflags": null
+  },
+  {
+   "series": "mf",
+   "platenum": 22525,
+   "year": 1936.765,
+   "limit": 17.27,
+   "mag": null,
+   "aflags": null
+  },
+  {
+   "series": "mf",
+   "platenum": 23289,
+   "year": 1937.433,
+   "limit": 17.3,
+   "mag": null,
+   "aflags": null
+  },
+  {
+   "series": "mf",
+   "platenum": 25137,
+   "year": 1938.556,
+   "limit": 17.31,
+   "mag": null,
+   "aflags": null
+  },
+  {
+   "series": "mf",
+   "platenum": 25553,
+   "year": 1938.709,
+   "limit": 17.4,
+   "mag": null,
+   "aflags": null
+  },
+  {
+   "series": "mf",
+   "platenum": 25567,
+   "year": 1938.715,
+   "limit": 17.32,
+   "mag": null,
+   "aflags": null
+  },
+  {
+   "series": "mf",
+   "platenum": 25578,
+   "year": 1938.718,
+   "limit": 17.38,
+   "mag": null,
+   "aflags": null
+  },
+  {
+   "series": "rb",
+   "platenum": 10874,
+   "year": 1941.496,
+   "limit": 17.45,
+   "mag": 14.71,
+   "aflags": 302514176
+  },
+  {
+   "series": "mf",
+   "platenum": 38551,
+   "year": 1949.545,
+   "limit": 17.37,
+   "mag": null,
+   "aflags": null
+  }
+ ],
+ "detections": [
+  {
+   "series": "am",
+   "platenum": 1415,
+   "year": 1902.502,
+   "mag": 12.76,
+   "rms": NaN,
+   "limit": 12.85,
+   "aflags": 35139584,
+   "bflags": 1382940675
+  },
+  {
+   "series": "b",
+   "platenum": 32299,
+   "year": 1903.551,
+   "mag": 14.52,
+   "rms": NaN,
+   "limit": 14.78,
+   "aflags": 277356672,
+   "bflags": 1382678531
+  },
+  {
+   "series": "am",
+   "platenum": 5635,
+   "year": 1908.514,
+   "mag": 12.39,
+   "rms": NaN,
+   "limit": 12.41,
+   "aflags": 8927360,
+   "bflags": 1382940675
+  },
+  {
+   "series": "am",
+   "platenum": 11105,
+   "year": 1915.688,
+   "mag": 11.2,
+   "rms": NaN,
+   "limit": 11.48,
+   "aflags": 42481664,
+   "bflags": 1382940672
+  },
+  {
+   "series": "b",
+   "platenum": 48324,
+   "year": 1916.721,
+   "mag": 12.38,
+   "rms": NaN,
+   "limit": 12.49,
+   "aflags": 310950016,
+   "bflags": 1382678528
+  },
+  {
+   "series": "mf",
+   "platenum": 21216,
+   "year": 1935.824,
+   "mag": 16.28,
+   "rms": NaN,
+   "limit": 16.73,
+   "aflags": 8921088,
+   "bflags": 1382940674
+  },
+  {
+   "series": "mf",
+   "platenum": 22028,
+   "year": 1936.538,
+   "mag": 16.84,
+   "rms": NaN,
+   "limit": 17.27,
+   "aflags": 532480,
+   "bflags": 1382940675
+  },
+  {
+   "series": "mf",
+   "platenum": 22147,
+   "year": 1936.606,
+   "mag": 17.07,
+   "rms": NaN,
+   "limit": 17.07,
+   "aflags": 532480,
+   "bflags": 1382940675
+  },
+  {
+   "series": "mf",
+   "platenum": 24964,
+   "year": 1938.477,
+   "mag": 17.1,
+   "rms": NaN,
+   "limit": 17.24,
+   "aflags": 8921088,
+   "bflags": 1382940675
+  },
+  {
+   "series": "a",
+   "platenum": 22039,
+   "year": 1940.565,
+   "mag": 16.59,
+   "rms": NaN,
+   "limit": 16.69,
+   "aflags": 277389312,
+   "bflags": 1114243072
+  },
+  {
+   "series": "rb",
+   "platenum": 10874,
+   "year": 1941.496,
+   "mag": 14.71,
+   "rms": NaN,
+   "limit": 17.45,
+   "aflags": 302514176,
+   "bflags": 1382940672
+  },
+  {
+   "series": "rb",
+   "platenum": 14454,
+   "year": 1946.438,
+   "mag": 15.28,
+   "rms": NaN,
+   "limit": 16.67,
+   "aflags": 268959744,
+   "bflags": 1382940674
+  },
+  {
+   "series": "ai",
+   "platenum": 40562,
+   "year": 1946.805,
+   "mag": 10.75,
+   "rms": 0.14,
+   "limit": 11.33,
+   "aflags": 1343782912,
+   "bflags": 1114245120
+  },
+  {
+   "series": "rb",
+   "platenum": 15960,
+   "year": 1948.756,
+   "mag": 15.19,
+   "rms": NaN,
+   "limit": 16.98,
+   "aflags": 311955456,
+   "bflags": 1382940674
+  },
+  {
+   "series": "rb",
+   "platenum": 16880,
+   "year": 1951.446,
+   "mag": 16.87,
+   "rms": NaN,
+   "limit": 17.1,
+   "aflags": 277360640,
+   "bflags": 1382940675
+  }
+ ],
+ "comparison_stars": [
+  {
+   "name": "APASS_J201845.0-260805",
+   "refmag": 17.01,
+   "n": 1948,
+   "n_det": 46,
+   "n_limit_fainter_than_ref": 61,
+   "n_det_on_those": 25,
+   "n_det_brighter_by_1mag": 15,
+   "n_limit_within_0p5_of_ref": 133,
+   "n_det_within_0p75_of_ref": 30,
+   "median_det_minus_ref": -0.24
+  },
+  {
+   "name": "APASS_J201845.4-260917",
+   "refmag": 16.92,
+   "n": 1942,
+   "n_det": 52,
+   "n_limit_fainter_than_ref": 62,
+   "n_det_on_those": 36,
+   "n_det_brighter_by_1mag": 8,
+   "n_limit_within_0p5_of_ref": 137,
+   "n_det_within_0p75_of_ref": 43,
+   "median_det_minus_ref": -0.08
+  },
+  {
+   "name": "APASS_J201851.5-261025",
+   "refmag": 17.06,
+   "n": 1940,
+   "n_det": 43,
+   "n_limit_fainter_than_ref": 42,
+   "n_det_on_those": 26,
+   "n_det_brighter_by_1mag": 8,
+   "n_limit_within_0p5_of_ref": 117,
+   "n_det_within_0p75_of_ref": 35,
+   "median_det_minus_ref": -0.16
+  },
+  {
+   "name": "APASS_J201858.3-260939",
+   "refmag": 17.17,
+   "n": 1949,
+   "n_det": 31,
+   "n_limit_fainter_than_ref": 27,
+   "n_det_on_those": 5,
+   "n_det_brighter_by_1mag": 18,
+   "n_limit_within_0p5_of_ref": 103,
+   "n_det_within_0p75_of_ref": 13,
+   "median_det_minus_ref": -2.14
+  },
+  {
+   "name": "S33300204938",
+   "refmag": 17.6,
+   "n": 1943,
+   "n_det": 14,
+   "n_limit_fainter_than_ref": 0,
+   "n_det_on_those": 0,
+   "n_det_brighter_by_1mag": 14,
+   "n_limit_within_0p5_of_ref": 42,
+   "n_det_within_0p75_of_ref": 0,
+   "median_det_minus_ref": -5.17
+  },
+  {
+   "name": "S33300205232",
+   "refmag": 17.77,
+   "n": 1952,
+   "n_det": 19,
+   "n_limit_fainter_than_ref": 0,
+   "n_det_on_those": 0,
+   "n_det_brighter_by_1mag": 18,
+   "n_limit_within_0p5_of_ref": 22,
+   "n_det_within_0p75_of_ref": 1,
+   "median_det_minus_ref": -4.84
+  }
+ ],
+ "target_n_det_brighter_by_1mag": 9,
+ "target_n_det_on_plates_limit_fainter_than_ref": 1,
+ "target_n_limit_within_0p5_of_ref": 90,
+ "target_n_det_within_0p75_of_ref": 5,
+ "target_det_within_0p75_of_ref": [
+  16.84,
+  17.07,
+  17.1,
+  16.59,
+  16.87
+ ]
+}

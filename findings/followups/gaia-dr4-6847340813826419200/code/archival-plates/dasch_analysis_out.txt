@@ -1,0 +1,8 @@
+comp: {'name': 'APASS_J201845.0-260805', 'refmag': 17.01, 'n': 1948, 'n_det': 46, 'n_limit_fainter_than_ref': 61, 'n_det_on_those': 25, 'n_det_brighter_by_1mag': 15, 'n_limit_within_0p5_of_ref': 133, 'n_det_within_0p75_of_ref': 30, 'median_det_minus_ref': -0.24}
+comp: {'name': 'APASS_J201845.4-260917', 'refmag': 16.92, 'n': 1942, 'n_det': 52, 'n_limit_fainter_than_ref': 62, 'n_det_on_those': 36, 'n_det_brighter_by_1mag': 8, 'n_limit_within_0p5_of_ref': 137, 'n_det_within_0p75_of_ref': 43, 'median_det_minus_ref': -0.08}
+comp: {'name': 'APASS_J201851.5-261025', 'refmag': 17.06, 'n': 1940, 'n_det': 43, 'n_limit_fainter_than_ref': 42, 'n_det_on_those': 26, 'n_det_brighter_by_1mag': 8, 'n_limit_within_0p5_of_ref': 117, 'n_det_within_0p75_of_ref': 35, 'median_det_minus_ref': -0.16}
+comp: {'name': 'APASS_J201858.3-260939', 'refmag': 17.17, 'n': 1949, 'n_det': 31, 'n_limit_fainter_than_ref': 27, 'n_det_on_those': 5, 'n_det_brighter_by_1mag': 18, 'n_limit_within_0p5_of_ref': 103, 'n_det_within_0p75_of_ref': 13, 'median_det_minus_ref': -2.14}
+comp: {'name': 'S33300204938', 'refmag': 17.6, 'n': 1943, 'n_det': 14, 'n_limit_fainter_than_ref': 0, 'n_det_on_those': 0, 'n_det_brighter_by_1mag': 14, 'n_limit_within_0p5_of_ref': 42, 'n_det_within_0p75_of_ref': 0, 'median_det_minus_ref': -5.17}
+comp: {'name': 'S33300205232', 'refmag': 17.77, 'n': 1952, 'n_det': 19, 'n_limit_fainter_than_ref': 0, 'n_det_on_those': 0, 'n_det_brighter_by_1mag': 18, 'n_limit_within_0p5_of_ref': 22, 'n_det_within_0p75_of_ref': 1, 'median_det_minus_ref': -4.84}
+target: detections within 0.75 mag on the 12 plates with limit > ref: 1
+target: plates with limit > ref-0.5: 90 detections within 0.75 mag of ref: 5 [16.84, 17.07, 17.1, 16.59, 16.87]
