@@ -1,0 +1,7 @@
+# raw and reduced images, tracks and large intermediate files are not committed
+*.fits
+*.fz
+*.npz
+data_*/
+red_*/
+vst_r.json

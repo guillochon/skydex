@@ -1,0 +1,26 @@
+# version=2022
+# observatory
+! mpcCode 309
+! name Cerro Paranal (ESO VLT Survey Telescope, OmegaCAM)
+# submitter
+! name J. Guillochon
+# observers
+! name KiDS collaboration (public ESO archive data)
+# measurers
+! name J. Guillochon
+# telescope
+! name ESO VLT Survey Telescope
+! design Reflector
+! aperture 2.6
+! detector CCD
+# comment
+! line DRAFT, NOT SUBMITTED. Archival precovery of ELS25A (skydex.org/els25a) in public raw
+! line KiDS OmegaCAM exposures: overscan-subtracted CCDs, local affine astrometry on Gaia DR3
+! line (proper motions to the epoch), static sky modelled from Legacy Surveys DR10 and
+! line subtracted, exposures shift-and-stacked along the predicted motion; one position per night.
+! line 2017-11-14: 5 x g exposures stacked; forced g = 24.42 +- 0.16 AB, S/N 6.7
+! line 2017-11-17: 4 x r exposures stacked; forced r = 24.15 +- 0.13 AB, S/N 8.8
+
+permID|provID|trkSub|mode|stn|obsTime                 |ra        |dec        |rmsRA|rmsDec|astCat|notes
+      |      |ELS25A| CCD|309|2017-11-14T04:15:36.109Z|29.8420673|-29.6313260|0.093| 0.093| Gaia3|     
+      |      |ELS25A| CCD|309|2017-11-17T04:23:42.338Z|29.7190025|-29.6450214|0.080| 0.080| Gaia3|     
