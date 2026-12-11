@@ -1,0 +1,741 @@
+{
+ "vref": 23.75389118455838,
+ "results": [
+  {
+   "label": "all 2009-2014",
+   "n_warps": 55,
+   "robust_sigma_raw": 1.7858179502593,
+   "snr_nominal": 1.564595560379628,
+   "flux_ratio_nominal": 0.5104343696108028,
+   "flux_ratio_err": 0.32624045634320525,
+   "expected_snr": 3.065223765344416,
+   "peak3": {
+    "dx": 0.25,
+    "dy": -0.75,
+    "snr": 4.208947926594475
+   },
+   "n_decoy_circles": 48,
+   "fap_peak3": 0.3125,
+   "decoy_circle_max_median": 1.9949985888544497,
+   "frac_decoy_points_ge_nominal": 0.043650428216226174
+  },
+  {
+   "label": "season 2009-10",
+   "n_warps": 8,
+   "robust_sigma_raw": 1.3443089927370833,
+   "snr_nominal": 0.3604000531210713,
+   "flux_ratio_nominal": 0.3594749278815464,
+   "flux_ratio_err": 0.9974330602020912,
+   "expected_snr": 1.0025735459353922,
+   "peak3": {
+    "dx": -2.75,
+    "dy": -1.0,
+    "snr": 1.8384122134142942
+   },
+   "n_decoy_circles": 31,
+   "fap_peak3": 0.22580645161290322,
+   "decoy_circle_max_median": 1.156265793342541,
+   "frac_decoy_points_ge_nominal": 0.10854197861893652
+  },
+  {
+   "label": "season 2010-11",
+   "n_warps": 12,
+   "robust_sigma_raw": 1.6948391729216254,
+   "snr_nominal": 1.1976317639926122,
+   "flux_ratio_nominal": 1.2138532125121413,
+   "flux_ratio_err": 1.013544604449577,
+   "expected_snr": 0.986636400223419,
+   "peak3": {
+    "dx": 0.25,
+    "dy": -0.75,
+    "snr": 9.195139536442246
+   },
+   "n_decoy_circles": 48,
+   "fap_peak3": 0.14583333333333334,
+   "decoy_circle_max_median": 2.1679258645309964,
+   "frac_decoy_points_ge_nominal": 0.08492740262733349
+  },
+  {
+   "label": "season 2011-12",
+   "n_warps": 6,
+   "robust_sigma_raw": 1.3112976766815314,
+   "snr_nominal": -1.0084521021078303,
+   "flux_ratio_nominal": -0.6612806637500594,
+   "flux_ratio_err": 0.6557382967102496,
+   "expected_snr": 1.5249986237144677,
+   "peak3": {
+    "dx": 2.0,
+    "dy": -1.0,
+    "snr": 2.198548418548826
+   },
+   "n_decoy_circles": 47,
+   "fap_peak3": 0.5106382978723404,
+   "decoy_circle_max_median": 2.2003340935232427,
+   "frac_decoy_points_ge_nominal": 0.7578172014539152
+  },
+  {
+   "label": "season 2012-13",
+   "n_warps": 18,
+   "robust_sigma_raw": 1.6330969807823097,
+   "snr_nominal": 2.0121505735559126,
+   "flux_ratio_nominal": 0.8621378065633131,
+   "flux_ratio_err": 0.42846585036612145,
+   "expected_snr": 2.3339082896466685,
+   "peak3": {
+    "dx": 0.25,
+    "dy": 0.0,
+    "snr": 2.583503989894397
+   },
+   "n_decoy_circles": 48,
+   "fap_peak3": 0.3125,
+   "decoy_circle_max_median": 1.835799737029542,
+   "frac_decoy_points_ge_nominal": 0.031523814185716384
+  },
+  {
+   "label": "season 2013-14",
+   "n_warps": 7,
+   "robust_sigma_raw": 1.3777755928295483,
+   "snr_nominal": 0.37982331250244833,
+   "flux_ratio_nominal": 0.20031580572816726,
+   "flux_ratio_err": 0.5273920771434376,
+   "expected_snr": 1.8961225307296845,
+   "peak3": {
+    "dx": 2.0,
+    "dy": 0.0,
+    "snr": 2.6062838777630657
+   },
+   "n_decoy_circles": 43,
+   "fap_peak3": 0.37209302325581395,
+   "decoy_circle_max_median": 2.3040952289861734,
+   "frac_decoy_points_ge_nominal": 0.33416840273199544
+  },
+  {
+   "label": "season 2014-15",
+   "n_warps": 4,
+   "skipped": "no coverage at the nominal path"
+  },
+  {
+   "label": "band g",
+   "n_warps": 9,
+   "robust_sigma_raw": 1.5024183639195186,
+   "snr_nominal": 0.8892734896244386,
+   "flux_ratio_nominal": 0.5807047106816052,
+   "flux_ratio_err": 0.6530102577631665,
+   "expected_snr": 1.5313695123648112,
+   "peak3": {
+    "dx": 0.5,
+    "dy": -1.25,
+    "snr": 1.4802077462764534
+   },
+   "n_decoy_circles": 48,
+   "fap_peak3": 0.5208333333333334,
+   "decoy_circle_max_median": 1.6113483279496421,
+   "frac_decoy_points_ge_nominal": 0.12231161107397248
+  },
+  {
+   "label": "band r",
+   "n_warps": 8,
+   "robust_sigma_raw": 1.6533677868622352,
+   "snr_nominal": 0.9899336581599959,
+   "flux_ratio_nominal": 0.8345622270099607,
+   "flux_ratio_err": 0.8430486428365045,
+   "expected_snr": 1.1861711758830664,
+   "peak3": {
+    "dx": 0.25,
+    "dy": -0.75,
+    "snr": 8.04870924609038
+   },
+   "n_decoy_circles": 47,
+   "fap_peak3": 0.10638297872340426,
+   "decoy_circle_max_median": 1.5758175722385566,
+   "frac_decoy_points_ge_nominal": 0.09627504468065093
+  },
+  {
+   "label": "band i",
+   "n_warps": 13,
+   "robust_sigma_raw": 1.667890261869224,
+   "snr_nominal": 1.4226062761314409,
+   "flux_ratio_nominal": 0.6339208025041264,
+   "flux_ratio_err": 0.44560523395691504,
+   "expected_snr": 2.244138811207699,
+   "peak3": {
+    "dx": 0.5,
+    "dy": 0.0,
+    "snr": 2.139089102869905
+   },
+   "n_decoy_circles": 31,
+   "fap_peak3": 0.3548387096774194,
+   "decoy_circle_max_median": 1.6038292934176581,
+   "frac_decoy_points_ge_nominal": 0.03883228705704778
+  },
+  {
+   "label": "band z",
+   "n_warps": 12,
+   "robust_sigma_raw": 1.3526033531116108,
+   "snr_nominal": 0.5244630773474138,
+   "flux_ratio_nominal": 0.30748929997856267,
+   "flux_ratio_err": 0.5862935128508125,
+   "expected_snr": 1.7056303337513794,
+   "peak3": {
+    "dx": 0.5,
+    "dy": -0.25,
+    "snr": 2.2058570133101365
+   },
+   "n_decoy_circles": 48,
+   "fap_peak3": 0.4583333333333333,
+   "decoy_circle_max_median": 2.1298380949390854,
+   "frac_decoy_points_ge_nominal": 0.19659085666835815
+  },
+  {
+   "label": "band y",
+   "n_warps": 13,
+   "robust_sigma_raw": 1.2261745018682821,
+   "snr_nominal": -1.0062049140053198,
+   "flux_ratio_nominal": -1.0101080610920188,
+   "flux_ratio_err": 1.0038790777428845,
+   "expected_snr": 0.9961359113573656,
+   "peak3": {
+    "dx": 2.0,
+    "dy": -0.25,
+    "snr": 2.1180278297996673
+   },
+   "n_decoy_circles": 48,
+   "fap_peak3": 0.4583333333333333,
+   "decoy_circle_max_median": 2.108909574034638,
+   "frac_decoy_points_ge_nominal": 0.7615294198990528
+  },
+  {
+   "label": "2009-2012 (half 1)",
+   "n_warps": 26,
+   "robust_sigma_raw": 1.7017855514302689,
+   "snr_nominal": 0.2808937083969329,
+   "flux_ratio_nominal": 0.16289385695133507,
+   "flux_ratio_err": 0.5799128000444517,
+   "expected_snr": 1.7243971850998077,
+   "peak3": {
+    "dx": 0.25,
+    "dy": -1.0,
+    "snr": 6.443202232417153
+   },
+   "n_decoy_circles": 48,
+   "fap_peak3": 0.1875,
+   "decoy_circle_max_median": 1.7161176655396835,
+   "frac_decoy_points_ge_nominal": 0.1836936750247519
+  },
+  {
+   "label": "2012-2014 (half 2)",
+   "n_warps": 29,
+   "robust_sigma_raw": 1.7396608567814897,
+   "snr_nominal": 1.728115101985448,
+   "flux_ratio_nominal": 0.6506010099092971,
+   "flux_ratio_err": 0.3764801367465716,
+   "expected_snr": 2.6561826306208345,
+   "peak3": {
+    "dx": 0.5,
+    "dy": -0.25,
+    "snr": 2.3053960550259185
+   },
+   "n_decoy_circles": 48,
+   "fap_peak3": 0.3958333333333333,
+   "decoy_circle_max_median": 1.7957302227763186,
+   "frac_decoy_points_ge_nominal": 0.04157426643945937
+  }
+ ],
+ "warps": [
+  {
+   "file": "rings.v3.skycell.1082.098.wrp.i.55194_49459.fits",
+   "mjd": 55194.49459,
+   "date": "2009-12-29",
+   "band": "i",
+   "mag_pred": 23.75387065981166,
+   "sigma_major": 1.1418199630765793,
+   "seeing_pix": 3.9088200952233594
+  },
+  {
+   "file": "rings.v3.skycell.1082.098.wrp.i.55194_50367.fits",
+   "mjd": 55194.50367,
+   "date": "2009-12-29",
+   "band": "i",
+   "mag_pred": 23.75386721292967,
+   "sigma_major": 1.141830872196668,
+   "seeing_pix": 4.068428945128219
+  },
+  {
+   "file": "rings.v3.skycell.1170.011.wrp.y.55275_22721.fits",
+   "mjd": 55275.22721,
+   "date": "2010-03-20",
+   "band": "y",
+   "mag_pred": 23.732532636989465,
+   "sigma_major": 1.2083675005190782,
+   "seeing_pix": 5.697761613614578
+  },
+  {
+   "file": "rings.v3.skycell.1170.011.wrp.y.55275_23639.fits",
+   "mjd": 55275.23639,
+   "date": "2010-03-20",
+   "band": "y",
+   "mag_pred": 23.73253713029399,
+   "sigma_major": 1.2083671197315355,
+   "seeing_pix": 5.527906391541368
+  },
+  {
+   "file": "rings.v3.skycell.1170.011.wrp.z.55283_36020.fits",
+   "mjd": 55283.3602,
+   "date": "2010-03-28",
+   "band": "z",
+   "mag_pred": 23.736660358956534,
+   "sigma_major": 1.2070620489529544,
+   "seeing_pix": 6.669436412362486
+  },
+  {
+   "file": "rings.v3.skycell.1170.011.wrp.z.55283_36078.fits",
+   "mjd": 55283.36078,
+   "date": "2010-03-28",
+   "band": "z",
+   "mag_pred": 23.73666066244496,
+   "sigma_major": 1.2070618867973044,
+   "seeing_pix": 6.955796338302048
+  },
+  {
+   "file": "rings.v3.skycell.1170.011.wrp.z.55283_36968.fits",
+   "mjd": 55283.36968,
+   "date": "2010-03-28",
+   "band": "z",
+   "mag_pred": 23.73666531956272,
+   "sigma_major": 1.207059397337655,
+   "seeing_pix": 6.861153409035237
+  },
+  {
+   "file": "rings.v3.skycell.1170.011.wrp.z.55283_37028.fits",
+   "mjd": 55283.37028,
+   "date": "2010-03-28",
+   "band": "z",
+   "mag_pred": 23.736665633535157,
+   "sigma_major": 1.2070592294236946,
+   "seeing_pix": 6.579524642479541
+  },
+  {
+   "file": "rings.v3.skycell.1171.003.wrp.z.55502_58959.fits",
+   "mjd": 55502.58959,
+   "date": "2010-11-02",
+   "band": "z",
+   "mag_pred": 23.703709914729536,
+   "sigma_major": 0.937972262138501,
+   "seeing_pix": 3.9088200952233594
+  },
+  {
+   "file": "rings.v3.skycell.1082.093.wrp.y.55516_61385.fits",
+   "mjd": 55516.61385,
+   "date": "2010-11-16",
+   "band": "y",
+   "mag_pred": 23.69185811929087,
+   "sigma_major": 0.9425765165225228,
+   "seeing_pix": 3.655329275407549
+  },
+  {
+   "file": "rings.v3.skycell.1082.093.wrp.y.55516_62551.fits",
+   "mjd": 55516.6255133,
+   "date": "2010-11-16",
+   "band": "y",
+   "mag_pred": 23.69184864102493,
+   "sigma_major": 0.9425820959913744,
+   "seeing_pix": 3.9088200952233594
+  },
+  {
+   "file": "rings.v3.skycell.1082.095.wrp.g.55567_42706.fits",
+   "mjd": 55567.42706,
+   "date": "2011-01-06",
+   "band": "g",
+   "mag_pred": 24.241816598906134,
+   "sigma_major": 0.987841230242658,
+   "seeing_pix": 6.4820448144285745
+  },
+  {
+   "file": "rings.v3.skycell.1082.095.wrp.g.55567_43307.fits",
+   "mjd": 55567.43307,
+   "date": "2011-01-06",
+   "band": "g",
+   "mag_pred": 24.241814765379306,
+   "sigma_major": 0.9878481489715646,
+   "seeing_pix": 6.282549314314218
+  },
+  {
+   "file": "rings.v3.skycell.1082.095.wrp.r.55571_45667.fits",
+   "mjd": 55571.45667,
+   "date": "2011-01-10",
+   "band": "r",
+   "mag_pred": 23.800693691784694,
+   "sigma_major": 0.9924954223152621,
+   "seeing_pix": 5.4115163798060095
+  },
+  {
+   "file": "rings.v3.skycell.1082.095.wrp.r.55571_46244.fits",
+   "mjd": 55571.46244,
+   "date": "2011-01-10",
+   "band": "r",
+   "mag_pred": 23.8006922372617,
+   "sigma_major": 0.9925021000415268,
+   "seeing_pix": 5.292567428401227
+  },
+  {
+   "file": "rings.v3.skycell.1082.095.wrp.i.55576_40769.fits",
+   "mjd": 55576.40769,
+   "date": "2011-01-15",
+   "band": "i",
+   "mag_pred": 23.689607565885932,
+   "sigma_major": 0.9982194317306736,
+   "seeing_pix": 5.527906391541368
+  },
+  {
+   "file": "rings.v3.skycell.1082.095.wrp.i.55576_41115.fits",
+   "mjd": 55576.41115,
+   "date": "2011-01-15",
+   "band": "i",
+   "mag_pred": 23.68960692031332,
+   "sigma_major": 0.9982234201761446,
+   "seeing_pix": 5.046265044040321
+  },
+  {
+   "file": "rings.v3.skycell.1171.007.wrp.y.55646_24909.fits",
+   "mjd": 55646.24909,
+   "date": "2011-03-26",
+   "band": "y",
+   "mag_pred": 23.674964249940423,
+   "sigma_major": 1.0451321257154327,
+   "seeing_pix": 3.1915382432114616
+  },
+  {
+   "file": "rings.v3.skycell.1171.007.wrp.y.55646_25856.fits",
+   "mjd": 55646.25856,
+   "date": "2011-03-26",
+   "band": "y",
+   "mag_pred": 23.674969149000038,
+   "sigma_major": 1.0451309498307941,
+   "seeing_pix": 3.742410318509555
+  },
+  {
+   "file": "rings.v3.skycell.1171.007.wrp.z.55652_23646.fits",
+   "mjd": 55652.23646,
+   "date": "2011-04-01",
+   "band": "z",
+   "mag_pred": 23.678131522430622,
+   "sigma_major": 1.0438842117229854,
+   "seeing_pix": 4.652426491681278
+  },
+  {
+   "file": "rings.v3.skycell.1082.080.wrp.z.55904_54037.fits",
+   "mjd": 55904.54037,
+   "date": "2011-12-09",
+   "band": "z",
+   "mag_pred": 23.61664061378029,
+   "sigma_major": 0.8052365494165976,
+   "seeing_pix": 4.068428945128219
+  },
+  {
+   "file": "rings.v3.skycell.1082.081.wrp.i.55931_46149.fits",
+   "mjd": 55931.46149,
+   "date": "2012-01-05",
+   "band": "i",
+   "mag_pred": 23.632937057737205,
+   "sigma_major": 0.8305279802666143,
+   "seeing_pix": 3.385137501286538
+  },
+  {
+   "file": "rings.v3.skycell.1171.004.wrp.y.56014_22837.fits",
+   "mjd": 56014.22837,
+   "date": "2012-03-28",
+   "band": "y",
+   "mag_pred": 23.616055494880797,
+   "sigma_major": 0.8892793817243587,
+   "seeing_pix": 3.742410318509555
+  },
+  {
+   "file": "rings.v3.skycell.1171.004.wrp.y.56014_23932.fits",
+   "mjd": 56014.23932,
+   "date": "2012-03-28",
+   "band": "y",
+   "mag_pred": 23.61606131396665,
+   "sigma_major": 0.8892781421820178,
+   "seeing_pix": 3.385137501286538
+  },
+  {
+   "file": "rings.v3.skycell.1171.004.wrp.z.56015_25204.fits",
+   "mjd": 56015.25204,
+   "date": "2012-03-29",
+   "band": "z",
+   "mag_pred": 23.61660155902804,
+   "sigma_major": 0.889149507517713,
+   "seeing_pix": 2.985410660720923
+  },
+  {
+   "file": "rings.v3.skycell.1171.004.wrp.z.56015_26292.fits",
+   "mjd": 56015.26292,
+   "date": "2012-03-29",
+   "band": "z",
+   "mag_pred": 23.61660738478385,
+   "sigma_major": 0.8891479751797073,
+   "seeing_pix": 3.1915382432114616
+  },
+  {
+   "file": "rings.v3.skycell.1083.085.wrp.g.56221_62242.fits",
+   "mjd": 56221.62242,
+   "date": "2012-10-21",
+   "band": "g",
+   "mag_pred": 24.178490715173368,
+   "sigma_major": 0.6491728426145703,
+   "seeing_pix": 5.641895835477563
+  },
+  {
+   "file": "rings.v3.skycell.1083.085.wrp.g.56221_63433.fits",
+   "mjd": 56221.63433,
+   "date": "2012-10-21",
+   "band": "g",
+   "mag_pred": 24.17847996407486,
+   "sigma_major": 0.6491705846088229,
+   "seeing_pix": 5.170882945826411
+  },
+  {
+   "file": "rings.v3.skycell.1083.085.wrp.z.56228_62927.fits",
+   "mjd": 56228.62927,
+   "date": "2012-10-28",
+   "band": "z",
+   "mag_pred": 23.592161229711447,
+   "sigma_major": 0.6483020251890571,
+   "seeing_pix": 4.296100984006534
+  },
+  {
+   "file": "rings.v3.skycell.1083.085.wrp.z.56228_63824.fits",
+   "mjd": 56228.63824,
+   "date": "2012-10-28",
+   "band": "z",
+   "mag_pred": 23.592153136765578,
+   "sigma_major": 0.64830149400469,
+   "seeing_pix": 4.222008245644752
+  },
+  {
+   "file": "rings.v3.skycell.1083.085.wrp.y.56228_64767.fits",
+   "mjd": 56228.64767,
+   "date": "2012-10-28",
+   "band": "y",
+   "mag_pred": 23.592144628866933,
+   "sigma_major": 0.6483009371799784,
+   "seeing_pix": 6.1348405999999995
+  },
+  {
+   "file": "rings.v3.skycell.1083.085.wrp.y.56228_65287.fits",
+   "mjd": 56228.65287,
+   "date": "2012-10-28",
+   "band": "y",
+   "mag_pred": 23.59213993737357,
+   "sigma_major": 0.6483006308311474,
+   "seeing_pix": 5.0985984
+  },
+  {
+   "file": "rings.v3.skycell.1083.086.wrp.i.56259_56334.fits",
+   "mjd": 56259.56334,
+   "date": "2012-11-28",
+   "band": "i",
+   "mag_pred": 23.595737295684515,
+   "sigma_major": 0.6550854340628701,
+   "seeing_pix": 3.742410318509555
+  },
+  {
+   "file": "rings.v3.skycell.1083.086.wrp.i.56259_57558.fits",
+   "mjd": 56259.57558,
+   "date": "2012-11-28",
+   "band": "i",
+   "mag_pred": 23.595727869444236,
+   "sigma_major": 0.6550914003011358,
+   "seeing_pix": 3.742410318509555
+  },
+  {
+   "file": "rings.v3.skycell.1083.086.wrp.r.56260_56459.fits",
+   "mjd": 56260.56459,
+   "date": "2012-11-29",
+   "band": "r",
+   "mag_pred": 23.70497001236483,
+   "sigma_major": 0.655581583502144,
+   "seeing_pix": 3.47669286679604
+  },
+  {
+   "file": "rings.v3.skycell.1083.086.wrp.r.56260_57568.fits",
+   "mjd": 56260.57568,
+   "date": "2012-11-29",
+   "band": "r",
+   "mag_pred": 23.70496155722381,
+   "sigma_major": 0.6555871705963257,
+   "seeing_pix": 3.1915382432114616
+  },
+  {
+   "file": "rings.v3.skycell.1083.077.wrp.r.56282_46806.fits",
+   "mjd": 56282.46806,
+   "date": "2012-12-21",
+   "band": "r",
+   "mag_pred": 23.69047457431586,
+   "sigma_major": 0.6702710050783554,
+   "seeing_pix": 4.370193722368317
+  },
+  {
+   "file": "rings.v3.skycell.1083.077.wrp.r.56282_48465.fits",
+   "mjd": 56282.48465,
+   "date": "2012-12-21",
+   "band": "r",
+   "mag_pred": 23.690465506196155,
+   "sigma_major": 0.6702846337615658,
+   "seeing_pix": 5.410236909971298
+  },
+  {
+   "file": "rings.v3.skycell.1083.077.wrp.g.56282_49778.fits",
+   "mjd": 56282.49778,
+   "date": "2012-12-21",
+   "band": "g",
+   "mag_pred": 24.130458331586127,
+   "sigma_major": 0.6702954223734291,
+   "seeing_pix": 6.1908924
+  },
+  {
+   "file": "rings.v3.skycell.1083.077.wrp.g.56282_51073.fits",
+   "mjd": 56282.51073,
+   "date": "2012-12-21",
+   "band": "g",
+   "mag_pred": 24.130451257296937,
+   "sigma_major": 0.6703060650909948,
+   "seeing_pix": 5.170882945826411
+  },
+  {
+   "file": "rings.v3.skycell.1083.077.wrp.i.56284_48962.fits",
+   "mjd": 56284.48962,
+   "date": "2012-12-23",
+   "band": "i",
+   "mag_pred": 23.579393306518877,
+   "sigma_major": 0.671955413526705,
+   "seeing_pix": 3.9088200952233594
+  },
+  {
+   "file": "rings.v3.skycell.1083.077.wrp.i.56284_50318.fits",
+   "mjd": 56284.50318,
+   "date": "2012-12-23",
+   "band": "i",
+   "mag_pred": 23.579386216284554,
+   "sigma_major": 0.6719668706387506,
+   "seeing_pix": 3.5682482323055424
+  },
+  {
+   "file": "rings.v3.skycell.1082.080.wrp.g.56352_27934.fits",
+   "mjd": 56352.27934,
+   "date": "2013-03-01",
+   "band": "g",
+   "mag_pred": 24.12374388768086,
+   "sigma_major": 0.7335200173509635,
+   "seeing_pix": 5.4115163798060095
+  },
+  {
+   "file": "rings.v3.skycell.1082.080.wrp.g.56352_29149.fits",
+   "mjd": 56352.29149,
+   "date": "2013-03-01",
+   "band": "g",
+   "mag_pred": 24.12374793752233,
+   "sigma_major": 0.7335273738724754,
+   "seeing_pix": 5.697761613614578
+  },
+  {
+   "file": "rings.v3.skycell.1083.082.wrp.z.56589_62016.fits",
+   "mjd": 56589.62016,
+   "date": "2013-10-24",
+   "band": "z",
+   "mag_pred": 23.5387763109983,
+   "sigma_major": 0.5189923408062144,
+   "seeing_pix": 3.47669286679604
+  },
+  {
+   "file": "rings.v3.skycell.1083.082.wrp.y.56589_64241.fits",
+   "mjd": 56589.64241,
+   "date": "2013-10-24",
+   "band": "y",
+   "mag_pred": 23.53875599544108,
+   "sigma_major": 0.5189884320765688,
+   "seeing_pix": 3.47669286679604
+  },
+  {
+   "file": "rings.v3.skycell.1083.072.wrp.y.56641_52977.fits",
+   "mjd": 56641.52977,
+   "date": "2013-12-15",
+   "band": "y",
+   "mag_pred": 23.49588447859451,
+   "sigma_major": 0.5302964505082288,
+   "seeing_pix": 2.985410660720923
+  },
+  {
+   "file": "rings.v3.skycell.1083.072.wrp.y.56641_54176.fits",
+   "mjd": 56641.54176,
+   "date": "2013-12-15",
+   "band": "y",
+   "mag_pred": 23.495876794298567,
+   "sigma_major": 0.5303036475209103,
+   "seeing_pix": 2.985410660720923
+  },
+  {
+   "file": "rings.v3.skycell.1083.074.wrp.r.56677_42145.fits",
+   "mjd": 56677.42145,
+   "date": "2014-01-20",
+   "band": "r",
+   "mag_pred": 23.62068162991859,
+   "sigma_major": 0.5590493920049151,
+   "seeing_pix": 4.222008245644752
+  },
+  {
+   "file": "rings.v3.skycell.1083.074.wrp.r.56677_43343.fits",
+   "mjd": 56677.43343,
+   "date": "2014-01-20",
+   "band": "r",
+   "mag_pred": 23.620679398136424,
+   "sigma_major": 0.5590605994196571,
+   "seeing_pix": 3.9088200952233594
+  },
+  {
+   "file": "rings.v3.skycell.1083.075.wrp.g.56711_32441.fits",
+   "mjd": 56711.32441,
+   "date": "2014-02-23",
+   "band": "g",
+   "mag_pred": 24.062093053539726,
+   "sigma_major": 0.5891268852723309,
+   "seeing_pix": 5.970821321441846
+  },
+  {
+   "file": "rings.v3.skycell.1084.068.wrp.i.56998_52817.fits",
+   "mjd": 56998.52817,
+   "date": "2014-12-07",
+   "band": "i",
+   "mag_pred": 23.473918102370707,
+   "sigma_major": 0.40362731832660786,
+   "seeing_pix": 4.2193113337482675
+  },
+  {
+   "file": "rings.v3.skycell.1084.068.wrp.i.56998_54022.fits",
+   "mjd": 56998.54022,
+   "date": "2014-12-07",
+   "band": "i",
+   "mag_pred": 23.473909111084808,
+   "sigma_major": 0.40363120083654797,
+   "seeing_pix": 4.582971580031664
+  },
+  {
+   "file": "rings.v3.skycell.1084.068.wrp.i.56998_55225.fits",
+   "mjd": 56998.55225,
+   "date": "2014-12-07",
+   "band": "i",
+   "mag_pred": 23.47390013599632,
+   "sigma_major": 0.40363507881899513,
+   "seeing_pix": 5.292567428401227
+  },
+  {
+   "file": "rings.v3.skycell.1084.068.wrp.i.56998_56425.fits",
+   "mjd": 56998.56425,
+   "date": "2014-12-07",
+   "band": "i",
+   "mag_pred": 23.47389118455838,
+   "sigma_major": 0.4036389490395784,
+   "seeing_pix": 4.719866928249235
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "2005 INT/WFC": {
+  "n": 8,
+  "exptime_max_s": 40.0
+ },
+ "2009 Pan-STARRS1": {
+  "n": 2,
+  "exptime_max_s": 60.0
+ },
+ "2010 Pan-STARRS1": {
+  "n": 12,
+  "exptime_max_s": 30.0
+ },
+ "2010 WISE": {
+  "n": 118,
+  "exptime_max_s": 9.0
+ },
+ "2011 Pan-STARRS1": {
+  "n": 18,
+  "exptime_max_s": 45.0
+ },
+ "2012 Pan-STARRS1": {
+  "n": 31,
+  "exptime_max_s": 45.0
+ },
+ "2013 Pan-STARRS1": {
+  "n": 22,
+  "exptime_max_s": 80.0
+ },
+ "2014 Pan-STARRS1": {
+  "n": 22,
+  "exptime_max_s": 45.0
+ },
+ "2014 Skymapper": {
+  "n": 6,
+  "exptime_max_s": 40.0
+ },
+ "2014 WISE": {
+  "n": 40,
+  "exptime_max_s": 8.0
+ },
+ "2015 Skymapper": {
+  "n": 15,
+  "exptime_max_s": 100.0
+ },
+ "2018 ALMA": {
+  "n": 1,
+  "exptime_max_s": 190.0
+ },
+ "2018 Skymapper": {
+  "n": 66,
+  "exptime_max_s": 40.0
+ },
+ "2018 ZTF": {
+  "n": 35,
+  "exptime_max_s": 30.0
+ },
+ "2019 CTIO-4m/DECam": {
+  "n": 50,
+  "exptime_max_s": 120.0
+ },
+ "2019 ZTF": {
+  "n": 55,
+  "exptime_max_s": 30.0
+ },
+ "2020 CTIO-4m/DECam": {
+  "n": 16,
+  "exptime_max_s": 90.0
+ },
+ "2021 CTIO-4m/DECam": {
+  "n": 16,
+  "exptime_max_s": 143.0
+ },
+ "2022 CTIO-4m/DECam": {
+  "n": 4,
+  "exptime_max_s": 90.0
+ },
+ "2023 CTIO-4m/DECam": {
+  "n": 14,
+  "exptime_max_s": 106.0
+ },
+ "2023 ESA-Schiaparelli": {
+  "n": 182,
+  "exptime_max_s": 15.0
+ },
+ "2023 ESA-TBT-LaSilla": {
+  "n": 1,
+  "exptime_max_s": 5.0
+ },
+ "2024 CTIO-4m/DECam": {
+  "n": 10,
+  "exptime_max_s": 83.0
+ },
+ "2024 ESA-TBT-LaSilla": {
+  "n": 67,
+  "exptime_max_s": 60.0
+ },
+ "2025 CTIO-4m/DECam": {
+  "n": 16,
+  "exptime_max_s": 90.0
+ },
+ "2025 ESA-TBT-LaSilla": {
+  "n": 20,
+  "exptime_max_s": 30.0
+ }
+}

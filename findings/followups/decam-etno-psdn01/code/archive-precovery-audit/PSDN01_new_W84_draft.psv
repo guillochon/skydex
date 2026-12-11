@@ -1,0 +1,24 @@
+# version=2022
+# observatory
+! mpcCode W84
+! name Cerro Tololo-DECam
+# submitter
+! name J. Guillochon
+! institution Independent researcher
+# observers
+! name NOIRLab DECam archive
+# measurers
+! name J. Guillochon
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+! name Blanco 4-m - DECam
+# software
+! astrometry 2-D Gaussian centroid + local Gaia DR3 fit (CP WCS corrected)
+! photometry Forced Gaussian-PSF flux, PS1 DR2 zero point
+# fundingSource none (independent research)
+# comment
+! line Archival DECam position measured on the InstCal CCD at the orbit prediction
+trkSub|mode|stn|obsTime                 |ra         |dec        |rmsRA|rmsDec|astCat|mag  |rmsMag|band|remarks                                              
+PSDN01| CCD|W84|2021-02-28T04:52:54.661Z|129.2425639|-10.8902476|0.198| 0.198| Gaia3|23.31|  0.33|   i|DECam EXPNUM 969792 CCD 34 PROPID 2021A-0149; S/N 3.3
