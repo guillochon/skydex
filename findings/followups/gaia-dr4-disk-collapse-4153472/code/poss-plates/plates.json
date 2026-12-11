@@ -1,0 +1,476 @@
+{
+ "target": {
+  "ra": 348.636351,
+  "dec": 58.532903,
+  "ps1_sep_arcsec": 0.02,
+  "ps1_mean": {
+   "g": 20.345,
+   "r": 18.455,
+   "i": 17.684,
+   "z": 17.152
+  },
+  "ps1_single_epoch": {
+   "g": {
+    "n": 6,
+    "bright": 19.598,
+    "median": 20.297,
+    "faintest": 20.519
+   },
+   "r": {
+    "n": 4,
+    "bright": 18.437,
+    "median": 18.521,
+    "faintest": 18.594
+   },
+   "i": {
+    "n": 4,
+    "bright": 17.305,
+    "median": 17.615,
+    "faintest": 17.697
+   },
+   "z": {
+    "n": 15,
+    "bright": 16.795,
+    "median": 17.163,
+    "faintest": 18.115
+   }
+  },
+  "quiescent": {
+   "gaia_g_quiescent": 17.832,
+   "colour_g_r": 1.8,
+   "colour_g_r_err": 0.1,
+   "gaia_dipping_era_epochs": 38,
+   "gaia_dipping_era_fraction_fainter": {
+    "0.3": 0.684,
+    "0.5": 0.526,
+    "1.0": 0.263
+   },
+   "gaia_dipping_era_median_offset": 0.597,
+   "g": {
+    "gaia_route": 20.005,
+    "gaia_route_n": 289,
+    "gaia_route_rms": 0.036,
+    "ztf_route": 19.639,
+    "adopted": 19.822,
+    "adopted_err": 0.247
+   },
+   "r": {
+    "gaia_route": 18.205,
+    "gaia_route_n": 289,
+    "gaia_route_rms": 0.036,
+    "ztf_route": 17.928,
+    "adopted": 18.067,
+    "adopted_err": 0.154
+   },
+   "i": {
+    "gaia_route": 17.174,
+    "gaia_route_n": 297,
+    "gaia_route_rms": 0.015,
+    "ztf_route": 17.049,
+    "adopted": 17.111,
+    "adopted_err": 0.063
+   }
+  },
+  "ps1_sources_within_12arcsec": [
+   {
+    "sep_arcsec": 2.88,
+    "g": NaN,
+    "r": NaN,
+    "i": NaN,
+    "z": 19.04
+   },
+   {
+    "sep_arcsec": 4.15,
+    "g": NaN,
+    "r": NaN,
+    "i": NaN,
+    "z": 20.33
+   },
+   {
+    "sep_arcsec": 6.75,
+    "g": 19.68,
+    "r": 18.61,
+    "i": 18.07,
+    "z": 17.76
+   },
+   {
+    "sep_arcsec": 7.26,
+    "g": NaN,
+    "r": 21.47,
+    "i": 20.57,
+    "z": 19.91
+   },
+   {
+    "sep_arcsec": 8.74,
+    "g": NaN,
+    "r": NaN,
+    "i": NaN,
+    "z": 21.16
+   },
+   {
+    "sep_arcsec": 9.48,
+    "g": NaN,
+    "r": NaN,
+    "i": NaN,
+    "z": NaN
+   },
+   {
+    "sep_arcsec": 9.8,
+    "g": NaN,
+    "r": NaN,
+    "i": NaN,
+    "z": NaN
+   },
+   {
+    "sep_arcsec": 9.8,
+    "g": NaN,
+    "r": NaN,
+    "i": NaN,
+    "z": NaN
+   },
+   {
+    "sep_arcsec": 11.2,
+    "g": NaN,
+    "r": NaN,
+    "i": NaN,
+    "z": NaN
+   },
+   {
+    "sep_arcsec": 11.61,
+    "g": NaN,
+    "r": NaN,
+    "i": NaN,
+    "z": NaN
+   }
+  ]
+ },
+ "neighbour": {
+  "gaia_dr4": "2010421002384152192",
+  "ps1_mean": {
+   "g": 19.677,
+   "r": 18.607,
+   "i": 18.067,
+   "z": 17.758
+  }
+ },
+ "plates": [
+  {
+   "dss": "poss1_blue",
+   "series": "POSS-I O",
+   "survey": "POSSI-O",
+   "plate": "A3CH",
+   "date_obs": "1954-08-07T09:92:00",
+   "exposure_min": 13.0,
+   "emulsion": "103aO",
+   "filter": "",
+   "mjd_mid": 34961.4178,
+   "year": 1954.598,
+   "pixel_arcsec": 1.01,
+   "wcs_refs": 77,
+   "wcs_rms_arcsec": 0.2,
+   "ps1_band": "g",
+   "colour": "g-r",
+   "target_colour": 1.891,
+   "n_comp": 150,
+   "colour_term": 0.752,
+   "slope": 0.055,
+   "comp_loo_rms": 0.788,
+   "comp_fwhm_arcsec": 4.31,
+   "target_fwhm_arcsec": 4.49,
+   "target_mag": 20.045,
+   "target_mag_err": 0.788,
+   "target_fit_snr": 31.2,
+   "comp_snr_median": 24.1,
+   "quiescent_mag": 19.822,
+   "quiescent_err": 0.247,
+   "target_minus_quiescent": 0.223,
+   "target_minus_quiescent_err": 0.825,
+   "ps1_2010_2014_range": [
+    19.598,
+    20.519
+   ],
+   "check_colour_minus_0p15": 19.932,
+   "check_colour_matched_comps": {
+    "n": 33,
+    "mag": 20.135,
+    "loo_rms": 0.882
+   },
+   "check_red_comps": {
+    "n": 24,
+    "mean_loo_resid": 0.118
+   },
+   "target_minus_bright": 0.447,
+   "target_minus_faintest": -0.474,
+   "n_comp_fainter_resid": 46,
+   "neighbour_mag": 19.425,
+   "neighbour_minus_ps1": -0.252,
+   "check_aperture3_target_mag": 19.374,
+   "check_aperture3_rms": 0.178
+  },
+  {
+   "dss": "poss1_red",
+   "series": "POSS-I E",
+   "survey": "POSSI-E",
+   "plate": "07O1",
+   "date_obs": "1954-08-07T10:22:00",
+   "exposure_min": 50.0,
+   "emulsion": "103aE",
+   "filter": "plexi",
+   "mjd_mid": 34961.4432,
+   "year": 1954.598,
+   "pixel_arcsec": 1.7,
+   "wcs_refs": 39,
+   "wcs_rms_arcsec": 0.23,
+   "ps1_band": "r",
+   "colour": "r-i",
+   "target_colour": 0.771,
+   "n_comp": 145,
+   "colour_term": 0.624,
+   "slope": 0.861,
+   "comp_loo_rms": 0.307,
+   "comp_fwhm_arcsec": 4.35,
+   "target_fwhm_arcsec": 4.29,
+   "target_mag": 18.116,
+   "target_mag_err": 0.307,
+   "target_fit_snr": 23.5,
+   "comp_snr_median": 15.6,
+   "quiescent_mag": 18.067,
+   "quiescent_err": 0.154,
+   "target_minus_quiescent": 0.049,
+   "target_minus_quiescent_err": 0.344,
+   "ps1_2010_2014_range": [
+    18.437,
+    18.594
+   ],
+   "check_colour_minus_0p15": 18.023,
+   "check_colour_matched_comps": {
+    "n": 135,
+    "mag": 18.098,
+    "loo_rms": 0.282
+   },
+   "check_red_comps": {
+    "n": 132,
+    "mean_loo_resid": 0.005
+   },
+   "target_minus_bright": -0.321,
+   "target_minus_faintest": -0.478,
+   "n_comp_fainter_resid": 123,
+   "neighbour_mag": 18.372,
+   "neighbour_minus_ps1": -0.235,
+   "check_aperture3_target_mag": 18.038,
+   "check_aperture3_rms": 0.204
+  },
+  {
+   "dss": "quickv",
+   "series": "Quick V",
+   "survey": "Pal-QV",
+   "plate": "02RL",
+   "date_obs": "1984-08-27T09:17",
+   "exposure_min": 20.0,
+   "emulsion": "IIaD",
+   "filter": "GG495",
+   "mjd_mid": 45939.3868,
+   "year": 1984.654,
+   "pixel_arcsec": 1.7,
+   "wcs_refs": 78,
+   "wcs_rms_arcsec": 0.15,
+   "ps1_band": "r",
+   "colour": "g-r",
+   "target_colour": 1.891,
+   "n_comp": 140,
+   "colour_term": -0.178,
+   "slope": 1.081,
+   "comp_loo_rms": 0.267,
+   "comp_fwhm_arcsec": 3.44,
+   "target_fwhm_arcsec": 3.09,
+   "target_mag": 18.773,
+   "target_mag_err": 0.267,
+   "target_fit_snr": 11.4,
+   "comp_snr_median": 10.3,
+   "quiescent_mag": 18.067,
+   "quiescent_err": 0.154,
+   "target_minus_quiescent": 0.706,
+   "target_minus_quiescent_err": 0.308,
+   "ps1_2010_2014_range": [
+    18.437,
+    18.594
+   ],
+   "check_colour_minus_0p15": 18.8,
+   "check_colour_matched_comps": {
+    "n": 53,
+    "mag": 18.776,
+    "loo_rms": 0.377
+   },
+   "check_red_comps": {
+    "n": 34,
+    "mean_loo_resid": -0.007
+   },
+   "target_minus_bright": 0.336,
+   "target_minus_faintest": 0.179,
+   "n_comp_fainter_resid": 16,
+   "neighbour_mag": 18.709,
+   "neighbour_minus_ps1": 0.101,
+   "check_aperture3_target_mag": 18.798,
+   "check_aperture3_rms": 0.218
+  },
+  {
+   "dss": "poss2ukstu_ir",
+   "series": "POSS-II N",
+   "survey": "POSSII-N",
+   "plate": "A2BO",
+   "date_obs": "1991-08-05T09:47:00",
+   "exposure_min": 100.0,
+   "emulsion": "IVN",
+   "filter": "RG9",
+   "mjd_mid": 48473.4076,
+   "year": 1991.593,
+   "pixel_arcsec": 1.009,
+   "wcs_refs": 78,
+   "wcs_rms_arcsec": 0.12,
+   "ps1_band": "i",
+   "colour": "i-z",
+   "target_colour": 0.531,
+   "n_comp": 143,
+   "colour_term": 0.523,
+   "slope": 1.372,
+   "comp_loo_rms": 0.148,
+   "comp_fwhm_arcsec": 3.46,
+   "target_fwhm_arcsec": 3.26,
+   "target_mag": 17.539,
+   "target_mag_err": 0.148,
+   "target_fit_snr": 61.7,
+   "comp_snr_median": 53.1,
+   "quiescent_mag": 17.111,
+   "quiescent_err": 0.063,
+   "target_minus_quiescent": 0.428,
+   "target_minus_quiescent_err": 0.161,
+   "ps1_2010_2014_range": [
+    17.305,
+    17.697
+   ],
+   "check_colour_minus_0p15": 17.461,
+   "check_colour_matched_comps": {
+    "n": 143,
+    "mag": 17.539,
+    "loo_rms": 0.148
+   },
+   "check_red_comps": {
+    "n": 143,
+    "mean_loo_resid": -0.001
+   },
+   "target_minus_bright": 0.234,
+   "target_minus_faintest": -0.158,
+   "n_comp_fainter_resid": 14,
+   "neighbour_mag": 18.1,
+   "neighbour_minus_ps1": 0.034,
+   "check_aperture3_target_mag": 17.462,
+   "check_aperture3_rms": 0.123
+  },
+  {
+   "dss": "poss2ukstu_red",
+   "series": "POSS-II F",
+   "survey": "POSSII-F",
+   "plate": "A1N1",
+   "date_obs": "1991-08-07T09:50:00",
+   "exposure_min": 80.0,
+   "emulsion": "IIIaF",
+   "filter": "RG610",
+   "mjd_mid": 48475.4097,
+   "year": 1991.598,
+   "pixel_arcsec": 1.009,
+   "wcs_refs": 78,
+   "wcs_rms_arcsec": 0.14,
+   "ps1_band": "r",
+   "colour": "r-i",
+   "target_colour": 0.771,
+   "n_comp": 132,
+   "colour_term": 0.295,
+   "slope": 1.373,
+   "comp_loo_rms": 0.148,
+   "comp_fwhm_arcsec": 3.42,
+   "target_fwhm_arcsec": 3.38,
+   "target_mag": 18.366,
+   "target_mag_err": 0.148,
+   "target_fit_snr": 59.8,
+   "comp_snr_median": 42.8,
+   "quiescent_mag": 18.067,
+   "quiescent_err": 0.154,
+   "target_minus_quiescent": 0.299,
+   "target_minus_quiescent_err": 0.213,
+   "ps1_2010_2014_range": [
+    18.437,
+    18.594
+   ],
+   "check_colour_minus_0p15": 18.322,
+   "check_colour_matched_comps": {
+    "n": 126,
+    "mag": 18.37,
+    "loo_rms": 0.151
+   },
+   "check_red_comps": {
+    "n": 121,
+    "mean_loo_resid": -0.002
+   },
+   "target_minus_bright": -0.071,
+   "target_minus_faintest": -0.228,
+   "n_comp_fainter_resid": 88,
+   "neighbour_mag": 18.596,
+   "neighbour_minus_ps1": -0.011,
+   "check_aperture3_target_mag": 18.366,
+   "check_aperture3_rms": 0.123
+  },
+  {
+   "dss": "poss2ukstu_blue",
+   "series": "POSS-II J",
+   "survey": "POSSII-J",
+   "plate": "A2N0",
+   "date_obs": "1997-11-28T03:20:00",
+   "exposure_min": 35.0,
+   "emulsion": "IIIaJ",
+   "filter": "GG395",
+   "mjd_mid": 50780.1389,
+   "year": 1997.907,
+   "pixel_arcsec": 1.009,
+   "wcs_refs": 78,
+   "wcs_rms_arcsec": 0.15,
+   "ps1_band": "g",
+   "colour": "g-r",
+   "target_colour": 1.891,
+   "n_comp": 147,
+   "colour_term": 1.765,
+   "slope": 0.141,
+   "comp_loo_rms": 0.676,
+   "comp_fwhm_arcsec": 3.95,
+   "target_fwhm_arcsec": 3.74,
+   "target_mag": 20.726,
+   "target_mag_err": 0.676,
+   "target_fit_snr": 20.6,
+   "comp_snr_median": 18.3,
+   "quiescent_mag": 19.822,
+   "quiescent_err": 0.247,
+   "target_minus_quiescent": 0.904,
+   "target_minus_quiescent_err": 0.72,
+   "ps1_2010_2014_range": [
+    19.598,
+    20.519
+   ],
+   "check_colour_minus_0p15": 20.462,
+   "check_colour_matched_comps": {
+    "n": 33,
+    "mag": 19.825,
+    "loo_rms": 0.418
+   },
+   "check_red_comps": {
+    "n": 23,
+    "mean_loo_resid": -0.215
+   },
+   "target_minus_bright": 1.128,
+   "target_minus_faintest": 0.207,
+   "n_comp_fainter_resid": 4,
+   "neighbour_mag": 19.251,
+   "neighbour_minus_ps1": -0.426,
+   "check_aperture3_target_mag": 19.835,
+   "check_aperture3_rms": 0.249
+  }
+ ]
+}
