@@ -1,0 +1,403 @@
+{
+ "target": {
+  "source_id": 4404112795931977984,
+  "g": 12.96,
+  "bp_rp": 1.757,
+  "normal": {
+   "b": 14.928,
+   "v": 13.569,
+   "r": 12.714,
+   "i": 11.918
+  },
+  "normal_from_colour_transformation": {
+   "b": {
+    "predicted": 14.928,
+    "n_stars": 105,
+    "robust_scatter": 0.023,
+    "coeffs": [
+     -0.198,
+     1.8404,
+     -0.6539
+    ]
+   },
+   "v": {
+    "predicted": 13.569,
+    "n_stars": 120,
+    "robust_scatter": 0.013,
+    "coeffs": [
+     0.1287,
+     0.1484,
+     -0.0484
+    ]
+   },
+   "r": {
+    "predicted": 12.714,
+    "n_stars": 118,
+    "robust_scatter": 0.008,
+    "coeffs": [
+     0.2143,
+     -0.618,
+     0.1783
+    ]
+   },
+   "i": {
+    "predicted": 11.918,
+    "n_stars": 121,
+    "robust_scatter": 0.008,
+    "coeffs": [
+     0.0516,
+     -0.6375,
+     -0.0812
+    ]
+   }
+  },
+  "neighbours_within_30arcsec": [
+   {
+    "source_id": 4404112864651455232,
+    "sep_arcsec": 13.6,
+    "g": 17.93
+   }
+  ],
+  "flux_fraction_neighbours_within_8arcsec_G": 0.0
+ },
+ "headers": {
+  "poss1_blue": {
+   "date_obs": "1950-06-17T06:42:00",
+   "plate": "A3OP",
+   "survey": "POSSI-O",
+   "emulsion": "103aO",
+   "filter": "",
+   "exposure_min": 12.0
+  },
+  "poss1_red": {
+   "date_obs": "1950-06-17T06:77:00",
+   "plate": "0AVQ",
+   "survey": "POSSI-E",
+   "emulsion": "103aE",
+   "filter": "plexi",
+   "exposure_min": 45.0
+  },
+  "poss2ukstu_blue": {
+   "date_obs": "1994-03-09T11:17:00",
+   "plate": "A0TN",
+   "survey": "POSSII-J",
+   "emulsion": "IIIaJ",
+   "filter": "GG395",
+   "exposure_min": 55.0
+  },
+  "poss2ukstu_red": {
+   "date_obs": "1992-06-05T13:02:00",
+   "plate": "A2BK",
+   "survey": "SERC-ER",
+   "emulsion": "IIIaF",
+   "filter": "OG590",
+   "exposure_min": 60.0
+  },
+  "poss2ukstu_ir": {
+   "date_obs": "1981-06-08T12:29:00",
+   "plate": "A47H",
+   "survey": "SERC-I",
+   "emulsion": "IVN",
+   "filter": "RG715",
+   "exposure_min": 90.0
+  },
+  "phase2_gsc2": {
+   "date_obs": "1992-06-05T13:02:00",
+   "plate": "A2BK",
+   "survey": "SERC-ER",
+   "emulsion": "IIIaF",
+   "filter": "OG590",
+   "exposure_min": 60.0
+  },
+  "eso_DSS2-red": {
+   "date_obs": "1992-06-05",
+   "plate": "A2BK",
+   "survey": "",
+   "emulsion": "",
+   "filter": "",
+   "exposure_min": 60.0
+  },
+  "eso_DSS2-infrared": {
+   "date_obs": "1981-06-08",
+   "plate": "A47H",
+   "survey": "",
+   "emulsion": "",
+   "filter": "",
+   "exposure_min": 90.0
+  }
+ },
+ "plates": {
+  "poss1_blue": {
+   "centroid_offset_arcsec": 0.35,
+   "series": "POSSI-O",
+   "plate": "A3OP",
+   "date_obs": "1950-06-17T06:42:00",
+   "decimalyear": 1950.458,
+   "mjd": 33449.0,
+   "band": "B",
+   "emulsion": "103aO",
+   "filter": "",
+   "pixel_arcsec": 1.009,
+   "peak_over_plate_max": 0.988,
+   "dmag": -0.613,
+   "dmag_err": 0.173,
+   "n_comp": 18,
+   "n_comp_fainter": 0,
+   "slope": 2.47,
+   "colour_term": 0.041,
+   "normal_mag": 14.928,
+   "plate_mag": 15.541,
+   "comp_loo": [
+    0.103,
+    -0.119,
+    -0.141,
+    -0.029,
+    0.1,
+    0.054,
+    -0.35,
+    -0.075,
+    -0.123,
+    -0.136,
+    0.305,
+    0.406,
+    -0.192,
+    -0.003,
+    -0.024,
+    0.009,
+    -0.07,
+    0.148
+   ],
+   "comp_bprp": [
+    0.76,
+    1.24,
+    1.41,
+    0.98,
+    0.89,
+    0.92,
+    0.98,
+    0.98,
+    1.64,
+    1.23,
+    1.32,
+    1.28,
+    0.91,
+    1.13,
+    1.72,
+    0.97,
+    0.93,
+    0.88
+   ],
+   "check_6arcsec": {
+    "dmag": -0.571,
+    "dmag_err": 0.133,
+    "n_comp": 17
+   }
+  },
+  "poss1_red": {
+   "centroid_offset_arcsec": 0.32,
+   "series": "POSSI-E",
+   "plate": "0AVQ",
+   "date_obs": "1950-06-17T06:77:00",
+   "decimalyear": 1950.458,
+   "mjd": 33449.0,
+   "band": "R",
+   "emulsion": "103aE",
+   "filter": "plexi",
+   "pixel_arcsec": 1.7,
+   "peak_over_plate_max": 0.96,
+   "dmag": -0.558,
+   "dmag_err": 0.125,
+   "n_comp": 10,
+   "n_comp_fainter": 0,
+   "slope": 3.05,
+   "colour_term": 0.253,
+   "normal_mag": 12.714,
+   "plate_mag": 13.272,
+   "comp_loo": [
+    -0.259,
+    -0.19,
+    0.049,
+    0.07,
+    0.023,
+    -0.037,
+    0.111,
+    0.158,
+    -0.075,
+    0.038
+   ],
+   "comp_bprp": [
+    0.76,
+    1.18,
+    1.41,
+    0.98,
+    0.98,
+    1.64,
+    1.28,
+    0.91,
+    1.72,
+    0.97
+   ],
+   "check_6arcsec": {
+    "dmag": -0.444,
+    "dmag_err": 0.211,
+    "n_comp": 10
+   }
+  },
+  "poss2ukstu_ir": {
+   "centroid_offset_arcsec": 0.16,
+   "series": "SERC-I",
+   "plate": "A47H",
+   "date_obs": "1981-06-08T12:29:00",
+   "decimalyear": 1981.433,
+   "mjd": 44763.0,
+   "band": "I",
+   "emulsion": "IVN",
+   "filter": "RG715",
+   "pixel_arcsec": 1.009,
+   "peak_over_plate_max": 0.899,
+   "dmag": -0.053,
+   "dmag_err": 0.054,
+   "n_comp": 8,
+   "n_comp_fainter": 2,
+   "slope": 2.17,
+   "colour_term": 0.031,
+   "normal_mag": 11.918,
+   "plate_mag": 11.971,
+   "comp_loo": [
+    -0.092,
+    0.028,
+    0.049,
+    0.019,
+    -0.108,
+    0.009,
+    0.009,
+    0.007
+   ],
+   "comp_bprp": [
+    1.18,
+    1.41,
+    0.98,
+    1.64,
+    1.28,
+    0.91,
+    1.72,
+    0.97
+   ],
+   "check_6arcsec": {
+    "dmag": -0.034,
+    "dmag_err": 0.08,
+    "n_comp": 8
+   }
+  },
+  "poss2ukstu_red": {
+   "centroid_offset_arcsec": 0.33,
+   "series": "SERC-ER",
+   "plate": "A2BK",
+   "date_obs": "1992-06-05T13:02:00",
+   "decimalyear": 1992.426,
+   "mjd": 48778.0,
+   "band": "R",
+   "emulsion": "IIIaF",
+   "filter": "OG590",
+   "pixel_arcsec": 1.009,
+   "peak_over_plate_max": 0.99,
+   "dmag": -0.022,
+   "dmag_err": 0.06,
+   "n_comp": 10,
+   "n_comp_fainter": 5,
+   "slope": 2.54,
+   "colour_term": 0.045,
+   "normal_mag": 12.714,
+   "plate_mag": 12.736,
+   "comp_loo": [
+    -0.068,
+    -0.105,
+    -0.026,
+    0.104,
+    -0.035,
+    0.044,
+    0.033,
+    0.056,
+    -0.032,
+    -0.016
+   ],
+   "comp_bprp": [
+    0.76,
+    1.18,
+    1.41,
+    0.98,
+    0.98,
+    1.64,
+    1.28,
+    0.91,
+    1.72,
+    0.97
+   ],
+   "check_6arcsec": {
+    "dmag": 0.053,
+    "dmag_err": 0.132,
+    "n_comp": 10
+   }
+  },
+  "poss2ukstu_blue": {
+   "centroid_offset_arcsec": 0.11,
+   "series": "POSSII-J",
+   "plate": "A0TN",
+   "date_obs": "1994-03-09T11:17:00",
+   "decimalyear": 1994.184,
+   "mjd": 49420.0,
+   "band": "B",
+   "emulsion": "IIIaJ",
+   "filter": "GG395",
+   "pixel_arcsec": 1.009,
+   "peak_over_plate_max": 0.858,
+   "dmag": -0.05,
+   "dmag_err": 0.056,
+   "n_comp": 15,
+   "n_comp_fainter": 3,
+   "slope": 2.2,
+   "colour_term": 0.289,
+   "normal_mag": 14.928,
+   "plate_mag": 14.978,
+   "comp_loo": [
+    0.007,
+    -0.014,
+    -0.048,
+    0.108,
+    0.043,
+    -0.038,
+    0.009,
+    0.043,
+    -0.079,
+    -0.074,
+    -0.102,
+    0.06,
+    0.038,
+    0.03,
+    0.013
+   ],
+   "comp_bprp": [
+    0.76,
+    1.41,
+    0.98,
+    0.89,
+    0.92,
+    0.98,
+    0.98,
+    1.64,
+    1.23,
+    0.91,
+    1.13,
+    1.72,
+    0.97,
+    0.93,
+    0.88
+   ],
+   "check_6arcsec": {
+    "dmag": -0.09,
+    "dmag_err": 0.084,
+    "n_comp": 18
+   }
+  }
+ }
+}

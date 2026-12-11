@@ -1,0 +1,91 @@
+{
+ "ASAS-SN V": {
+  "n": 611,
+  "span": [
+   2014.26,
+   2018.72
+  ],
+  "median": 13.59,
+  "robust_sigma": 0.046,
+  "frac_fainter_0p3": 0.0,
+  "frac_fainter_0p5": 0.0,
+  "n_fainter_0p5": 0,
+  "faintest_point": 0.269,
+  "faintest_30d_median": {
+   "year": 2015.365,
+   "dmag": 0.162,
+   "err": 0.032,
+   "n": 15
+  },
+  "n_30d_bins": 41
+ },
+ "ASAS-SN g": {
+  "n": 2938,
+  "span": [
+   2018.02,
+   2026.7
+  ],
+  "median": 14.296,
+  "robust_sigma": 0.07,
+  "frac_fainter_0p3": 0.0041,
+  "frac_fainter_0p5": 0.0,
+  "n_fainter_0p5": 0,
+  "faintest_point": 0.429,
+  "faintest_30d_median": {
+   "year": 2021.732,
+   "dmag": 0.18,
+   "err": 0.032,
+   "n": 3
+  },
+  "n_30d_bins": 83
+ },
+ "ztf_oids": [
+  429109200004749,
+  429209200007056,
+  1474101100003427,
+  1474201100006051
+ ],
+ "ztf_cuts": "catflags == 0, airmass < 2.0; each ZTF field/CCD object (oid) shifted to the band's main-oid median",
+ "ZTF g rejected_airmass_ge_2": 14,
+ "ZTF g": {
+  "n": 312,
+  "span": [
+   2018.23,
+   2025.65
+  ],
+  "median": 14.225,
+  "robust_sigma": 0.064,
+  "frac_fainter_0p3": 0.0,
+  "frac_fainter_0p5": 0.0,
+  "n_fainter_0p5": 0,
+  "faintest_point": 0.285,
+  "faintest_30d_median": {
+   "year": 2019.064,
+   "dmag": 0.215,
+   "err": 0.038,
+   "n": 3
+  },
+  "n_30d_bins": 49
+ },
+ "ZTF r rejected_airmass_ge_2": 93,
+ "ZTF r": {
+  "n": 322,
+  "span": [
+   2018.22,
+   2025.64
+  ],
+  "median": 12.872,
+  "robust_sigma": 0.049,
+  "frac_fainter_0p3": 0.0,
+  "frac_fainter_0p5": 0.0,
+  "n_fainter_0p5": 0,
+  "faintest_point": 0.239,
+  "faintest_30d_median": {
+   "year": 2021.464,
+   "dmag": 0.153,
+   "err": 0.043,
+   "n": 10
+  },
+  "n_30d_bins": 43
+ }
+}
