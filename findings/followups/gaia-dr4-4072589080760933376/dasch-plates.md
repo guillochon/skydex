@@ -43,7 +43,7 @@ evidence:
 
 The parent finding gives a 99.3416 d eclipsing binary with a 0.48 mag primary eclipse in Gaia G, about 14 h long, and a secondary at phase 0.164. We asked whether the Harvard plates (DASCH) catch eclipses about 240-460 cycles earlier and so pin down the period. They do not. Too few plates reach the star, and the ephemeris is too uncertain that far back.
 
-![DASCH plates against the eclipse ephemeris](https://raw.githubusercontent.com/guillochon/skydex/followup-gaia-dr4-4072589080760933376-plates/findings/followups/gaia-dr4-4072589080760933376/assets/dasch-plates/dasch_eclipses.png)
+![DASCH plates against the eclipse ephemeris](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/followups/gaia-dr4-4072589080760933376/assets/dasch-plates/dasch_eclipses.png)
 
 - **Depth on the plates.** DASCH magnitudes are close to photographic B. The star is B = 15.22 (APASS), and its six Gaia transits average 0.33 mag over the central 14 h. Seven Gaia stars with G < 17 lie within 30 arcsec. They add 65% to the target's G-band flux. DASCH images blend them in, so the expected DASCH fade is 0.19 mag on average over the eclipse and 0.27 mag at the deepest point. An unblended star would show 0.33 and 0.48 mag.
 - **Plates that reach the star.** DASCH has 2,459 exposures of the field, but the median local limit is 13.15 mag. Only 146 exposures reach 15.9 mag, which is deep enough to see the star 0.7 mag fainter than normal. After quality cuts, 129 plates remain, from 1893 to 1953. Most are Metcalf (mf, 94) and rb (17) plates. No later plate is deep enough. Their scatter is 0.11 mag after a per-plate correction from comparison stars.
