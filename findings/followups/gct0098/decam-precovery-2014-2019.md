@@ -153,4 +153,4 @@ The DECam images are public InstCal CCDs from the NOIRLab Astro Data Archive, pr
 
 **MPC.** We have not reported these positions. `gct0098_precovery_ades_draft.psv` holds them in ADES format for the discoverer or the MPC to review. Archival W84 reports need the archive's SARC approval before submission.
 
-![GCT0098 DECam precoveries, residuals and 10 Myr dynamics](https://raw.githubusercontent.com/guillochon/skydex/followup-gct0098-precovery/findings/followups/gct0098/assets/decam-precovery-2014-2019/gct0098_precovery.png)
+![GCT0098 DECam precoveries, residuals and 10 Myr dynamics](https://raw.githubusercontent.com/macrogrants/skydex/d8823ba0a0f69d85835acee5850c04108feef9c4/findings/followups/gct0098/assets/decam-precovery-2014-2019/gct0098_precovery.png)
