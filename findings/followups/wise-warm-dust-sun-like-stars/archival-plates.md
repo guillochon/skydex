@@ -51,7 +51,7 @@ The question was whether any of the four stars dimmed, dipped or drifted in the 
 
 The stars are faint for plates. Their Gaia DR3 synthetic B magnitudes are 15.29 (J0528+7810), 15.35 (J0623+0053), 13.74 (J1655-5949) and 14.45 (J2221-0909). DASCH holds 2,949-3,409 plates of each field. The local limit reaches the star's B on 136, 193, 991 and 595 of them. Only J1655-5949 is well sampled.
 
-![Plate light curves of the four stars](https://raw.githubusercontent.com/guillochon/skydex/followup-wise-warm-dust-sun-like-stars-plates/findings/followups/wise-warm-dust-sun-like-stars/assets/archival-plates/plates_lightcurves.png)
+![Plate light curves of the four stars](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/followups/wise-warm-dust-sun-like-stars/assets/archival-plates/plates_lightcurves.png)
 
 Δm is positive when the star is fainter than normal. Blue: DASCH single plates and 5-yr medians. Grey: 5-yr medians of the comparison stars. Orange: DSS plates, labelled by band. Open squares are DSS values before the halo (J0623+0053) and crowding (J1655-5949) corrections described below.
 
