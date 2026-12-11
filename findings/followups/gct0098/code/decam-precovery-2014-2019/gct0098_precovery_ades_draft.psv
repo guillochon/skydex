@@ -1,0 +1,114 @@
+# version=2017
+# observatory
+! mpcCode W84
+# submitter
+! name J. Guillochon
+# observers
+! name D. Lang
+! name N. Ross
+# measurers
+! name J. Guillochon
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam images (CTIO Blanco 4m): DECaLS, DECam Legacy Survey of the SDSS Equatorial Sky, NOIRLab prop. 2014B-0404 (PI D. Schlegel).
+! line Positions from PSF fits on single exposures tied to Gaia DR3 field stars (astCat Gaia3).
+! line obsTime = DATE-OBS + 0.53 s + EXPTIME/2. No magnitudes reported.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat
+GCT0098|CCD|W84|2014-12-30T06:57:36.349Z|120.4091841|+5.2974095|0.054|0.054|Gaia3
+GCT0098|CCD|W84|2014-12-30T07:02:49.281Z|120.4091380|+5.2974000|0.111|0.111|Gaia3
+# observatory
+! mpcCode W84
+# submitter
+! name J. Guillochon
+# observers
+! name F. Valdes
+! name D. Herrera
+# measurers
+! name J. Guillochon
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam images (CTIO Blanco 4m): DECaLS, DECam Legacy Survey of the SDSS Equatorial Sky, NOIRLab prop. 2014B-0404 (PI D. Schlegel).
+! line Positions from PSF fits on single exposures tied to Gaia DR3 field stars (astCat Gaia3).
+! line obsTime = DATE-OBS + 0.53 s + EXPTIME/2. No magnitudes reported.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat
+GCT0098|CCD|W84|2018-10-16T08:56:18.926Z|130.4008943|+3.0878373|0.068|0.068|Gaia3
+# observatory
+! mpcCode W84
+# submitter
+! name J. Guillochon
+# observers
+! name B. Weaver
+# measurers
+! name J. Guillochon
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam images (CTIO Blanco 4m): DECaLS, DECam Legacy Survey of the SDSS Equatorial Sky, NOIRLab prop. 2014B-0404 (PI D. Schlegel).
+! line Positions from PSF fits on single exposures tied to Gaia DR3 field stars (astCat Gaia3).
+! line obsTime = DATE-OBS + 0.53 s + EXPTIME/2. No magnitudes reported.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat
+GCT0098|CCD|W84|2018-11-04T07:08:00.684Z|130.5641235|+2.9018402|0.062|0.062|Gaia3
+# observatory
+! mpcCode W84
+# submitter
+! name J. Guillochon
+# observers
+! name A. Meisner
+# measurers
+! name J. Guillochon
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam images (CTIO Blanco 4m): DECaLS, DECam Legacy Survey of the SDSS Equatorial Sky, NOIRLab prop. 2014B-0404 (PI D. Schlegel).
+! line Positions from PSF fits on single exposures tied to Gaia DR3 field stars (astCat Gaia3).
+! line obsTime = DATE-OBS + 0.53 s + EXPTIME/2. No magnitudes reported.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat
+GCT0098|CCD|W84|2018-12-30T06:16:16.620Z|130.0995723|+2.6574836|0.121|0.121|Gaia3
+# observatory
+! mpcCode W84
+# submitter
+! name J. Guillochon
+# observers
+! name J. Newman
+! name A. Meisner
+# measurers
+! name J. Guillochon
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam images (CTIO Blanco 4m): DECaLS, DECam Legacy Survey of the SDSS Equatorial Sky, NOIRLab prop. 2014B-0404 (PI D. Schlegel).
+! line NOIRLab Source Catalog DR2 position (astCat Gaia2).
+! line obsTime = DATE-OBS + 0.53 s + EXPTIME/2. No magnitudes reported.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat
+GCT0098|CCD|W84|2019-01-02T04:04:01.685Z|130.0442707|+2.6601951|0.167|0.167|Gaia2
+# observatory
+! mpcCode W84
+# submitter
+! name J. Guillochon
+# observers
+! name E. M. Mueller
+! name B. Blum
+# measurers
+! name J. Guillochon
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam images (CTIO Blanco 4m): DECaLS, DECam Legacy Survey of the SDSS Equatorial Sky, NOIRLab prop. 2014B-0404 (PI D. Schlegel).
+! line Positions from PSF fits on single exposures tied to Gaia DR3 field stars (astCat Gaia3).
+! line obsTime = DATE-OBS + 0.53 s + EXPTIME/2. No magnitudes reported.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat
+GCT0098|CCD|W84|2019-03-06T01:04:08.480Z|128.7405037|+3.0232831|0.134|0.134|Gaia3

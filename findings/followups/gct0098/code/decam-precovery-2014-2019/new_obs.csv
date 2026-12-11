@@ -1,0 +1,8 @@
+obsTime,ra,dec,rms,astCat,band,snr,src,propid,method
+2014-12-30T06:57:36.349Z,120.4091841,5.2974095,0.054,Gaia3,r,14.059,c4d_141230_065854_ooi_r_ls9,2014B-0404,"forced PSF fit on the CCD (OrbitSift v0.1.0 images.measure), Gaia DR3 tie"
+2014-12-30T07:02:49.281Z,120.4091380,5.2974000,0.111,Gaia3,g,7.438,c4d_141230_070410_ooi_g_ls9,2014B-0404,"forced PSF fit on the CCD (OrbitSift v0.1.0 images.measure), Gaia DR3 tie"
+2018-10-16T08:56:18.926Z,130.4008943,3.0878373,0.068,Gaia3,z,10.054,c4d_181016_085457_ooi_z_ls9,2014B-0404,"forced PSF fit on the CCD (OrbitSift v0.1.0 images.measure), Gaia DR3 tie"
+2018-11-04T07:08:00.684Z,130.5641235,2.9018402,0.062,Gaia3,r,10.581,c4d_181104_070735_ooi_r_ls9,2014B-0404,"forced PSF fit on the CCD (OrbitSift v0.1.0 images.measure), Gaia DR3 tie"
+2018-12-30T06:16:16.620Z,130.0995723,2.6574836,0.121,Gaia3,z,5.725,c4d_181230_061536_ooi_z_ls9,2014B-0404,"forced PSF fit on the CCD (OrbitSift v0.1.0 images.measure), Gaia DR3 tie"
+2019-01-02T04:04:01.685Z,130.0442707,2.6601951,0.167,Gaia2,g,7.726,c4d_190102_040307_ooi_g_ls9,2014B-0404,NOIRLab Source Catalog DR2 measurement c4d.808298.53.380
+2019-03-06T01:04:08.480Z,128.7405037,3.0232831,0.134,Gaia3,r,6.477,c4d_190306_010325_ooi_r_ls9,2014B-0404,"forced PSF fit on the CCD (OrbitSift v0.1.0 images.measure), Gaia DR3 tie"

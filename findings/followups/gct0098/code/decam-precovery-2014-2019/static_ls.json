@@ -1,0 +1,90 @@
+[
+ {
+  "file": "c4d_141230_065854_ooi_r_ls9.fits.fz",
+  "ra": 120.40918412995566,
+  "dec": 5.297409484606037,
+  "n_within_2arcsec": 0,
+  "nearest_arcsec": null,
+  "rows": []
+ },
+ {
+  "file": "c4d_141230_070410_ooi_g_ls9.fits.fz",
+  "ra": 120.40913804194093,
+  "dec": 5.297400022985652,
+  "n_within_2arcsec": 0,
+  "nearest_arcsec": null,
+  "rows": []
+ },
+ {
+  "file": "c4d_181014_085148_ooi_z_ls11.fits.fz",
+  "ra": 130.37443810976498,
+  "dec": 3.109355367307287,
+  "n_within_2arcsec": 0,
+  "nearest_arcsec": null,
+  "rows": []
+ },
+ {
+  "file": "c4d_181016_085457_ooi_z_ls9.fits.fz",
+  "ra": 130.4008943297657,
+  "dec": 3.087837256488959,
+  "n_within_2arcsec": 0,
+  "nearest_arcsec": null,
+  "rows": []
+ },
+ {
+  "file": "c4d_181104_070735_ooi_r_ls9.fits.fz",
+  "ra": 130.5641235173669,
+  "dec": 2.9018402061812743,
+  "n_within_2arcsec": 0,
+  "nearest_arcsec": null,
+  "rows": []
+ },
+ {
+  "file": "c4d_181230_061536_ooi_z_ls9.fits.fz",
+  "ra": 130.0995722814111,
+  "dec": 2.6574835596151343,
+  "n_within_2arcsec": 0,
+  "nearest_arcsec": null,
+  "rows": []
+ },
+ {
+  "file": "c4d_190306_010325_ooi_r_ls9.fits.fz",
+  "ra": 128.7405037070695,
+  "dec": 3.0232831117161028,
+  "n_within_2arcsec": 0,
+  "nearest_arcsec": null,
+  "rows": []
+ },
+ {
+  "file": "c4d_200106_073829_ooi_g_v1.fits.fz",
+  "ra": 132.2716059313849,
+  "dec": 2.0217216258727873,
+  "n_within_2arcsec": 0,
+  "nearest_arcsec": null,
+  "rows": []
+ },
+ {
+  "file": "c4d_200106_073929_ooi_r_v1.fits.fz",
+  "ra": 132.27158333321054,
+  "dec": 2.0217070948724545,
+  "n_within_2arcsec": 0,
+  "nearest_arcsec": null,
+  "rows": []
+ },
+ {
+  "file": "c4d_200228_004755_ooi_r_v1.fits.fz",
+  "ra": 131.16179175568072,
+  "dec": 2.324900780734559,
+  "n_within_2arcsec": 0,
+  "nearest_arcsec": null,
+  "rows": []
+ },
+ {
+  "file": "c4d_200315_004236_ooi_r_v1.fits.fz",
+  "ra": 130.9050512342063,
+  "dec": 2.46561004315465,
+  "n_within_2arcsec": 0,
+  "nearest_arcsec": null,
+  "rows": []
+ }
+]
