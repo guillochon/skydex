@@ -1,0 +1,4 @@
+2007-12-19: two-body minus N-body -0.06" E -0.06" N
+2010-01-01: two-body minus N-body -0.05" E -0.05" N
+2012-01-31: two-body minus N-body -0.04" E -0.04" N
+2016-01-01: two-body minus N-body -0.02" E -0.02" N

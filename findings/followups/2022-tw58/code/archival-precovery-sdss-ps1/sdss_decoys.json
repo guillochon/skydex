@@ -1,0 +1,9 @@
+{
+ "n_peaks": 1295,
+ "area_arcsec2": 456270.57907200005,
+ "density_per_arcsec2": 0.002838228146627108,
+ "strip_arcsec2": 17.56505040812579,
+ "expected_in_strip": 0.049853620465266583,
+ "decoy_fraction": 0.0525,
+ "n_decoys": 2000
+}

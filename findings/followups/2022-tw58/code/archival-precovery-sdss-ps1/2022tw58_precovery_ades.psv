@@ -1,0 +1,47 @@
+# version=2022
+# observatory
+! mpcCode 645
+! name Apache Point-Sloan Digital Sky Survey
+# submitter
+! name J. Guillochon
+! institution independent
+# observers
+! name Sloan Digital Sky Survey
+# measurers
+! name J. Guillochon
+# telescope
+! design Reflector
+! aperture 2.5
+! detector CCD
+! name SDSS 2.5-m
+# software
+! astrometry SDSS DR17 frames; PSF fit; local linear solution on Gaia DR3 (proper motions to epoch)
+# comment
+! line Archival precovery measurements; DRAFT, not submitted
+provID   |mode|stn|obsTime                 |ra         |dec        |rmsRA|rmsDec|astCat|mag  |band|remarks                           
+2022 TW58| CCD|645|2007-12-19T10:11:55.087Z|114.0065794|-12.5866767|0.073| 0.073| Gaia3|22.05|   i|SDSS run 7243 camcol 3 field 129 i
+2022 TW58| CCD|645|2007-12-19T10:10:43.370Z|114.0065932|-12.5866739|0.085| 0.085| Gaia3|22.32|   r|SDSS run 7243 camcol 3 field 129 r
+# observatory
+! mpcCode F51
+! name Pan-STARRS 1, Haleakala
+# submitter
+! name J. Guillochon
+! institution independent
+# observers
+! name Pan-STARRS1 Survey
+# measurers
+! name J. Guillochon
+# telescope
+! design Reflector
+! aperture 1.8
+! detector CCD
+! name Pan-STARRS1
+# software
+! astrometry PS1 DR2 warps minus stacks, per-night shift-and-stack; local linear solution on Gaia DR3
+# comment
+! line Archival precovery measurements; DRAFT, not submitted
+provID   |mode|stn|obsTime                 |ra         |dec        |rmsRA|rmsDec|astCat|mag  |band|remarks                                         
+2022 TW58| CCD|F51|2011-01-23T08:33:31.620Z|115.2387191|-13.3568352|0.121| 0.121| Gaia3|22.23|   i| PS1 warp stack 4 exp i, null-calibrated S/N 5.2
+2022 TW58| CCD|F51|2012-01-14T08:48:05.663Z|115.9410338|-13.6383001|0.164| 0.164| Gaia3|     |    |PS1 warp stack 4 exp ir, null-calibrated S/N 4.3
+2022 TW58| CCD|F51|2013-01-21T09:59:20.581Z|116.4280862|-13.8905493|0.102| 0.102| Gaia3|22.02|   i| PS1 warp stack 2 exp i, null-calibrated S/N 4.9
+2022 TW58| CCD|F51|2014-03-21T06:40:12.326Z|116.4384621|-13.8262549|0.159| 0.159| Gaia3|22.51|   g| PS1 warp stack 2 exp g, null-calibrated S/N 3.9

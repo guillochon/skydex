@@ -1,0 +1,6 @@
+{
+ "rows_near_path": 277276,
+ "candidates_inside_4sigma": 0,
+ "fit": "fit_final.npz",
+ "note": "PS1 DR2 mean-table objects with nDetections<=8 in 0.1-deg cells along the 2010-2014 path; candidates = rows inside the 4-sigma clone ellipse (plus row error) at their own epoch"
+}
