@@ -1,4 +1,4 @@
-"""N-body orbit fit for GCT0098: Sun + 8 planets from JPL DE440s, REBOUND IAS15, light time, topocentric W84.
+"""N-body orbit fit for GCT0098: Sun + 8 planets from JPL DE440s, REBOUND IAS15, light time, topocentric observer (W84 DECam, T09 Subaru).
 
 Used by fit_orbit.py (least squares + covariance) and predict.py (clones to past epochs).
 """
@@ -25,6 +25,7 @@ PLANETS = ["mercury", "venus", "earth", "mars", "jupiter", "saturn", "uranus", "
 
 SITES = {
     "W84": EarthLocation.from_geodetic(-70.80653 * u.deg, -30.16952 * u.deg, 2207 * u.m),  # Blanco/DECam
+    "T09": EarthLocation.from_geodetic(-155.47603 * u.deg, 19.82550 * u.deg, 4163 * u.m),  # Subaru/HSC
     "568": EarthLocation.from_geodetic(-155.4681 * u.deg, 19.8259 * u.deg, 4204 * u.m),  # Mauna Kea
     "F51": EarthLocation.from_geodetic(-156.2569 * u.deg, 20.7075 * u.deg, 3055 * u.m),  # PS1
     "309": EarthLocation.from_geodetic(-70.4045 * u.deg, -24.6272 * u.deg, 2635 * u.m),  # Paranal (VST)

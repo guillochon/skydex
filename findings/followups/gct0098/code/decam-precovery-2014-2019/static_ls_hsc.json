@@ -1,0 +1,74 @@
+[
+ {
+  "file": "CORR-0158142-008.fits",
+  "ra": 130.38324000754508,
+  "dec": 2.675000328826731,
+  "n_within_2arcsec": 0,
+  "nearest_arcsec": null,
+  "rows": []
+ },
+ {
+  "file": "CORR-0158150-052.fits",
+  "ra": 130.38306247018696,
+  "dec": 2.6749645660714987,
+  "n_within_2arcsec": 0,
+  "nearest_arcsec": null,
+  "rows": []
+ },
+ {
+  "file": "CORR-0168196-041.fits",
+  "ra": 128.67438828363882,
+  "dec": 3.0603794707506964,
+  "n_within_2arcsec": 0,
+  "nearest_arcsec": null,
+  "rows": []
+ },
+ {
+  "file": "CORR-0172214-015.fits",
+  "ra": 128.43155425419408,
+  "dec": 3.2662600923010996,
+  "n_within_2arcsec": 0,
+  "nearest_arcsec": null,
+  "rows": []
+ },
+ {
+  "file": "CORR-0172840-058.fits",
+  "ra": 128.42314750484678,
+  "dec": 3.2809948072979855,
+  "n_within_2arcsec": 0,
+  "nearest_arcsec": null,
+  "rows": []
+ },
+ {
+  "file": "CORR-0172842-058.fits",
+  "ra": 128.42314576471244,
+  "dec": 3.2810026370882,
+  "n_within_2arcsec": 0,
+  "nearest_arcsec": null,
+  "rows": []
+ },
+ {
+  "file": "CORR-0172880-015.fits",
+  "ra": 128.4230161551334,
+  "dec": 3.2812198748989725,
+  "n_within_2arcsec": 0,
+  "nearest_arcsec": null,
+  "rows": []
+ },
+ {
+  "file": "CORR-0172900-055.fits",
+  "ra": 128.4229061104209,
+  "dec": 3.2814125385093122,
+  "n_within_2arcsec": 0,
+  "nearest_arcsec": null,
+  "rows": []
+ },
+ {
+  "file": "CORR-0172920-095.fits",
+  "ra": 128.42281279188106,
+  "dec": 3.281568755765289,
+  "n_within_2arcsec": 0,
+  "nearest_arcsec": null,
+  "rows": []
+ }
+]

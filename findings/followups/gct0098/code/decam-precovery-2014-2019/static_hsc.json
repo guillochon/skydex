@@ -1,0 +1,237 @@
+[
+ {
+  "file": "CORR-0158142-008.fits",
+  "other": "CORR-0158150-052.fits",
+  "dt_d": 0.013241434993688017,
+  "mover_displacement": 0.6400065261283018,
+  "snr": null,
+  "note": "mover too close"
+ },
+ {
+  "file": "CORR-0158150-052.fits",
+  "other": "CORR-0158142-008.fits",
+  "dt_d": -0.013241434993688017,
+  "mover_displacement": 0.6623610191860746,
+  "snr": null,
+  "note": "mover too close"
+ },
+ {
+  "file": "CORR-0172214-015.fits",
+  "other": "CORR-0172840-058.fits",
+  "dt_d": 1.8368757650023326,
+  "mover_displacement": 61.034706500442155,
+  "snr": 0.25191948070015824
+ },
+ {
+  "file": "CORR-0172214-015.fits",
+  "other": "CORR-0172842-058.fits",
+  "dt_d": 1.8382794849967468,
+  "mover_displacement": 61.08113854576016,
+  "snr": 0.09570966230012383
+ },
+ {
+  "file": "CORR-0172214-015.fits",
+  "other": "CORR-0172880-015.fits",
+  "dt_d": 1.8661435849935515,
+  "mover_displacement": 62.00225509333549,
+  "snr": 0.15470999837449298
+ },
+ {
+  "file": "CORR-0172214-015.fits",
+  "other": "CORR-0172920-095.fits",
+  "dt_d": 1.9099619349944987,
+  "mover_displacement": 63.447460965540735,
+  "snr": -0.3926848934074624
+ },
+ {
+  "file": "CORR-0172840-058.fits",
+  "other": "CORR-0172214-015.fits",
+  "dt_d": -1.8368757650023326,
+  "mover_displacement": 61.00157153969773,
+  "snr": -0.16807145222111577
+ },
+ {
+  "file": "CORR-0172840-058.fits",
+  "other": "CORR-0172842-058.fits",
+  "dt_d": 0.001403719994414132,
+  "mover_displacement": 0.038247206562602165,
+  "snr": null,
+  "note": "mover too close"
+ },
+ {
+  "file": "CORR-0172840-058.fits",
+  "other": "CORR-0172880-015.fits",
+  "dt_d": 0.029267819991218857,
+  "mover_displacement": 0.9558619946401956,
+  "snr": null,
+  "note": "mover too close"
+ },
+ {
+  "file": "CORR-0172840-058.fits",
+  "other": "CORR-0172900-055.fits",
+  "dt_d": 0.05199850499047898,
+  "mover_displacement": 1.7061262026851578,
+  "snr": null,
+  "note": "mover too close"
+ },
+ {
+  "file": "CORR-0172840-058.fits",
+  "other": "CORR-0172920-095.fits",
+  "dt_d": 0.0730861699921661,
+  "mover_displacement": 2.4009800717624525,
+  "snr": -0.9291409787045554
+ },
+ {
+  "file": "CORR-0172842-058.fits",
+  "other": "CORR-0172214-015.fits",
+  "dt_d": -1.8382794849967468,
+  "mover_displacement": 61.02915656525041,
+  "snr": -0.44837967543834256
+ },
+ {
+  "file": "CORR-0172842-058.fits",
+  "other": "CORR-0172840-058.fits",
+  "dt_d": -0.001403719994414132,
+  "mover_displacement": 0.046667456340508645,
+  "snr": null,
+  "note": "mover too close"
+ },
+ {
+  "file": "CORR-0172842-058.fits",
+  "other": "CORR-0172880-015.fits",
+  "dt_d": 0.027864099996804725,
+  "mover_displacement": 0.9285354764123336,
+  "snr": null,
+  "note": "mover too close"
+ },
+ {
+  "file": "CORR-0172842-058.fits",
+  "other": "CORR-0172900-055.fits",
+  "dt_d": 0.050594784996064845,
+  "mover_displacement": 1.6787045716646176,
+  "snr": null,
+  "note": "mover too close"
+ },
+ {
+  "file": "CORR-0172842-058.fits",
+  "other": "CORR-0172920-095.fits",
+  "dt_d": 0.07168244999775197,
+  "mover_displacement": 2.373519274861061,
+  "snr": -0.8081557233691777
+ },
+ {
+  "file": "CORR-0172880-015.fits",
+  "other": "CORR-0172214-015.fits",
+  "dt_d": -1.8661435849935515,
+  "mover_displacement": 61.93927519419257,
+  "snr": 0.20079719821706743
+ },
+ {
+  "file": "CORR-0172880-015.fits",
+  "other": "CORR-0172840-058.fits",
+  "dt_d": -0.029267819991218857,
+  "mover_displacement": 0.9496945877516058,
+  "snr": null,
+  "note": "mover too close"
+ },
+ {
+  "file": "CORR-0172880-015.fits",
+  "other": "CORR-0172842-058.fits",
+  "dt_d": -0.027864099996804725,
+  "mover_displacement": 0.9032666745503206,
+  "snr": null,
+  "note": "mover too close"
+ },
+ {
+  "file": "CORR-0172880-015.fits",
+  "other": "CORR-0172900-055.fits",
+  "dt_d": 0.02273068499926012,
+  "mover_displacement": 0.7684298326529153,
+  "snr": null,
+  "note": "mover too close"
+ },
+ {
+  "file": "CORR-0172880-015.fits",
+  "other": "CORR-0172920-095.fits",
+  "dt_d": 0.04381835000094725,
+  "mover_displacement": 1.4632462596433313,
+  "snr": null,
+  "note": "mover too close"
+ },
+ {
+  "file": "CORR-0172900-055.fits",
+  "other": "CORR-0172214-015.fits",
+  "dt_d": -1.8888742699928116,
+  "mover_displacement": 62.73771098697863,
+  "snr": 0.22565252862979177
+ },
+ {
+  "file": "CORR-0172900-055.fits",
+  "other": "CORR-0172840-058.fits",
+  "dt_d": -0.05199850499047898,
+  "mover_displacement": 1.7481139348568104,
+  "snr": null,
+  "note": "mover too close"
+ },
+ {
+  "file": "CORR-0172900-055.fits",
+  "other": "CORR-0172842-058.fits",
+  "dt_d": -0.050594784996064845,
+  "mover_displacement": 1.7016835974239246,
+  "snr": null,
+  "note": "mover too close"
+ },
+ {
+  "file": "CORR-0172900-055.fits",
+  "other": "CORR-0172880-015.fits",
+  "dt_d": -0.02273068499926012,
+  "mover_displacement": 0.7806726973279704,
+  "snr": null,
+  "note": "mover too close"
+ },
+ {
+  "file": "CORR-0172900-055.fits",
+  "other": "CORR-0172920-095.fits",
+  "dt_d": 0.021087665001687128,
+  "mover_displacement": 0.6649893396151313,
+  "snr": null,
+  "note": "mover too close"
+ },
+ {
+  "file": "CORR-0172920-095.fits",
+  "other": "CORR-0172214-015.fits",
+  "dt_d": -1.9099619349944987,
+  "mover_displacement": 63.392392207938755,
+  "snr": -0.1909434527888005
+ },
+ {
+  "file": "CORR-0172920-095.fits",
+  "other": "CORR-0172840-058.fits",
+  "dt_d": -0.0730861699921661,
+  "mover_displacement": 2.4027798322279184,
+  "snr": -0.48693730433329024
+ },
+ {
+  "file": "CORR-0172920-095.fits",
+  "other": "CORR-0172842-058.fits",
+  "dt_d": -0.07168244999775197,
+  "mover_displacement": 2.3563469320333854,
+  "snr": 1.0131565744268793
+ },
+ {
+  "file": "CORR-0172920-095.fits",
+  "other": "CORR-0172880-015.fits",
+  "dt_d": -0.04381835000094725,
+  "mover_displacement": 1.4352214600769948,
+  "snr": null,
+  "note": "mover too close"
+ },
+ {
+  "file": "CORR-0172920-095.fits",
+  "other": "CORR-0172900-055.fits",
+  "dt_d": -0.021087665001687128,
+  "mover_displacement": 0.6849183964810295,
+  "snr": null,
+  "note": "mover too close"
+ }
+]

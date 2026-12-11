@@ -59,13 +59,13 @@ RET = AU.RETRIEVE
 get = AU.get
 
 
-def pred_fn_factory(fit):
+def pred_fn_factory(fit, stn="W84"):
     cache = {}
 
     def fn(mid):
         if mid not in cache:
             t = Time([mid], format="mjd", scale="utc")
-            ra, de, *_ = P.clone_track(fit, t, n=400, stn="W84")
+            ra, de, *_ = P.clone_track(fit, t, n=400, stn=stn)
             dx = ((ra[0] - ra[0, 0] + 180) % 360 - 180) * math.cos(math.radians(de[0, 0])) * 3600
             dy = (de[0] - de[0, 0]) * 3600
             C = np.cov(np.vstack([dx[1:], dy[1:]]))

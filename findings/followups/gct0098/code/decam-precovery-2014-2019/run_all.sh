@@ -15,9 +15,17 @@ python ssois_orbel.py fit_old.json ssois_1999_2020.tsv                     # CAD
 python measure_decam.py fit_old.json targets.csv decam_meas.json ccd       # forced PSF measurements on the CCDs
 python static_check.py decam_meas.json static_ls.json                      # Legacy Surveys DR10 coadd sources
 python decoys.py decam_meas.json decoys.json                               # decoy positions on the same CCDs
-python make_ades.py decam_meas.json nsc_match.json gct0098_precovery_ades_draft.psv new_obs.csv
+python make_ades.py decam_meas.json nsc_match.json ades_decam.psv new_obs_decam.csv     # DECam points only
+python fit_orbit.py gct0098.psv ades_decam.psv --out fit_decam.json         # fit with the DECam points (HSC predictions)
+# Subaru HSC: the HSC-SSP PDR3 Wide CORR CCDs listed in hsc_frames.csv, downloaded by a registered PDR3 user into hsc/
+# (not redistributed: HSC-SSP data policy). The other 7 SSOIS frames are SMOKA-only and were not retrieved.
+python measure_hsc.py fit_decam.json hsc hsc_meas.json                     # forced PSF measurements, Gaia DR3 tie
+python static_check.py hsc_meas.json static_ls_hsc.json                   # Legacy Surveys DR10 coadd sources
+python make_ades.py decam_meas.json nsc_match.json gct0098_precovery_ades_draft.psv new_obs.csv hsc_meas.json
 python fit_orbit.py gct0098.psv gct0098_precovery_ades_draft.psv --out fit_new.json
+python static_hsc.py fit_new.json hsc_meas.json hsc static_hsc.json       # the positions on the other HSC CCDs
+python decoys_hsc.py fit_new.json hsc_meas.json hsc decoys_hsc.json       # decoy positions on the HSC CCDs
 python compare.py fit_old.json fit_new.json gct0098_precovery_ades_draft.psv compare.json
 python classify_run.py fit_old.json classify_old.json
 python classify_run.py fit_new.json classify_new.json
-python figure.py fit_new.json gct0098_precovery_ades_draft.psv gct0098.psv decam_meas.json classify_new.json gct0098_precovery.png
+python figure.py fit_new.json gct0098_precovery_ades_draft.psv gct0098.psv decam_meas.json classify_new.json gct0098_precovery.png hsc_meas.json hsc

@@ -57,6 +57,32 @@ GCT0098|CCD|W84|2018-10-16T08:56:18.926Z|130.4008943|+3.0878373|0.068|0.068|Gaia
 trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat
 GCT0098|CCD|W84|2018-11-04T07:08:00.684Z|130.5641235|+2.9018402|0.062|0.062|Gaia3
 # observatory
+! mpcCode T09
+# submitter
+! name J. Guillochon
+# observers
+! name HSC-SSP Collaboration
+# measurers
+! name J. Guillochon
+# telescope
+! design Reflector
+! aperture 8.2
+! detector CCD
+# comment
+! line Archival Subaru HSC images: HSC-SSP PDR3 Wide calibrated CCDs (Aihara et al. 2022, PASJ 74, 247).
+! line Positions from PSF fits on single exposures tied to Gaia DR3 field stars (astCat Gaia3).
+! line obsTime = mean of MJD-STR and MJD-END (UTC). No magnitudes reported.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat
+GCT0098|CCD|T09|2018-12-12T12:42:54.747Z|130.3832400|+2.6750003|0.050|0.050|Gaia3
+GCT0098|CCD|T09|2018-12-12T13:01:58.807Z|130.3830625|+2.6749646|0.050|0.050|Gaia3
+GCT0098|CCD|T09|2019-03-10T07:42:09.387Z|128.6743883|+3.0603795|0.080|0.080|Gaia3
+GCT0098|CCD|T09|2019-04-03T09:38:51.830Z|128.4315543|+3.2662601|0.050|0.050|Gaia3
+GCT0098|CCD|T09|2019-04-05T05:43:57.896Z|128.4231475|+3.2809948|0.050|0.050|Gaia3
+GCT0098|CCD|T09|2019-04-05T05:45:59.178Z|128.4231458|+3.2810026|0.050|0.050|Gaia3
+GCT0098|CCD|T09|2019-04-05T06:26:06.636Z|128.4230162|+3.2812199|0.050|0.050|Gaia3
+GCT0098|CCD|T09|2019-04-05T06:58:50.567Z|128.4229061|+3.2814125|0.050|0.050|Gaia3
+GCT0098|CCD|T09|2019-04-05T07:29:12.541Z|128.4228128|+3.2815688|0.050|0.050|Gaia3
+# observatory
 ! mpcCode W84
 # submitter
 ! name J. Guillochon
