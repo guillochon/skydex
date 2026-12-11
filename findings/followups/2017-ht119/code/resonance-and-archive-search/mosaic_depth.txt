@@ -1,0 +1,3 @@
+ct2069908 2009-06-25T00:03:19.100 zp(G) 29.20 +- 0.03 (n 534)  5-sigma PSF depth G 22.16  forced flux -> mag 23.83
+ct2070361 2009-06-25T01:43:16.000 zp(G) 27.77 +- 0.04 (n 569)  5-sigma PSF depth G 21.21  forced flux -> mag 23.03
+ct2071295 2009-06-26T00:17:01.900 zp(G) 29.69 +- 0.03 (n 487)  5-sigma PSF depth G 22.38  forced flux -> mag 22.70

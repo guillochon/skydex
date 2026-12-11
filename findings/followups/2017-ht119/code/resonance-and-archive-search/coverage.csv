@@ -1,0 +1,40 @@
+utc_mid,instrument,file,ccd,band,exptime_s,depth5,V_pred,mag_pred,snr_expected,snr_forced,decoy_frac_ge,nsc_mover_within_1as,nsc_static_within_1p5as,verdict
+2009-06-25T00:03:19,"Mosaic-II (CTIO 4m), raw, reduced here",ct2069908.fits.fz,im6,VR (cal. to Gaia G),20.000,22.160,22.961,22.711,3.010,1.091,0.107,,,not detected at S/N >= 5
+2009-06-25T01:43:16,"Mosaic-II (CTIO 4m), raw, reduced here",ct2070361.fits.fz,im6,VR (cal. to Gaia G),20.000,21.210,22.961,22.711,1.255,0.945,0.150,,,too shallow (expected S/N < 3)
+2009-06-26T00:17:01,"Mosaic-II (CTIO 4m), raw, reduced here",ct2071295.fits.fz,im6,VR (cal. to Gaia G),30.000,22.380,22.963,22.713,3.680,3.762,0.060,,,not detected at S/N >= 5
+2014-05-17T07:01:37,DECam,c4d_140517_070342_ooi_r_ls11.fits.fz,N20,r,150.000,22.842,22.962,22.592,6.294,7.158,0.033,0,0,already in MPC (skydex discovery arc)
+2015-03-02T08:36:00,DECam,c4d_150302_083805_ooi_r_ls11.fits.fz,N17,r,150.000,23.977,23.058,22.688,16.385,13.583,0.077,1,0,already in MPC (skydex discovery arc)
+2017-05-31T04:26:53,DECam,c4d_170531_042830_ooi_g_ls11.fits.fz,N6,g,90.000,19.907,22.956,23.636,0.161,-2.578,0.830,0,0,too shallow (expected S/N < 3)
+2017-06-01T02:21:19,DECam,c4d_170601_022255_ooi_i_ls11.fits.fz,N6,i,90.000,21.951,22.956,22.186,4.030,-11.038,0.927,0,0,not detected at S/N >= 5
+2017-06-02T01:22:30,DECam,c4d_170602_012410_ooi_z_vx.fits.fz,N6,z,90.000,22.686,22.955,21.985,9.531,-5.197,0.923,0,0,blended with a static source (NSC/Legacy Surveys)
+2017-06-24T03:32:54,DECam,c4d_170624_033431_ooi_g_ls11.fits.fz,S26,g,90.000,21.183,22.987,23.667,0.508,-0.169,0.433,0,0,too shallow (expected S/N < 3)
+2017-07-01T02:11:17,DECam,c4d_170701_021255_ooi_g_vx.fits.fz,S26,g,90.000,22.104,22.999,23.679,1.172,1.838,0.073,0,0,too shallow (expected S/N < 3)
+2017-07-02T00:59:05,DECam,c4d_170702_010041_ooi_r_vx.fits.fz,S26,r,90.000,23.332,23.000,22.630,9.545,7.357,0.050,0,0,already in MPC (skydex discovery arc)
+2017-08-07T00:01:36,DECam,c4d_170807_000316_ooi_z_vx.fits.fz,S4,z,90.000,22.418,23.049,22.079,6.834,9.742,0.037,0,1,blended with a static source (NSC/Legacy Surveys)
+2017-08-07T03:27:39,DECam,c4d_170807_032918_ooi_z_v1.fits.fz,S29,z,90.000,22.387,23.049,22.079,6.641,14.662,0.017,0,1,blended with a static source (NSC/Legacy Surveys)
+2017-08-07T03:29:38,DECam,c4d_170807_033116_ooi_z_vx.fits.fz,S4,z,90.000,22.048,23.049,22.079,4.859,10.191,0.027,0,1,blended with a static source (NSC/Legacy Surveys)
+2018-05-11T09:31:27,DECam,c4d_180511_093112_ooi_i_decaps2.fits.fz,N25,i,30.000,21.879,22.990,22.220,3.650,4.059,0.080,0,0,not detected at S/N >= 5
+2018-05-11T09:32:27,DECam,c4d_180511_093212_ooi_z_decaps2.fits.fz,N25,z,30.000,21.466,22.990,22.020,3.002,2.915,0.057,0,0,not detected at S/N >= 5
+2018-05-12T05:01:50,DECam,c4d_180512_050135_ooi_r_v1.fits.fz,S30,r,30.000,22.770,22.989,22.619,5.749,3.592,0.057,0,1,already in MPC (skydex discovery arc)
+2018-05-12T05:02:53,DECam,c4d_180512_050238_ooi_r_decaps2.fits.fz,N25,r,30.000,22.796,22.989,22.619,5.885,4.090,0.063,0,1,blended with a static source (NSC/Legacy Surveys)
+2018-05-12T05:04:26,DECam,c4d_180512_050338_ooi_g_decaps2.fits.fz,N25,g,96.000,23.484,22.989,23.669,4.216,3.570,0.063,0,1,already in MPC (skydex discovery arc)
+2018-05-12T08:29:21,DECam,c4d_180512_082906_ooi_z_v1.fits.fz,S29,z,30.000,22.551,22.989,22.019,8.163,2.549,0.063,0,2,blended with a static source (NSC/Legacy Surveys)
+2018-05-12T08:30:19,DECam,c4d_180512_083004_ooi_i_v1.fits.fz,S29,i,30.000,22.589,22.989,22.219,7.035,4.659,0.047,0,2,blended with a static source (NSC/Legacy Surveys)
+2019-04-28T08:29:21,DECam,c4d_190428_082906_ooi_Y_decaps2.fits.fz,S30,Y,30.000,21.889,23.016,21.946,4.744,1.163,0.160,0,0,not detected at S/N >= 5
+2019-04-28T08:30:20,DECam,c4d_190428_083005_ooi_Y_decaps2.fits.fz,N26,Y,30.000,20.825,23.016,21.946,1.780,1.798,0.077,0,0,too shallow (expected S/N < 3)
+2019-04-29T07:54:31,DECam,c4d_190429_075416_ooi_Y_decaps2.fits.fz,S29,Y,30.000,22.135,23.015,21.945,5.955,0.363,0.243,0,6,blended with a static source (NSC/Legacy Surveys)
+2019-04-29T07:55:31,DECam,c4d_190429_075516_ooi_z_decaps2.fits.fz,S29,z,30.000,22.776,23.015,22.045,9.804,-3.210,0.843,0,6,blended with a static source (NSC/Legacy Surveys)
+2019-04-29T07:56:31,DECam,c4d_190429_075616_ooi_i_v1.fits.fz,S29,i,30.000,22.904,23.015,22.245,9.179,-3.197,0.797,0,6,blended with a static source (NSC/Legacy Surveys)
+2019-04-29T07:57:30,DECam,c4d_190429_075715_ooi_i_v1.fits.fz,N25,i,30.000,22.529,23.015,22.245,6.496,-6.569,0.880,0,6,blended with a static source (NSC/Legacy Surveys)
+2019-04-29T07:58:29,DECam,c4d_190429_075814_ooi_z_v1.fits.fz,N25,z,30.000,22.164,23.015,22.045,5.580,-3.621,0.853,0,6,blended with a static source (NSC/Legacy Surveys)
+2019-04-29T07:59:29,DECam,c4d_190429_075914_ooi_Y_v1.fits.fz,N25,Y,30.000,21.291,23.015,21.945,2.737,-0.717,0.587,0,6,too shallow (expected S/N < 3)
+2019-04-30T05:29:59,DECam,c4d_190430_052911_ooi_g_v1.fits.fz,S29,g,96.000,18.269,23.013,23.693,0.034,-0.361,0.610,0,0,too shallow (expected S/N < 3)
+2019-04-30T05:31:31,DECam,c4d_190430_053116_ooi_r_decaps2.fits.fz,S29,r,30.000,19.682,23.013,22.643,0.327,0.693,0.273,0,0,too shallow (expected S/N < 3)
+2019-04-30T05:32:29,DECam,c4d_190430_053214_ooi_r_v1.fits.fz,N25,r,30.000,19.839,23.013,22.643,0.378,0.588,0.227,0,0,too shallow (expected S/N < 3)
+2019-04-30T05:34:01,DECam,c4d_190430_053313_ooi_g_v1.fits.fz,N25,g,96.000,20.621,23.013,23.693,0.295,-0.372,0.597,0,0,too shallow (expected S/N < 3)
+2019-05-01T05:00:23,DECam,c4d_190501_045935_ooi_g_decaps2.fits.fz,S29,g,96.000,21.751,23.012,23.692,0.836,1.703,0.093,0,0,too shallow (expected S/N < 3)
+2019-05-01T05:01:54,DECam,c4d_190501_050139_ooi_r_v1.fits.fz,S29,r,30.000,21.739,23.012,22.642,2.177,1.811,0.093,0,0,too shallow (expected S/N < 3)
+2019-05-01T05:02:53,DECam,c4d_190501_050238_ooi_r_v1.fits.fz,N25,r,30.000,22.013,23.012,22.642,2.803,2.181,0.090,0,0,too shallow (expected S/N < 3)
+2019-05-01T05:04:26,DECam,c4d_190501_050338_ooi_g_v1.fits.fz,N25,g,96.000,22.759,23.012,23.692,2.117,1.961,0.090,0,0,already in MPC (skydex discovery arc)
+2019-06-08T06:33:34,DECam,c4d_190608_063249_ooi_g_v1.fits.fz,N22,g,90.000,22.663,22.965,23.645,2.024,3.270,0.077,0,0,already in MPC (skydex discovery arc)
+2022-09-18T23:51:03,DECam,c4d_220918_235018_ooi_i_v1.fits.fz,N19,i,90.000,21.242,23.088,22.318,1.857,-0.148,0.313,0,0,too shallow (expected S/N < 3)
