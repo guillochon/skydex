@@ -1,7 +1,7 @@
 ---
 parent: decam-etno-psdn01
 id: archive-precovery-audit
-title: "No archive image before 2019 can detect PSDN01; the PS1 2009-2014 stack does not reach 3 sigma, so the 6-year DECam orbit stands (a = 730.4 ± 1.9 au)"
+title: "No archive image before 2019 is deep enough; PS1 stack gives 1.6 sigma; DECam-only orbit a = 730.4 ± 1.9 au"
 kind: audit
 author: James Guillochon (@guillochon)
 date: 2026-12-10
