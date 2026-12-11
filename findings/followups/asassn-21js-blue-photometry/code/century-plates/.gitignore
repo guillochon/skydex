@@ -1,0 +1,6 @@
+dss/
+dasch_sess/
+dasch_lc/*.ecsv
+asassn_raw.csv
+dasch_lightcurve_*.csv
+century_lightcurve.png
