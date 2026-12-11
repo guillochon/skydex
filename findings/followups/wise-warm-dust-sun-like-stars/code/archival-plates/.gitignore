@@ -1,0 +1,6 @@
+dss/
+dasch_sess/
+dasch_lc/*/*.ecsv
+dasch_lightcurve_allseries.csv
+plates_lightcurves.png
+__pycache__/
