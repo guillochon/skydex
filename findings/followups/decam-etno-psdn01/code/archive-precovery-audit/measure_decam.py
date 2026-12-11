@@ -3,19 +3,19 @@
 Per exposure:
   1. Mid-exposure UTC = MJD-OBS + EXPTIME/2. Predicted topocentric (W84) RA/Dec from the N-body clone cloud.
   2. Astrometry: Gaia DR3 stars (G 15.5-21, RUWE < 1.4) within 3' moved to the epoch with their proper motions;
-     each star centroided with a 2-D Gaussian; a local affine correction of the CP TPV WCS (shift if < 8 stars),
+     each star centroided with a 2-D Gaussian; a local affine correction of the Community Pipeline TPV WCS (astropy) (shift if < 8 stars),
      3-sigma clipped; its residual RMS / sqrt(N) is the WCS error.
   3. Photometry: Gaussian PSF of the median star width. PSF-fit fluxes of PS1 DR2 stars (r/i/z/g 16-21) give the
      zero point. Forced PSF flux at the predicted pixel; the noise is the robust scatter of the same forced flux at
      400 decoy positions in the stamp away from sources (an empirical S/N that includes correlated noise).
   4. If forced S/N >= 3: free 2-D Gaussian fit (fixed width) near the prediction -> position and its error
      (fit covariance with the empirical noise, plus the WCS error, in quadrature).
-  5. Static check: the Legacy Surveys DR10 coadd flux at the same position (a star or galaxy there would show).
+  5. Static check: distance to the nearest Gaia DR3 and PS1 DR2 source, and whether the source mask covers the target.
   6. Decoys: the fraction of decoy positions with forced S/N above the target's (chance of a noise or static peak).
 
     python measure_decam.py TRACK.npz EXPOSURES.json CACHE_DIR OUT.json STAMP_DIR
 """
-import io, json, math, sys, time, urllib.parse, urllib.request
+import json, math, sys, time, urllib.parse, urllib.request
 from pathlib import Path
 
 import numpy as np
@@ -23,11 +23,10 @@ from scipy import ndimage
 from scipy.optimize import least_squares
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import archive as AR
 import trackeph as T
 
 trk = T.Track(sys.argv[1])
-T.patch_p9watch(trk.pv.shape[1])
-from p9watch import decam, precovery as P
 
 exps = json.load(open(sys.argv[2]))
 cache = Path(sys.argv[3]); outp = Path(sys.argv[4]); sdir = Path(sys.argv[5]); sdir.mkdir(parents=True, exist_ok=True)
@@ -149,8 +148,8 @@ for e in exps:
     pra, pdec = float(ra[0, 0]), float(dec[0, 0])
     dx_cl = ((ra[0, 1:] - pra + 180) % 360 - 180) * math.cos(math.radians(pdec)) * 3600
     dy_cl = (dec[0, 1:] - pdec) * 3600
-    w = decam.TPV(h1)
-    x, y = w.pix(pra, pdec)
+    wcs = AR.wcs_from_dict(h1)
+    x, y = (float(v) for v in wcs.all_world2pix(pra, pdec, 0))
     ny, nx = img.shape
     rec.update(expnum=expnum, ccd=h1.get("CCDNUM"), extname=h1.get("EXTNAME"), propid=h0.get("PROPID"),
                utc_mid=utc, mjd_mid=mjd_mid, pred_ra=pra, pred_dec=pdec, pred_sig=[float(np.std(dx_cl)), float(np.std(dy_cl))],
@@ -175,14 +174,14 @@ for e in exps:
         pmra, pmdec = s0["pmra"] or 0.0, s0["pmdec"] or 0.0
         gra = s0["ra"] + pmra * dt_yr / 3.6e6 / math.cos(math.radians(s0["dec"]))
         gde = s0["dec"] + pmdec * dt_yr / 3.6e6
-        sx, sy = w.pix(gra, gde)
+        sx, sy = (float(v) for v in wcs.all_world2pix(gra, gde, 0))
         r = gfit(im, float(sx), float(sy), 1.5, half=7, free_s=True)
         if r is None:
             continue
         p, cov, rr = r
         if p[2] <= 0 or not (0.8 < p[4] < 5) or np.nanmax(img[int(round(p[1])) - 2:int(round(p[1])) + 3, int(round(p[0])) - 2:int(round(p[0])) + 3]) > 0.8 * sat:
             continue
-        mra, mde = w.sky(p[0], p[1])
+        mra, mde = (float(v) for v in wcs.all_pix2world(p[0], p[1], 0))
         meas.append(dict(x=p[0], y=p[1], s=p[4], amp=p[2], g=s0["phot_g_mean_mag"],
                          dra=float(((mra - gra + 180) % 360 - 180) * math.cos(math.radians(gde)) * 3600),
                          dde=float((mde - gde) * 3600), ex=math.sqrt(max(cov[0, 0], 0)) * PIX))
@@ -218,7 +217,7 @@ for e in exps:
         mag = s0.get(f"{band}MeanPSFMag")
         if mag is None or mag < 0 or not (16 < mag < 21):
             continue
-        sx, sy = w.pix(s0["raMean"], s0["decMean"])
+        sx, sy = (float(v) for v in wcs.all_world2pix(s0["raMean"], s0["decMean"], 0))
         if not (25 <= sx < nx - 25 and 25 <= sy < ny - 25):
             continue
         if np.nanmax(img[int(sy) - 3:int(sy) + 4, int(sx) - 3:int(sx) + 4]) > 0.8 * sat:
@@ -235,7 +234,7 @@ for e in exps:
         zp, zp_err = float(h0.get("MAGZERO", 25)) + 2.5 * math.log10(float(h0["EXPTIME"])), 0.1
     rec.update(zp=zp, zp_err=zp_err, n_zp=int(len(zps)))
     # --- decoys: forced flux at random source-free positions
-    sig0 = P._robust_sigma(im[max(0, int(y) - 300):int(y) + 300, max(0, int(x) - 300):int(x) + 300])
+    sig0 = AR.robust_sigma(im[max(0, int(y) - 300):int(y) + 300, max(0, int(x) - 300):int(x) + 300])
     src = ndimage.binary_dilation(np.nan_to_num(im) > 4 * sig0, iterations=6) | ndimage.binary_dilation(bad, iterations=3)
     rng = np.random.default_rng(int(expnum))
     dec_f = []
@@ -251,7 +250,7 @@ for e in exps:
         if np.isfinite(fl):
             dec_f.append(fl)
     dec_f = np.array(dec_f)
-    noise = P._robust_sigma(dec_f)
+    noise = AR.robust_sigma(dec_f)
     f0 = forced(im, float(x), float(y), s_psf)
     snr = f0 / noise if noise > 0 else np.nan
     rec.update(forced_flux=f0, forced_noise=noise, snr_forced=snr, n_decoys=int(len(dec_f)),
@@ -263,31 +262,12 @@ for e in exps:
     rec["nearest_gaia_arcsec"] = min(gd) if gd else None
     rec["nearest_ps1_arcsec"] = min(pd_) if pd_ else None
     rec["source_mask_at_target"] = bool(src[int(round(y)) - 2:int(round(y)) + 3, int(round(x)) - 2:int(round(x)) + 3].any())
-    # --- static check: Legacy Surveys DR10 coadd at the predicted position (same band)
-    try:
-        ht, tm = decam.ls_template(pra, pdec, band, 64, "ls-dr10")
-        tw = P.TanWCS(ht)
-        tx, ty = tw.pix(pra, pdec)
-        tmz = tm - np.nanmedian(tm)
-        sig_t = P._robust_sigma(tmz)
-        ft = forced(tmz, float(tx), float(ty), 1.3 / 2.3548 / 0.262)
-        dts = []
-        for _ in range(200):
-            xx, yy = rng.uniform(22, 42), rng.uniform(22, 42)
-            v = forced(tmz, xx, yy, 1.3 / 2.3548 / 0.262)
-            if np.isfinite(v):
-                dts.append(v)
-        rec["ls_template_mag"] = (25 - 2.5 * math.log10(ft)) if ft > 0 else None
-        rec["ls_template_snr"] = float(ft / P._robust_sigma(np.array(dts))) if dts else None
-    except Exception as ex:
-        rec["ls_template_snr"] = None
-        rec["ls_template_err"] = str(ex)[:100]
     # --- centroid
     if np.isfinite(snr) and snr >= 3.0:
         r = gfit(im, float(x), float(y), s_psf, half=6)
         if r is not None and r[0][2] > 0 and math.hypot(r[0][0] - x, r[0][1] - y) < 2.9:
             p, cov, rr = r
-            mra, mde = w.sky(p[0], p[1])
+            mra, mde = (float(v) for v in wcs.all_pix2world(p[0], p[1], 0))
             ra_c = mra - corr[0] / 3600 / math.cos(math.radians(mde))
             de_c = mde - corr[1] / 3600
             err_ra = math.hypot(math.sqrt(cov[0, 0]) * PIX, wcs_err[0])
@@ -298,15 +278,13 @@ for e in exps:
             rec.update(cen_x=float(p[0]), cen_y=float(p[1]), ra=float(ra_c), dec=float(de_c), err_ra=err_ra, err_dec=err_de,
                        off_pred=[float(((ra_c - pra + 180) % 360 - 180) * math.cos(math.radians(pdec)) * 3600),
                                  float((de_c - pdec) * 3600)])
-    # stamp PNG
+    # 81 x 81 pixel stamp around the prediction (for inspection; not part of the tables)
     st = im[int(y) - 40:int(y) + 41, int(x) - 40:int(x) + 41]
-    s_ = P._robust_sigma(st)
-    if st.size and np.isfinite(s_):
-        P.write_png(sdir / f"decam_{expnum}_{band}.png", st, -2 * s_, 6 * s_, scale=3, mark=(x - (int(x) - 40), y - (int(y) - 40)))
+    if st.size:
         np.save(sdir / f"stamp_{expnum}.npy", st.astype(np.float32))
     rec["status"] = "measured"
     results.append(rec)
     print({k: (round(v, 4) if isinstance(v, float) else v) for k, v in rec.items() if k in (
         "file", "expnum", "band", "utc_mid", "snr_forced", "mag_forced", "depth5", "off_pred", "err_ra", "known",
-        "decoy_frac_above", "ls_template_snr", "gaia_used", "gaia_rms", "fwhm_arcsec", "edge_pix")}, flush=True)
+        "decoy_frac_above", "gaia_used", "gaia_rms", "fwhm_arcsec", "edge_pix")}, flush=True)
 outp.write_text(json.dumps(results, indent=1, default=float))

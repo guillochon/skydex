@@ -2,81 +2,81 @@
  "exposures": [
   {
    "file": "c4d_190124_054552_ooi_z_v1.fits.fz",
-   "mjd": 58507.24087962963,
+   "mjd": 58507.24088561343,
    "in_nsc": false,
    "nearest": []
   },
   {
    "file": "c4d_190124_055317_ooi_z_v1.fits.fz",
-   "mjd": 58507.24603009259,
+   "mjd": 58507.24603598379,
    "in_nsc": false,
    "nearest": []
   },
   {
    "file": "c4d_190125_044425_ooi_z_v1.fits.fz",
-   "mjd": 58508.19790509259,
+   "mjd": 58508.1979059375,
    "in_nsc": false,
    "nearest": []
   },
   {
    "file": "c4d_190125_071304_ooi_z_v1.fits.fz",
-   "mjd": 58508.30107638889,
+   "mjd": 58508.30108604167,
    "in_nsc": false,
    "nearest": []
   },
   {
    "file": "c4d_190126_013835_ooi_r_v1.fits.fz",
-   "mjd": 58509.06893518519,
+   "mjd": 58509.06894615741,
    "in_nsc": false,
    "nearest": []
   },
   {
    "file": "c4d_190126_021821_ooi_r_vx.fits.fz",
-   "mjd": 58509.09643518519,
+   "mjd": 58509.096438148146,
    "in_nsc": false,
    "nearest": []
   },
   {
    "file": "c4d_190126_031408_ooi_r_vx.fits.fz",
-   "mjd": 58509.134988425925,
+   "mjd": 58509.1349983912,
    "in_nsc": false,
    "nearest": []
   },
   {
    "file": "c4d_190127_034913_ooi_r_v1.fits.fz",
-   "mjd": 58510.15935185185,
+   "mjd": 58510.159356689815,
    "in_nsc": false,
    "nearest": []
   },
   {
    "file": "c4d_190208_063737_ooi_g_v1.fits.fz",
-   "mjd": 58522.27664351852,
+   "mjd": 58522.27665314815,
    "in_nsc": false,
    "nearest": []
   },
   {
    "file": "c4d_190213_042812_ooi_g_v1.fits.fz",
-   "mjd": 58527.18677083333,
+   "mjd": 58527.18677414352,
    "in_nsc": false,
    "nearest": []
   },
   {
    "file": "c4d_190214_030722_ooi_i_v1.fits.fz",
-   "mjd": 58528.130636574075,
+   "mjd": 58528.13064603009,
    "in_nsc": true,
    "nearest": [
     [
-     4.795627542238382,
+     4.795346396346715,
      "i",
      19.046944
     ],
     [
-     9.014294744320264,
+     9.0149466758636,
      "i",
      22.329756
     ],
     [
-     11.438484005887474,
+     11.43820672091061,
      "i",
      19.49243
     ]
@@ -86,57 +86,112 @@
  "coverage": [
   {
    "date": "2010-02-01",
-   "ra": 111.18943738862303,
-   "dec": -7.9407538006517395,
-   "nsc_objects_r15arcmin": 0
+   "ra": 111.18946752635955,
+   "dec": -7.940775686102476,
+   "nsc_objects_r15arcmin": 0,
+   "nsc_nights_r3arcmin": [],
+   "body_distance_deg": [],
+   "min_body_distance_deg": null
   },
   {
    "date": "2011-02-01",
-   "ra": 112.64565791887837,
-   "dec": -8.224472425807237,
-   "nsc_objects_r15arcmin": 0
+   "ra": 112.64568737614906,
+   "dec": -8.224494288521795,
+   "nsc_objects_r15arcmin": 0,
+   "nsc_nights_r3arcmin": [],
+   "body_distance_deg": [],
+   "min_body_distance_deg": null
   },
   {
    "date": "2012-02-01",
-   "ra": 114.14703812897199,
-   "dec": -8.51099360643338,
-   "nsc_objects_r15arcmin": 0
+   "ra": 114.1470668201302,
+   "dec": -8.51101543079699,
+   "nsc_objects_r15arcmin": 0,
+   "nsc_nights_r3arcmin": [],
+   "body_distance_deg": [],
+   "min_body_distance_deg": null
   },
   {
    "date": "2013-02-01",
-   "ra": 115.67700102776504,
-   "dec": -8.794416809115194,
-   "nsc_objects_r15arcmin": 0
+   "ra": 115.67702958252848,
+   "dec": -8.794438657507644,
+   "nsc_objects_r15arcmin": 0,
+   "nsc_nights_r3arcmin": [],
+   "body_distance_deg": [],
+   "min_body_distance_deg": null
   },
   {
    "date": "2014-02-01",
-   "ra": 117.27142803539633,
-   "dec": -9.086621679309737,
-   "nsc_objects_r15arcmin": 0
+   "ra": 117.27145566452793,
+   "dec": -9.086643457840974,
+   "nsc_objects_r15arcmin": 0,
+   "nsc_nights_r3arcmin": [],
+   "body_distance_deg": [],
+   "min_body_distance_deg": null
   },
   {
    "date": "2015-02-01",
-   "ra": 118.91328407226547,
-   "dec": -9.380956294673071,
-   "nsc_objects_r15arcmin": 9450
+   "ra": 118.9133106750668,
+   "dec": -9.380977987520065,
+   "nsc_objects_r15arcmin": 9452,
+   "nsc_nights_r3arcmin": [],
+   "body_distance_deg": [],
+   "min_body_distance_deg": null
   },
   {
    "date": "2016-02-01",
-   "ra": 120.60276766850201,
-   "dec": -9.676634316777367,
-   "nsc_objects_r15arcmin": 25621
+   "ra": 120.60279314223587,
+   "dec": -9.676655909031926,
+   "nsc_objects_r15arcmin": 25620,
+   "nsc_nights_r3arcmin": [
+    "2012-12-14",
+    "2012-12-14",
+    "2012-12-14",
+    "2013-02-03",
+    "2014-04-19",
+    "2014-04-20",
+    "2014-04-20",
+    "2019-02-13"
+   ],
+   "body_distance_deg": [
+    4.07,
+    4.07,
+    4.07,
+    4.97,
+    4.12,
+    4.12,
+    4.12,
+    5.1
+   ],
+   "min_body_distance_deg": 4.07
   },
   {
    "date": "2017-02-01",
-   "ra": 122.32120756005554,
-   "dec": -9.966491261425666,
-   "nsc_objects_r15arcmin": 7392
+   "ra": 122.32123261238391,
+   "dec": -9.966512817122828,
+   "nsc_objects_r15arcmin": 7393,
+   "nsc_nights_r3arcmin": [
+    "2019-02-13",
+    "2019-02-14"
+   ],
+   "body_distance_deg": [
+    3.38,
+    3.36
+   ],
+   "min_body_distance_deg": 3.36
   },
   {
    "date": "2018-02-01",
-   "ra": 124.10719945465539,
-   "dec": -10.261376958634612,
-   "nsc_objects_r15arcmin": 9367
+   "ra": 124.10722317549828,
+   "dec": -10.261398384380664,
+   "nsc_objects_r15arcmin": 9367,
+   "nsc_nights_r3arcmin": [
+    "2019-02-14"
+   ],
+   "body_distance_deg": [
+    1.58
+   ],
+   "min_body_distance_deg": 1.58
   }
  ]
 }

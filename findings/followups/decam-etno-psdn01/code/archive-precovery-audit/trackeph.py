@@ -2,10 +2,9 @@
 
 Track(npz).radec(utc_times, stn) -> ra, dec arrays (n_times, n_particles), plus r_helio, delta, phase angle.
 Track.ellipse(...) -> nominal RA/Dec, 1-sigma ellipse (a, b arcsec, PA east of north), V.
-Also an adapter (P9Track) so that p9watch functions (dossier.ephemeris, precovery.cones, decam.find_exposures)
-run on this N-body clone cloud instead of p9watch's two-body fit.
+Track.ellipse(..., stn="500") with stn "500" is geocentric (used for the archive searches).
 """
-import os, math, sys
+import math, sys
 from pathlib import Path
 
 import numpy as np
@@ -42,7 +41,6 @@ class Track:
         jd, obs = O.observer_bary(utc, stns)
         pv = self.bary(jd)
         ra, dec, delta = O.radec_from(pv, obs)
-        sun = np.array([O.sun_state(float(j))[:3] for j in jd]) if len(jd) < 200 else None
         return jd, obs, pv, ra, dec, delta
 
     def ellipse(self, utc, stn="500"):
@@ -66,54 +64,3 @@ class Track:
                             max_off=float(np.max(np.hypot(dx, dy))), r=float(rh), delta=float(de), alpha=alpha,
                             V=O.v_mag(H_V, rh, de, alpha)))
         return out
-
-
-class P9Track:
-    """Duck-typed stand-in for p9watch.dossier.Track: p = index of the nominal particle; dirs(t, P) with P an
-    array of particle indices (as drawn by the patched samples()). Times are MJD (UTC ~ TAI here, < 0.01")."""
-
-    def __init__(self, track, rms=0.1):
-        self.track = track
-        self.p = np.zeros(1)
-        self.cov = None
-        self.rms = rms
-        self.sigma = rms
-
-    def _dirs(self, mjd, idx):
-        from astropy.time import Time
-        t = np.atleast_1d(np.asarray(mjd, float))
-        tt = Time(t, format="mjd", scale="utc")
-        jd = tt.tdb.jd
-        from astropy.coordinates import get_body_barycentric
-        e = get_body_barycentric("earth", tt.tdb).xyz.to_value("au").T
-        s = get_body_barycentric("sun", tt.tdb).xyz.to_value("au").T
-        pv = self.track.bary(jd)[:, idx, :]                   # (m, k, 6)
-        r, v = pv[..., :3], pv[..., 3:]
-        g = r - e[:, None, :]
-        for _ in range(2):
-            lt = np.linalg.norm(g, axis=-1) / O.C_AU_DAY
-            g = r - v * lt[..., None] - e[:, None, :]
-        Rg = np.linalg.norm(g, axis=-1)
-        R = np.linalg.norm(r - s[:, None, :], axis=-1)
-        u = g / Rg[..., None]
-        return np.swapaxes(u, 0, 1), R.T, Rg.T                 # (k, m, 3), (k, m)
-
-    def dirs(self, t, p=None):
-        if p is None or np.ndim(p) == 1:
-            u, R, Rg = self._dirs(t, np.array([0]))
-            return u[0], R[0], Rg[0]
-        return self._dirs(t, np.asarray(p[:, 0], int))
-
-
-def patch_p9watch(n_particles):
-    """Make dossier.samples draw clones from the N-body cloud."""
-    sys.path.insert(0, os.environ.get("P9WATCH_PATH", "p9watch-src"))  # p9watch package (J. Guillochon; not public)
-    from p9watch import dossier
-
-    def samples(tr, t, n_mc=1000, seed=0):
-        rng = np.random.default_rng(seed)
-        idx = rng.choice(np.arange(1, n_particles), size=min(n_mc, n_particles - 1), replace=False)
-        us, _, _ = tr.dirs(t, idx[:, None].astype(float))
-        return us
-    dossier.samples = samples
-    return dossier

@@ -6,13 +6,13 @@ flux_test.py), with the noise from that exposure's decoys (measure_decam.py).
 
     python offepoch_null.py MEAS.json CACHE_DIR FLUXTEST.json OUT.json
 """
-import os, json, math, sys
+import json, math, sys
 from pathlib import Path
 
 import numpy as np
 
-sys.path.insert(0, os.environ.get("P9WATCH_PATH", "p9watch-src"))  # p9watch package (J. Guillochon; not public)
-from p9watch import decam
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import archive as A
 
 meas = {r["expnum"]: r for r in json.load(open(sys.argv[1])) if r.get("status") == "measured"}
 cache = Path(sys.argv[2])
@@ -22,7 +22,7 @@ for e, r in meas.items():
     z = np.load(cache / (r["file"].replace(".fits.fz", "") + ".npz"))
     img = z["img"].astype(float)
     h1 = json.loads(str(z["h1"]))
-    imgs[e] = (img, decam.TPV(h1), float(h1.get("SATURATE", 4e4)))
+    imgs[e] = (img, A.wcs_from_dict(h1), float(h1.get("SATURATE", 4e4)))
 
 
 def forced(img, x, y, s, bgr=(12, 18)):
@@ -55,7 +55,7 @@ for a, ra_ in meas.items():          # target spot of exposure a
         if sep < 10:
             continue
         img, w, sat = imgs[b]
-        x, y = w.pix(ra_["pred_ra"], ra_["pred_dec"])
+        x, y = (float(v) for v in w.all_world2pix(ra_["pred_ra"], ra_["pred_dec"], 0))
         if not (25 <= x < img.shape[1] - 25 and 25 <= y < img.shape[0] - 25):
             continue
         s_psf = rb["fwhm_arcsec"] / 2.3548 / 0.263

@@ -1,7 +1,8 @@
-"""Download one CCD per public DECam exposure that holds PSDN01's predicted position (p9watch.decam._acquire:
-LS template probe, SIA CCD lookup, NOIRLab retrieve of that HDU only). Cached as compressed NPZ (image + headers).
+"""Download one CCD per DECam exposure listed by find_decam.py: the SIA service names the exposure's CCDs near the
+prediction; the nearest three are fetched in turn (single HDU, Rice-compressed) until one holds the predicted pixel.
+Saved as compressed NPZ (image + primary and CCD headers). Exposures where no CCD holds it are marked 'off_chip'.
 
-    python fetch_decam.py TRACK.npz EXPOSURES.json CACHE_DIR
+    python fetch_decam.py EXPOSURES.json CACHE_DIR
 """
 import json, sys
 from pathlib import Path
@@ -9,24 +10,27 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import trackeph as T
+import archive as A
 
-trk = T.Track(sys.argv[1])
-T.patch_p9watch(trk.pv.shape[1])
-from p9watch import decam
-
-exps = json.load(open(sys.argv[2]))
-cache = Path(sys.argv[3]); cache.mkdir(parents=True, exist_ok=True)
-decam.template_available = lambda ra, dec, band: "ls-dr10"   # fetch even without a template; checked later
-todo = [e for e in exps if not (cache / (e["file"].replace(".fits.fz", "") + ".npz")).exists()]
-print(f"{len(todo)} to fetch")
-for r, (outcome, got, n) in decam._acquired(todo):
-    f = cache / (r["file"].replace(".fits.fz", "") + ".npz")
-    if got is None:
-        print(r["file"], outcome, n, flush=True)
-        (cache / (r["file"] + f".{outcome}")).write_text(json.dumps(n))
+exps = json.load(open(sys.argv[1]))
+cache = Path(sys.argv[2]); cache.mkdir(parents=True, exist_ok=True)
+for e in exps:
+    stem = e["file"].replace(".fits.fz", "")
+    if (cache / f"{stem}.npz").exists() or list(cache.glob(e["file"] + ".*")):
         continue
-    h0, h1, img = got
-    np.savez_compressed(f, img=img.astype(np.float32), h0=json.dumps({k: str(v) for k, v in h0.items()}),
-                        h1=json.dumps({k: str(v) for k, v in h1.items()}))
-    print(r["file"], outcome, h1.get("EXTNAME"), img.shape, flush=True)
+    outcome = "off_chip"
+    for sep, ext in A.decam_ccds(e["file"], e["pred_ra"], e["pred_dec"])[:3]:
+        got = A.decam_hdu(e["md5"], ext)
+        if got is None:
+            outcome = "proprietary"
+            break
+        h0, h1, img = got
+        x, y = A.wcs_from_dict(A.header_to_dict(h1)).all_world2pix(e["pred_ra"], e["pred_dec"], 0)
+        if 0 <= x < img.shape[1] and 0 <= y < img.shape[0]:
+            np.savez_compressed(cache / f"{stem}.npz", img=img.astype(np.float32),
+                                h0=json.dumps(A.header_to_dict(h0)), h1=json.dumps(A.header_to_dict(h1)))
+            outcome = f"ok {h1.get('EXTNAME')}"
+            break
+    if not outcome.startswith("ok"):
+        (cache / f"{e['file']}.{outcome}").write_text("{}")
+    print(e["file"], outcome, flush=True)
