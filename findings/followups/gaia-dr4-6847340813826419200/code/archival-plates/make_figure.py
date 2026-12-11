@@ -7,6 +7,7 @@ upper limits on the APASS-matched light curve, relative to the DASCH reference m
 for the 90 plates whose local limit is within 0.5 mag of it (the other 1,852 plates cannot reach the star). Modern: Gaia DR4 G (relative to 16.324), resolved r-band photometry from the parent
 finding (relative to PS1 r = 16.286), and ASAS-SN g monthly means from the lightcurve-extension-2026
 follow-up (relative to the 2017-18 level).
+The committed PNG was then quantised to 256 colours and scaled to 832 px wide to meet the 150 KB image limit.
 
     uv run --no-project -q --with numpy,matplotlib,astropy,reproject python make_figure.py <dss_dir>
 """
