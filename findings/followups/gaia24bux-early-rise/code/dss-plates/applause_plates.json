@@ -1,0 +1,10 @@
+{
+ "n_solutions_covering": 1079,
+ "n_plates_covering": 197,
+ "max_plate_mag_lim": 14.38,
+ "median_plate_mag_lim": 11.61,
+ "year_range": [
+  1915.9,
+  1985.7
+ ]
+}

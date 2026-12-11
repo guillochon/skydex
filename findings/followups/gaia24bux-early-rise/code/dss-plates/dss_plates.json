@@ -1,0 +1,613 @@
+{
+ "target": {
+  "ps1_sep_arcsec": 0.11,
+  "ps1_mean": {
+   "g": 20.185,
+   "r": 18.573,
+   "i": 17.498,
+   "z": 16.753
+  },
+  "ps1_colours": {
+   "g-r": 1.613,
+   "r-i": 1.074,
+   "i-z": 0.746
+  },
+  "target_isolated": true
+ },
+ "neighbours_within_12arcsec": [
+  {
+   "sep_arcsec": 1.1,
+   "n_detections": 2,
+   "g": null,
+   "r": null,
+   "i": null,
+   "z": 17.735
+  },
+  {
+   "sep_arcsec": 8.4,
+   "n_detections": 1,
+   "g": null,
+   "r": 21.689,
+   "i": null,
+   "z": null
+  },
+  {
+   "sep_arcsec": 8.5,
+   "n_detections": 1,
+   "g": 22.203,
+   "r": null,
+   "i": null,
+   "z": null
+  },
+  {
+   "sep_arcsec": 9.1,
+   "n_detections": 1,
+   "g": null,
+   "r": null,
+   "i": null,
+   "z": 20.764
+  },
+  {
+   "sep_arcsec": 9.4,
+   "n_detections": 1,
+   "g": null,
+   "r": null,
+   "i": 17.76,
+   "z": null
+  },
+  {
+   "sep_arcsec": 10.1,
+   "n_detections": 1,
+   "g": 22.994,
+   "r": null,
+   "i": null,
+   "z": null
+  },
+  {
+   "sep_arcsec": 11.1,
+   "n_detections": 1,
+   "g": null,
+   "r": null,
+   "i": 21.824,
+   "z": null
+  },
+  {
+   "sep_arcsec": 11.2,
+   "n_detections": 0,
+   "g": null,
+   "r": null,
+   "i": null,
+   "z": null
+  },
+  {
+   "sep_arcsec": 11.3,
+   "n_detections": 0,
+   "g": null,
+   "r": null,
+   "i": null,
+   "z": null
+  },
+  {
+   "sep_arcsec": 11.8,
+   "n_detections": 1,
+   "g": null,
+   "r": null,
+   "i": null,
+   "z": 20.542
+  }
+ ],
+ "plates": {
+  "poss1_red": {
+   "series": "POSS-I E",
+   "survey_key": "poss1_red",
+   "plate": "07O0",
+   "label": "E874",
+   "date": "1953-10-31",
+   "decimal_year": 1953.83,
+   "emulsion": "103aE",
+   "filter": "plexi",
+   "exposure_min": 45.0,
+   "ps1_band": "r",
+   "colour": "r-i",
+   "target_colour": 1.07,
+   "pixel_arcsec": 1.7,
+   "aperture_arcsec": 5.0,
+   "limit_50pct_snr3": 20.24,
+   "target_snr": 18.4,
+   "status": "detected",
+   "target_mag": 17.1,
+   "target_mag_err": 0.14,
+   "calibration": {
+    "mag": 17.1,
+    "err": 0.14,
+    "n_cal": 176,
+    "window": 1.0,
+    "colour_term": 0.119,
+    "colour_shift_0p4": 0.05,
+    "cal_colour_range": [
+     0.64,
+     1.33
+    ]
+   },
+   "controls_quiescent_level": [
+    {
+     "ps1": 20.42,
+     "snr": 1.6
+    },
+    {
+     "ps1": 20.43,
+     "snr": 1.2
+    },
+    {
+     "ps1": 20.43,
+     "snr": 1.4
+    },
+    {
+     "ps1": 20.4,
+     "snr": 2.0
+    },
+    {
+     "ps1": 20.38,
+     "snr": 3.3
+    }
+   ],
+   "controls_same_mag": [
+    {
+     "ps1": 17.07,
+     "snr": 18.9,
+     "plate": 17.01,
+     "centroid_offset_arcsec": 1.89
+    },
+    {
+     "ps1": 17.13,
+     "snr": 20.8,
+     "plate": 16.79,
+     "centroid_offset_arcsec": 1.53
+    },
+    {
+     "ps1": 17.06,
+     "snr": 19.2,
+     "plate": 16.96,
+     "centroid_offset_arcsec": 1.89
+    },
+    {
+     "ps1": 17.16,
+     "snr": 17.5,
+     "plate": 17.24,
+     "centroid_offset_arcsec": 2.0
+    },
+    {
+     "ps1": 17.19,
+     "snr": 16.8,
+     "plate": 17.24,
+     "centroid_offset_arcsec": 2.51
+    }
+   ],
+   "checks": {
+    "aperture_x0.75": 17.11,
+    "aperture_x1.5": 16.99,
+    "no_colour_term": 17.07,
+    "centroid_offset_arcsec": 1.88
+   }
+  },
+  "poss1_blue": {
+   "series": "POSS-I O",
+   "survey_key": "poss1_blue",
+   "plate": "A3CG",
+   "label": "O874",
+   "date": "1953-10-31",
+   "decimal_year": 1953.83,
+   "emulsion": "103aO",
+   "filter": "",
+   "exposure_min": 12.0,
+   "ps1_band": "g",
+   "colour": "g-r",
+   "target_colour": 1.61,
+   "pixel_arcsec": 1.009,
+   "aperture_arcsec": 4.0,
+   "limit_50pct_snr3": 20.03,
+   "target_snr": 3.3,
+   "status": "marginal",
+   "target_mag": 19.95,
+   "target_mag_err": 0.3,
+   "calibration": {
+    "mag": 19.95,
+    "err": 0.3,
+    "n_cal": 14,
+    "window": 1.0,
+    "colour_term": 1.048,
+    "colour_shift_0p4": 0.42,
+    "cal_colour_range": [
+     1.2,
+     1.7
+    ]
+   },
+   "controls_quiescent_level": [
+    {
+     "ps1": 21.92,
+     "snr": 1.8
+    },
+    {
+     "ps1": 21.99,
+     "snr": 0.7
+    },
+    {
+     "ps1": 22.05,
+     "snr": 1.9
+    },
+    {
+     "ps1": 22.06,
+     "snr": -0.4
+    },
+    {
+     "ps1": 22.12,
+     "snr": 1.3
+    }
+   ],
+   "controls_same_mag": [
+    {
+     "ps1": 19.93,
+     "snr": 4.7,
+     "plate": 19.66,
+     "centroid_offset_arcsec": 0.15
+    },
+    {
+     "ps1": 19.93,
+     "snr": 2.9,
+     "plate": null,
+     "centroid_offset_arcsec": 0.63
+    },
+    {
+     "ps1": 19.93,
+     "snr": 2.8,
+     "plate": null,
+     "centroid_offset_arcsec": 0.71
+    },
+    {
+     "ps1": 19.99,
+     "snr": 3.4,
+     "plate": 19.76,
+     "centroid_offset_arcsec": 0.59
+    },
+    {
+     "ps1": 19.99,
+     "snr": 4.1,
+     "plate": 19.35,
+     "centroid_offset_arcsec": 0.83
+    }
+   ],
+   "checks": {
+    "aperture_x0.75": 19.56,
+    "aperture_x1.5": null,
+    "no_colour_term": 19.34,
+    "centroid_offset_arcsec": 0.49
+   }
+  },
+  "quickv": {
+   "series": "Quick V",
+   "survey_key": "quickv",
+   "plate": "031H",
+   "label": "ST889",
+   "date": "1984-08-27",
+   "decimal_year": 1984.653,
+   "emulsion": "IIaD",
+   "filter": "GG495",
+   "exposure_min": 20.0,
+   "ps1_band": "r",
+   "colour": "g-r",
+   "target_colour": 1.61,
+   "pixel_arcsec": 1.7,
+   "aperture_arcsec": 5.0,
+   "limit_50pct_snr3": 20.26,
+   "target_snr": 21.4,
+   "status": "detected",
+   "target_mag": 16.32,
+   "target_mag_err": 0.12,
+   "calibration": {
+    "mag": 16.32,
+    "err": 0.12,
+    "n_cal": 113,
+    "window": 1.0,
+    "colour_term": -0.312,
+    "colour_shift_0p4": -0.12,
+    "cal_colour_range": [
+     0.91,
+     2.07
+    ]
+   },
+   "controls_quiescent_level": [
+    {
+     "ps1": 20.42,
+     "snr": 3.0
+    },
+    {
+     "ps1": 20.43,
+     "snr": 1.6
+    },
+    {
+     "ps1": 20.43,
+     "snr": 5.6
+    },
+    {
+     "ps1": 20.4,
+     "snr": 2.2
+    },
+    {
+     "ps1": 20.38,
+     "snr": 3.7
+    }
+   ],
+   "controls_same_mag": [
+    {
+     "ps1": 16.3,
+     "snr": 18.5,
+     "plate": 16.76,
+     "centroid_offset_arcsec": 2.85
+    },
+    {
+     "ps1": 16.28,
+     "snr": 22.5,
+     "plate": 16.22,
+     "centroid_offset_arcsec": 0.54
+    },
+    {
+     "ps1": 16.26,
+     "snr": 24.2,
+     "plate": 16.26,
+     "centroid_offset_arcsec": 0.18
+    },
+    {
+     "ps1": 16.26,
+     "snr": 23.6,
+     "plate": 16.32,
+     "centroid_offset_arcsec": 0.7
+    },
+    {
+     "ps1": 16.4,
+     "snr": 24.1,
+     "plate": 16.24,
+     "centroid_offset_arcsec": 0.11
+    }
+   ],
+   "checks": {
+    "aperture_x0.75": 16.3,
+    "aperture_x1.5": 16.44,
+    "no_colour_term": 16.42,
+    "quickv_in_g": 17.94,
+    "centroid_offset_arcsec": 0.38
+   }
+  },
+  "poss2ukstu_ir": {
+   "series": "POSS-II N",
+   "survey_key": "poss2ukstu_ir",
+   "plate": "A2BO",
+   "label": "SN04131",
+   "date": "1991-08-05",
+   "decimal_year": 1991.592,
+   "emulsion": "IVN",
+   "filter": "RG9",
+   "exposure_min": 100.0,
+   "ps1_band": "i",
+   "colour": "i-z",
+   "target_colour": 0.75,
+   "pixel_arcsec": 1.009,
+   "aperture_arcsec": 4.0,
+   "limit_50pct_snr3": 19.93,
+   "target_snr": 17.1,
+   "status": "detected",
+   "target_mag": 17.51,
+   "target_mag_err": 0.1,
+   "calibration": {
+    "mag": 17.51,
+    "err": 0.1,
+    "n_cal": 423,
+    "window": 1.0,
+    "colour_term": 0.527,
+    "colour_shift_0p4": 0.21,
+    "cal_colour_range": [
+     0.43,
+     1.04
+    ]
+   },
+   "controls_quiescent_level": [
+    {
+     "ps1": 19.32,
+     "snr": 5.3
+    },
+    {
+     "ps1": 19.39,
+     "snr": 3.3
+    },
+    {
+     "ps1": 18.98,
+     "snr": 7.4
+    },
+    {
+     "ps1": 19.26,
+     "snr": 3.5
+    },
+    {
+     "ps1": 19.1,
+     "snr": 5.2
+    }
+   ],
+   "controls_same_mag": [
+    {
+     "ps1": 17.49,
+     "snr": 15.8,
+     "plate": 17.49,
+     "centroid_offset_arcsec": 0.29
+    },
+    {
+     "ps1": 17.54,
+     "snr": 17.6,
+     "plate": 17.37,
+     "centroid_offset_arcsec": 0.68
+    },
+    {
+     "ps1": 17.48,
+     "snr": 17.1,
+     "plate": 17.44,
+     "centroid_offset_arcsec": 0.81
+    },
+    {
+     "ps1": 17.55,
+     "snr": 17.0,
+     "plate": 17.57,
+     "centroid_offset_arcsec": 0.66
+    },
+    {
+     "ps1": 17.55,
+     "snr": 18.9,
+     "plate": 17.4,
+     "centroid_offset_arcsec": 0.73
+    }
+   ],
+   "checks": {
+    "aperture_x0.75": 17.46,
+    "aperture_x1.5": 17.6,
+    "no_colour_term": 17.47,
+    "centroid_offset_arcsec": 0.69
+   }
+  },
+  "poss2ukstu_red": {
+   "series": "POSS-II F",
+   "survey_key": "poss2ukstu_red",
+   "plate": "A1N1",
+   "label": "SF04141",
+   "date": "1991-08-07",
+   "decimal_year": 1991.597,
+   "emulsion": "IIIaF",
+   "filter": "RG610",
+   "exposure_min": 80.0,
+   "ps1_band": "r",
+   "colour": "r-i",
+   "target_colour": 1.07,
+   "pixel_arcsec": 1.009,
+   "aperture_arcsec": 4.0,
+   "limit_50pct_snr3": 21.01,
+   "target_snr": 14.4,
+   "status": "detected",
+   "target_mag": 18.79,
+   "target_mag_err": 0.12,
+   "calibration": {
+    "mag": 18.79,
+    "err": 0.12,
+    "n_cal": 396,
+    "window": 1.0,
+    "colour_term": 0.256,
+    "colour_shift_0p4": 0.1,
+    "cal_colour_range": [
+     0.8,
+     1.51
+    ]
+   },
+   "controls_quiescent_level": [
+    {
+     "ps1": 20.42,
+     "snr": 5.7
+    },
+    {
+     "ps1": 20.43,
+     "snr": 3.7
+    },
+    {
+     "ps1": 20.43,
+     "snr": 5.7
+    },
+    {
+     "ps1": 20.4,
+     "snr": 4.6
+    },
+    {
+     "ps1": 20.38,
+     "snr": 4.5
+    }
+   ],
+   "controls_same_mag": [
+    {
+     "ps1": 18.79,
+     "snr": 14.8,
+     "plate": 18.7,
+     "centroid_offset_arcsec": 0.37
+    },
+    {
+     "ps1": 18.8,
+     "snr": 13.6,
+     "plate": 18.89,
+     "centroid_offset_arcsec": 0.27
+    },
+    {
+     "ps1": 18.8,
+     "snr": 14.6,
+     "plate": 18.83,
+     "centroid_offset_arcsec": 0.41
+    },
+    {
+     "ps1": 18.82,
+     "snr": 14.4,
+     "plate": 18.79,
+     "centroid_offset_arcsec": 0.34
+    },
+    {
+     "ps1": 18.74,
+     "snr": 14.5,
+     "plate": 18.94,
+     "centroid_offset_arcsec": 1.41
+    }
+   ],
+   "checks": {
+    "aperture_x0.75": 18.76,
+    "aperture_x1.5": 19.03,
+    "no_colour_term": 18.79,
+    "centroid_offset_arcsec": 0.44
+   }
+  },
+  "poss2ukstu_blue": {
+   "series": "POSS-II J",
+   "survey_key": "poss2ukstu_blue",
+   "plate": "A2N0",
+   "label": "SJ07562",
+   "date": "1997-11-28",
+   "decimal_year": 1997.907,
+   "emulsion": "IIIaJ",
+   "filter": "GG395",
+   "exposure_min": 35.0,
+   "ps1_band": "g",
+   "colour": "g-r",
+   "target_colour": 1.61,
+   "pixel_arcsec": 1.009,
+   "aperture_arcsec": 4.0,
+   "limit_50pct_snr3": 20.75,
+   "target_snr": 2.5,
+   "status": "not detected",
+   "target_mag": null,
+   "target_mag_err": null,
+   "calibration": null,
+   "controls_quiescent_level": [
+    {
+     "ps1": 21.92,
+     "snr": 1.2
+    },
+    {
+     "ps1": 21.99,
+     "snr": 1.0
+    },
+    {
+     "ps1": 22.05,
+     "snr": 0.7
+    },
+    {
+     "ps1": 22.06,
+     "snr": -0.3
+    },
+    {
+     "ps1": 22.12,
+     "snr": -0.6
+    }
+   ],
+   "controls_same_mag": [],
+   "checks": {}
+  }
+ }
+}

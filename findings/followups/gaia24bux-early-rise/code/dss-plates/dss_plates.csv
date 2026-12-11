@@ -1,0 +1,7 @@
+series,plate,label,date,decimal_year,ps1_band,limit_50pct_snr3,target_snr,status,target_mag,target_mag_err,n_cal,colour_shift_0p4
+POSS-I E,07O0,E874,1953-10-31,1953.83,r,20.24,18.4,detected,17.1,0.14,176,0.05
+POSS-I O,A3CG,O874,1953-10-31,1953.83,g,20.03,3.3,marginal,19.95,0.3,14,0.42
+Quick V,031H,ST889,1984-08-27,1984.653,r,20.26,21.4,detected,16.32,0.12,113,-0.12
+POSS-II N,A2BO,SN04131,1991-08-05,1991.592,i,19.93,17.1,detected,17.51,0.1,423,0.21
+POSS-II F,A1N1,SF04141,1991-08-07,1991.597,r,21.01,14.4,detected,18.79,0.12,396,0.1
+POSS-II J,A2N0,SJ07562,1997-11-28,1997.907,g,20.75,2.5,not detected,,,,
