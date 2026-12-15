@@ -1,0 +1,54 @@
+[
+ {
+  "telescopes": [
+   "Gaia"
+  ],
+  "instruments": [
+   "GaiaDR3"
+  ],
+  "systems": [
+   "",
+   "AB"
+  ],
+  "filters": {
+   "G": {
+    "SVO": "GAIA/GAIA3.G",
+    "offset": 0
+   },
+   "BP": {
+    "SVO": "GAIA/GAIA3.Gbp",
+    "offset": 0
+   },
+   "RP": {
+    "SVO": "GAIA/GAIA3.Grp",
+    "offset": 0
+   }
+  }
+ },
+ {
+  "telescopes": [
+   "CFHT"
+  ],
+  "instruments": [
+   "MegaCam"
+  ],
+  "systems": [
+   "",
+   "AB"
+  ],
+  "filters": {
+   "u": {
+    "SVO": "CFHT/MegaCam.u",
+    "offset": 0
+   },
+   "r": {
+    "SVO": "CFHT/MegaCam.r",
+    "offset": 0
+   },
+   "gri": {
+    "SVO": "CFHT/MegaCam.gri",
+    "offset": 0
+   }
+  }
+ }
+]

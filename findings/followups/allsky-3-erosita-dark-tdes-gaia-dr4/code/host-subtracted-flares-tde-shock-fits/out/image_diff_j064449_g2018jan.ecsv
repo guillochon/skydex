@@ -1,0 +1,41 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - {name: target, datatype: string}
+# - {name: band, datatype: string}
+# - {name: mosfit_band, datatype: string}
+# - {name: kind, datatype: string}
+# - {name: epoch, datatype: string}
+# - {name: ref, datatype: string}
+# - {name: mjd, datatype: float64}
+# - {name: mjd_ref, datatype: float64}
+# - {name: fwhm_e_as, datatype: float64}
+# - {name: fwhm_r_as, datatype: float64}
+# - {name: ap_fwhm, datatype: float64}
+# - {name: zp_from, datatype: string}
+# - {name: reg_rms_pix, datatype: float64}
+# - {name: nuc_offset_pix, datatype: float64}
+# - {name: nstars, datatype: int64}
+# - {name: k, datatype: float64}
+# - {name: k_err, datatype: float64}
+# - {name: zp, datatype: float64}
+# - {name: cterm, datatype: float64}
+# - {name: zp_scatter, datatype: float64}
+# - {name: nzp, datatype: int64}
+# - {name: host_ap_ujy, datatype: float64}
+# - {name: diff_ujy, datatype: float64}
+# - {name: err_ujy, datatype: float64}
+# - {name: snr, datatype: float64}
+# - {name: noise_ujy, datatype: float64}
+# - {name: scale_err_ujy, datatype: float64}
+# - {name: psf_floor_frac, datatype: float64}
+# - {name: dmag, datatype: float64}
+# - {name: adopted, datatype: bool}
+# - {name: ap_sys_ujy, datatype: float64}
+# - {name: err_tot_ujy, datatype: float64}
+# schema: astropy-2.0
+target band mosfit_band kind epoch ref mjd mjd_ref fwhm_e_as fwhm_r_as ap_fwhm zp_from reg_rms_pix nuc_offset_pix nstars k k_err zp cterm zp_scatter nzp host_ap_ujy diff_ujy err_ujy snr noise_ujy scale_err_ujy psf_floor_frac dmag adopted ap_sys_ujy err_tot_ujy
+J064449 g DECam.g flare j064449_decam_g_2019a.fits ../extra-j064449-data/decam_g_2018Jan_709288_N27.fits 58539.13081222 58122.21404757 1.29 1.25 2.0 ref 1.3587291419283045e-13 0.01222097057832403 5 0.18571430703020156 0.00871289928080477 29.464233431088907 0.0 0.06411173132486742 3 51.453764639781916 27.143991755309106 7.039952795311087 3.855706500388494 2.7161660607945866 3.687461381509449 0.10391053563084701 -0.4599824836882685 True 1.0219248169674275 7.1137378143801655
+J064449 g DECam.g flare j064449_decam_g_2019b.fits ../extra-j064449-data/decam_g_2018Jan_709288_N27.fits 58539.13438328 58122.21404757 1.42 1.25 2.0 ref 2.0301305609961848e-13 0.01222097057832403 5 0.18924522424832127 0.0034798800714078873 29.471353230228765 0.0 0.10282359693824158 3 53.780486818375614 27.510291213706395 7.674466606621813 3.5846518883761256 2.8854558208558516 1.4947915308652426 0.12927541152304806 -0.44854137769296154 True 3.038108345260244 8.253940877768223
+J064449 g DECam.g null ../extra-j064449-data/decam_g_2018Jan_709288_N27.fits j064449_decam_g_2016a.fits 58122.21404757 57434.22503892 1.25 1.35 2.0 ref 0.4571303131328249 0.2339747135425458 4 1.534627076579826 0.04220023739099343 29.916611488760935 0.0 0.09244346511627899 5 52.843514471897805 0.5076718406419983 3.180002003973966 0.1596451323010407 2.82135889358438 1.4670878429292378 0.0 -0.0103809680240951 True 1.9318902871705628 3.720834963679846
+J064449 g DECam.g null ../extra-j064449-data/decam_g_2018Jan_709288_N27.fits j064449_decam_g_2016b.fits 58122.21404757 57434.22776716 1.25 1.24 2.0 ref 0.10454350153511846 0.14065200729259092 5 1.5272256611416395 0.010398734933633589 29.918701756620543 0.0 0.05152247977015648 5 51.20654491652785 -0.3845875070378861 2.7542702371125647 -0.13963317827558847 2.5603221639019598 0.346041896332888 0.018639578595505964 0.008185213904319795 True 1.352246161824082 3.0683178162002815
