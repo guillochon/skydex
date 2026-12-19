@@ -1,0 +1,41 @@
+{
+ "swift_within_8arcmin": {
+  "n_obs": 141,
+  "xrt_ks_total": 313.6,
+  "by_year": {
+   "2011": {
+    "n": 7,
+    "xrt_ks": 13.9
+   },
+   "2012": {
+    "n": 4,
+    "xrt_ks": 16.7
+   },
+   "2017": {
+    "n": 4,
+    "xrt_ks": 2.5
+   },
+   "2021": {
+    "n": 25,
+    "xrt_ks": 98.8
+   },
+   "2022": {
+    "n": 16,
+    "xrt_ks": 54.6
+   },
+   "2023": {
+    "n": 6,
+    "xrt_ks": 27.5
+   },
+   "2024": {
+    "n": 70,
+    "xrt_ks": 87.3
+   },
+   "2025": {
+    "n": 9,
+    "xrt_ks": 12.2
+   }
+  }
+ },
+ "B/sn/sncat": "error 404 Client Error: Not Found for url: https://vizier.cds.unistra.fr/viz-bin/votable"
+}

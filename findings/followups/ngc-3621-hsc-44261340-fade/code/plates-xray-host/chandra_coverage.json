@@ -1,0 +1,86 @@
+[
+ {
+  "file": "acisf09278N003_evt2.fits.gz",
+  "subarray": "None",
+  "firstrow": 449,
+  "nrows": 128,
+  "n_within_15": 2,
+  "n_within_60": 2058,
+  "ccd7": {
+   "chipx": 320.4,
+   "chipy": 604.5,
+   "rows": [
+    449,
+    576
+   ],
+   "on_exposed_area": false,
+   "observed_chipy_range": [
+    480,
+    575
+   ]
+  }
+ },
+ {
+  "file": "acisf29383N002_evt2.fits.gz",
+  "subarray": "None",
+  "firstrow": 1,
+  "nrows": 1024,
+  "n_within_15": 114,
+  "n_within_60": 1719,
+  "ccd7": {
+   "chipx": 338.5,
+   "chipy": 722.4,
+   "rows": [
+    1,
+    1024
+   ],
+   "on_exposed_area": true,
+   "observed_chipy_range": [
+    574,
+    875
+   ]
+  }
+ },
+ {
+  "file": "acisf29384N002_evt2.fits.gz",
+  "subarray": "None",
+  "firstrow": 1,
+  "nrows": 1024,
+  "n_within_15": 98,
+  "n_within_60": 1689,
+  "ccd7": {
+   "chipx": 294.1,
+   "chipy": 752.9,
+   "rows": [
+    1,
+    1024
+   ],
+   "on_exposed_area": true,
+   "observed_chipy_range": [
+    601,
+    903
+   ]
+  }
+ },
+ {
+  "file": "acisf31168N001_evt2.fits.gz",
+  "subarray": "None",
+  "firstrow": 1,
+  "nrows": 1024,
+  "n_within_15": 245,
+  "n_within_60": 4480,
+  "ccd7": {
+   "chipx": 152.0,
+   "chipy": 762.4,
+   "rows": [
+    1,
+    1024
+   ],
+   "on_exposed_area": true,
+   "observed_chipy_range": [
+    612,
+    914
+   ]
+  }
+ }
+]

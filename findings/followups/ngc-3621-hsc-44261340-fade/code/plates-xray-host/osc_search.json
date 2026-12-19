@@ -1,0 +1,82 @@
+{
+ "n_entries": 72145,
+ "latest_discoverdate": "2020/12/05",
+ "matches": [
+  {
+   "name": "SN2001gi",
+   "discoverdate": "2001/11/21",
+   "type": [
+    "Ia"
+   ],
+   "host": [
+    "A042807-3621"
+   ],
+   "ra": "04:28:07.06",
+   "dec": "-36:21:45.2",
+   "sep_arcsec": 287783.7
+  },
+  {
+   "name": "SDSS-II SN 18743",
+   "discoverdate": "2007/09/03",
+   "type": [
+    "II"
+   ],
+   "host": [
+    "SDSS J03621.09+002212.9"
+   ],
+   "ra": "00:36:21.079",
+   "dec": "+00:22:12.295",
+   "sep_arcsec": 513701.4
+  },
+  {
+   "name": "SDSS-II SN 19721",
+   "discoverdate": "2007/10/09",
+   "type": [
+    "II"
+   ],
+   "host": [
+    "SDSS J11712.15-003621.7"
+   ],
+   "ra": "21:17:12.24",
+   "dec": "-00:36:22.1184",
+   "sep_arcsec": 489821.2
+  },
+  {
+   "name": "PS1-14pb",
+   "discoverdate": "2014/02/27",
+   "type": [],
+   "host": [
+    "SDSS J115001.74+362136.9"
+   ],
+   "ra": "11:50:01.81",
+   "dec": "+36:21:44.1",
+   "sep_arcsec": 250520.5
+  },
+  {
+   "name": "AT2018cqk",
+   "discoverdate": "2018/06/12",
+   "type": [
+    "Candidate"
+   ],
+   "host": [
+    "APMUKS(BJ) B213621.47-215357.2"
+   ],
+   "ra": "21:39:10.680",
+   "dec": "-21:40:19.45",
+   "sep_arcsec": 434129.5
+  },
+  {
+   "name": "SN2016irt",
+   "discoverdate": "2016/12/05",
+   "type": [
+    "Ia"
+   ],
+   "host": [
+    "GALEXASC J005328.92-362154.1"
+   ],
+   "ra": "00:53:29.482",
+   "dec": "-36:21:54.36",
+   "sep_arcsec": 386324.5
+  }
+ ]
+}

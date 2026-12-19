@@ -1,0 +1,384 @@
+{
+ "n_exposures": 7227,
+ "n_calibrated": 1901,
+ "years": [
+  1889.42,
+  1989.49
+ ],
+ "lim_percentiles": {
+  "p10": 11.8,
+  "p50": 13.38,
+  "p90": 16.69,
+  "p99": 17.43
+ },
+ "absmag_limit_percentiles": {
+  "p10": -17.6,
+  "p50": -16.02,
+  "p90": -12.71,
+  "p99": -11.97
+ },
+ "by_decade": {
+  "1880s": {
+   "n": 1,
+   "median_lim": 12.91,
+   "deepest": 12.91,
+   "n_deeper_than_15": 0
+  },
+  "1890s": {
+   "n": 25,
+   "median_lim": 13.97,
+   "deepest": 15.47,
+   "n_deeper_than_15": 2
+  },
+  "1900s": {
+   "n": 223,
+   "median_lim": 12.81,
+   "deepest": 16.28,
+   "n_deeper_than_15": 13
+  },
+  "1910s": {
+   "n": 189,
+   "median_lim": 12.18,
+   "deepest": 15.83,
+   "n_deeper_than_15": 9
+  },
+  "1920s": {
+   "n": 150,
+   "median_lim": 13.48,
+   "deepest": 16.11,
+   "n_deeper_than_15": 7
+  },
+  "1930s": {
+   "n": 291,
+   "median_lim": 14.98,
+   "deepest": 17.65,
+   "n_deeper_than_15": 143
+  },
+  "1940s": {
+   "n": 832,
+   "median_lim": 13.51,
+   "deepest": 17.63,
+   "n_deeper_than_15": 254
+  },
+  "1950s": {
+   "n": 68,
+   "median_lim": 12.96,
+   "deepest": 17.53,
+   "n_deeper_than_15": 12
+  },
+  "1970s": {
+   "n": 43,
+   "median_lim": 14.65,
+   "deepest": 15.71,
+   "n_deeper_than_15": 16
+  },
+  "1980s": {
+   "n": 79,
+   "median_lim": 14.78,
+   "deepest": 15.61,
+   "n_deeper_than_15": 14
+  }
+ },
+ "deepest": [
+  {
+   "series": "mf",
+   "year": 1935.265,
+   "lim": 17.65
+  },
+  {
+   "series": "mf",
+   "year": 1935.265,
+   "lim": 17.63
+  },
+  {
+   "series": "mf",
+   "year": 1942.377,
+   "lim": 17.63
+  },
+  {
+   "series": "mf",
+   "year": 1942.375,
+   "lim": 17.59
+  },
+  {
+   "series": "mf",
+   "year": 1939.15,
+   "lim": 17.58
+  },
+  {
+   "series": "mf",
+   "year": 1939.156,
+   "lim": 17.57
+  },
+  {
+   "series": "br",
+   "year": 1941.301,
+   "lim": 17.53
+  },
+  {
+   "series": "b",
+   "year": 1950.438,
+   "lim": 17.53
+  },
+  {
+   "series": "mf",
+   "year": 1938.973,
+   "lim": 17.53
+  },
+  {
+   "series": "mf",
+   "year": 1939.153,
+   "lim": 17.52
+  },
+  {
+   "series": "mf",
+   "year": 1942.383,
+   "lim": 17.52
+  },
+  {
+   "series": "mf",
+   "year": 1946.342,
+   "lim": 17.51
+  },
+  {
+   "series": "mf",
+   "year": 1946.323,
+   "lim": 17.5
+  },
+  {
+   "series": "mf",
+   "year": 1946.317,
+   "lim": 17.5
+  },
+  {
+   "series": "mf",
+   "year": 1946.265,
+   "lim": 17.5
+  }
+ ],
+ "by_series": {
+  "a": {
+   "n": 12,
+   "median_lim": 15.83
+  },
+  "ai": {
+   "n": 1,
+   "median_lim": 11.02
+  },
+  "ak": {
+   "n": 17,
+   "median_lim": 12.49
+  },
+  "am": {
+   "n": 623,
+   "median_lim": 12.67
+  },
+  "ax": {
+   "n": 154,
+   "median_lim": 14.25
+  },
+  "b": {
+   "n": 95,
+   "median_lim": 14.39
+  },
+  "bi": {
+   "n": 323,
+   "median_lim": 12.37
+  },
+  "br": {
+   "n": 2,
+   "median_lim": 16.91
+  },
+  "dsb": {
+   "n": 93,
+   "median_lim": 14.86
+  },
+  "dsr": {
+   "n": 17,
+   "median_lim": 12.49
+  },
+  "dsy": {
+   "n": 12,
+   "median_lim": 14.49
+  },
+  "fa": {
+   "n": 2,
+   "median_lim": 10.91
+  },
+  "ka": {
+   "n": 15,
+   "median_lim": 12.43
+  },
+  "kb": {
+   "n": 2,
+   "median_lim": 11.95
+  },
+  "mf": {
+   "n": 282,
+   "median_lim": 16.79
+  },
+  "rb": {
+   "n": 251,
+   "median_lim": 14.1
+  }
+ },
+ "years_with_lim_gt_15": 51,
+ "refcat_within_3arcmin": [
+  {
+   "ref": "APASS_J111809.0-324951",
+   "sep_arcsec": 50.1,
+   "B": 15.85,
+   "n_matches": 285
+  },
+  {
+   "ref": "APASS_J111810.0-324907",
+   "sep_arcsec": 50.2,
+   "B": 15.86,
+   "n_matches": 144
+  },
+  {
+   "ref": "APASS_J111816.2-324851",
+   "sep_arcsec": 65.7,
+   "B": 14.9,
+   "n_matches": 957
+  },
+  {
+   "ref": "S122311112064",
+   "sep_arcsec": 78.5,
+   "B": 18.49,
+   "n_matches": 11
+  },
+  {
+   "ref": "APASS_J111806.3-324924",
+   "sep_arcsec": 84.4,
+   "B": 15.73,
+   "n_matches": 333
+  },
+  {
+   "ref": "S122311116339",
+   "sep_arcsec": 85.3,
+   "B": 18.71,
+   "n_matches": 1
+  },
+  {
+   "ref": "S122311112273",
+   "sep_arcsec": 87.3,
+   "B": 18.13,
+   "n_matches": 0
+  },
+  {
+   "ref": "APASS_J111810.7-325111",
+   "sep_arcsec": 93.2,
+   "B": 11.56,
+   "n_matches": 1931
+  },
+  {
+   "ref": "S122311112324",
+   "sep_arcsec": 99.4,
+   "B": 17.9,
+   "n_matches": 1
+  },
+  {
+   "ref": "S122311112217",
+   "sep_arcsec": 99.8,
+   "B": 17.53,
+   "n_matches": 2
+  },
+  {
+   "ref": "APASS_J111804.0-324938",
+   "sep_arcsec": 111.8,
+   "B": 16.52,
+   "n_matches": 192
+  },
+  {
+   "ref": "S122311116278",
+   "sep_arcsec": 128.3,
+   "B": null,
+   "n_matches": 14
+  },
+  {
+   "ref": "APASS_J111809.5-324731",
+   "sep_arcsec": 137.8,
+   "B": 13.84,
+   "n_matches": 725
+  },
+  {
+   "ref": "S122311112263",
+   "sep_arcsec": 139.4,
+   "B": 18.43,
+   "n_matches": 5
+  },
+  {
+   "ref": "APASS_J111813.7-324712",
+   "sep_arcsec": 149.9,
+   "B": 14.05,
+   "n_matches": 962
+  },
+  {
+   "ref": "S122311111733",
+   "sep_arcsec": 150.0,
+   "B": 16.96,
+   "n_matches": 7
+  },
+  {
+   "ref": "APASS_J111810.3-324658",
+   "sep_arcsec": 166.9,
+   "B": 15.37,
+   "n_matches": 74
+  },
+  {
+   "ref": "S122311111675",
+   "sep_arcsec": 172.3,
+   "B": 17.28,
+   "n_matches": 0
+  },
+  {
+   "ref": "S122311111870",
+   "sep_arcsec": 174.4,
+   "B": 18.23,
+   "n_matches": 8
+  },
+  {
+   "ref": "APASS_J111800.8-324815",
+   "sep_arcsec": 175.1,
+   "B": 16.28,
+   "n_matches": 223
+  },
+  {
+   "ref": "S122311111676",
+   "sep_arcsec": 175.7,
+   "B": 16.81,
+   "n_matches": 5
+  },
+  {
+   "ref": "APASS_J111801.8-324754",
+   "sep_arcsec": 176.8,
+   "B": 14.55,
+   "n_matches": 312
+  },
+  {
+   "ref": "S122311112568",
+   "sep_arcsec": 177.2,
+   "B": 16.15,
+   "n_matches": 2
+  },
+  {
+   "ref": "S122311116250",
+   "sep_arcsec": 177.8,
+   "B": 18.12,
+   "n_matches": 2
+  },
+  {
+   "ref": "S122311112624",
+   "sep_arcsec": 178.2,
+   "B": 18.03,
+   "n_matches": 5
+  },
+  {
+   "ref": "APASS_J111826.9-324910",
+   "sep_arcsec": 179.0,
+   "B": 13.3,
+   "n_matches": 951
+  }
+ ]
+}

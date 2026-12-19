@@ -1,0 +1,74 @@
+[
+ {
+  "obsid": "9278",
+  "date": "2008-03-06",
+  "exposure_ks": 21.2,
+  "offaxis_arcmin": 1.06,
+  "src_radius_arcsec": 1.11,
+  "ccds_within_30arcsec": [
+   7
+  ],
+  "events_within_30arcsec": 224,
+  "counts": 0,
+  "background_expected": 0.033,
+  "poisson_p_ge_counts": 1.0,
+  "ul_counts_3sigma": null,
+  "ul_flux_cgs": null,
+  "ul_lum_erg_s": null,
+  "on_exposed_area": false
+ },
+ {
+  "obsid": "29383",
+  "date": "2024-04-21",
+  "exposure_ks": 14.9,
+  "offaxis_arcmin": 1.83,
+  "src_radius_arcsec": 1.33,
+  "ccds_within_30arcsec": [
+   7
+  ],
+  "events_within_30arcsec": 438,
+  "counts": 0,
+  "background_expected": 0.073,
+  "poisson_p_ge_counts": 1.0,
+  "ul_counts_3sigma": 5.91,
+  "ul_flux_cgs": 7.07e-15,
+  "ul_lum_erg_s": 3.73e+37,
+  "on_exposed_area": true
+ },
+ {
+  "obsid": "29384",
+  "date": "2024-04-26",
+  "exposure_ks": 14.6,
+  "offaxis_arcmin": 1.91,
+  "src_radius_arcsec": 1.36,
+  "ccds_within_30arcsec": [
+   7
+  ],
+  "events_within_30arcsec": 393,
+  "counts": 0,
+  "background_expected": 0.07,
+  "poisson_p_ge_counts": 1.0,
+  "ul_counts_3sigma": 5.91,
+  "ul_flux_cgs": 7.21e-15,
+  "ul_lum_erg_s": 3.8e+37,
+  "on_exposed_area": true
+ },
+ {
+  "obsid": "31168",
+  "date": "2026-06-05",
+  "exposure_ks": 42.7,
+  "offaxis_arcmin": 1.97,
+  "src_radius_arcsec": 1.39,
+  "ccds_within_30arcsec": [
+   7
+  ],
+  "events_within_30arcsec": 1056,
+  "counts": 0,
+  "background_expected": 0.268,
+  "poisson_p_ge_counts": 1.0,
+  "ul_counts_3sigma": 5.91,
+  "ul_flux_cgs": 2.46e-15,
+  "ul_lum_erg_s": 1.3e+37,
+  "on_exposed_area": true
+ }
+]

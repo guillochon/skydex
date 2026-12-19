@@ -1,0 +1,44 @@
+[
+ {
+  "band": "B",
+  "plates": [
+   "1957-04-30 POSSI-O",
+   "1978-03-10 SERC-J"
+  ],
+  "fwhm_arcsec": [
+   4.79,
+   4.78
+  ],
+  "n_fwhm_stars": [
+   4,
+   4
+  ],
+  "scale": 0.295,
+  "residual_sigma": -1.79,
+  "residual_sign": "brighter in later plate",
+  "disk_diff_noise_vs_single_plate": 8416.7,
+  "limit_mag_3sigma": 19.78,
+  "limit_absmag": -9.62
+ },
+ {
+  "band": "R",
+  "plates": [
+   "1957-04-30 POSSI-E",
+   "1992-04-25 AAO-SES"
+  ],
+  "fwhm_arcsec": [
+   5.0,
+   4.75
+  ],
+  "n_fwhm_stars": [
+   6,
+   6
+  ],
+  "scale": 0.594,
+  "residual_sigma": -0.86,
+  "residual_sign": "brighter in later plate",
+  "disk_diff_noise_vs_single_plate": 6708.75,
+  "limit_mag_3sigma": 19.55,
+  "limit_absmag": -9.74
+ }
+]

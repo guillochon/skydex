@@ -1,0 +1,357 @@
+{
+ "images": [
+  {
+   "obs_id": "hst_8591_33_wfpc2_pc_f658n_u67133",
+   "instrument": "WFPC2/PC",
+   "filters": "F658N",
+   "date": "2001-04-27",
+   "exptime": 1600.0,
+   "proposal": "8591",
+   "target": "NGC3621"
+  },
+  {
+   "obs_id": "j8d708010",
+   "instrument": "ACS/WFC",
+   "filters": "F435W",
+   "date": "2003-02-03",
+   "exptime": 1080.0,
+   "proposal": "9492",
+   "target": "NGC3621-2"
+  },
+  {
+   "obs_id": "hst_9492_08_acs_wfc_f435w_j8d708",
+   "instrument": "ACS/WFC",
+   "filters": "F435W",
+   "date": "2003-02-03",
+   "exptime": 1080.0,
+   "proposal": "9492",
+   "target": "NGC3621-2"
+  },
+  {
+   "obs_id": "hst_9492_08_acs_wfc_f814w_j8d708",
+   "instrument": "ACS/WFC",
+   "filters": "F814W",
+   "date": "2003-02-03",
+   "exptime": 1440.0,
+   "proposal": "9492",
+   "target": "NGC3621-2"
+  },
+  {
+   "obs_id": "j8d708020",
+   "instrument": "ACS/WFC",
+   "filters": "F555W",
+   "date": "2003-02-03",
+   "exptime": 1080.0,
+   "proposal": "9492",
+   "target": "NGC3621-2"
+  },
+  {
+   "obs_id": "hst_9492_08_acs_wfc_f555w_j8d708",
+   "instrument": "ACS/WFC",
+   "filters": "F555W",
+   "date": "2003-02-03",
+   "exptime": 1080.0,
+   "proposal": "9492",
+   "target": "NGC3621-2"
+  },
+  {
+   "obs_id": "hst_15654_20_wfc3_uvis_f275w_idxr20",
+   "instrument": "WFC3/UVIS",
+   "filters": "F275W",
+   "date": "2019-12-13",
+   "exptime": 2322.0,
+   "proposal": "15654",
+   "target": "NGC-3621"
+  },
+  {
+   "obs_id": "hst_15654_20_wfc3_uvis_f336w_idxr20",
+   "instrument": "WFC3/UVIS",
+   "filters": "F336W",
+   "date": "2019-12-13",
+   "exptime": 2282.0,
+   "proposal": "15654",
+   "target": "NGC-3621"
+  },
+  {
+   "obs_id": "idxr20040",
+   "instrument": "WFC3/UVIS",
+   "filters": "F275W",
+   "date": "2019-12-13",
+   "exptime": 2322.0,
+   "proposal": "15654",
+   "target": "NGC-3621"
+  },
+  {
+   "obs_id": "idxr20030",
+   "instrument": "WFC3/UVIS",
+   "filters": "F336W",
+   "date": "2019-12-13",
+   "exptime": 2282.0,
+   "proposal": "15654",
+   "target": "NGC-3621"
+  },
+  {
+   "obs_id": "hst_17189_xd_wfc3_uvis_f300x_iez2xd",
+   "instrument": "WFC3/UVIS",
+   "filters": "F300X",
+   "date": "2023-05-17",
+   "exptime": 2442.0,
+   "proposal": "17189",
+   "target": "NGC-3621-XUVDISK-REGION1"
+  },
+  {
+   "obs_id": "iez2xd030",
+   "instrument": "WFC3/UVIS",
+   "filters": "F300X",
+   "date": "2023-05-17",
+   "exptime": 2442.0,
+   "proposal": "17189",
+   "target": "NGC-3621-XUVDISK-REGION1"
+  },
+  {
+   "obs_id": "hst_17189_xl_acs_wfc_f606w_jez2xl",
+   "instrument": "ACS/WFC",
+   "filters": "F606W",
+   "date": "2023-12-28",
+   "exptime": 340.0,
+   "proposal": "17189",
+   "target": "ANY"
+  },
+  {
+   "obs_id": "hst_17189_xl_acs_wfc_f475w_jez2xl",
+   "instrument": "ACS/WFC",
+   "filters": "F475W",
+   "date": "2023-12-28",
+   "exptime": 766.0,
+   "proposal": "17189",
+   "target": "ANY"
+  },
+  {
+   "obs_id": "hst_17189_xp_acs_wfc_f814w_jez2xp",
+   "instrument": "ACS/WFC",
+   "filters": "F814W",
+   "date": "2023-12-28",
+   "exptime": 690.0,
+   "proposal": "17189",
+   "target": "ANY"
+  },
+  {
+   "obs_id": "jez2xp020",
+   "instrument": "ACS/WFC",
+   "filters": "F475W",
+   "date": "2023-12-28",
+   "exptime": 766.0,
+   "proposal": "17189",
+   "target": "ANY"
+  },
+  {
+   "obs_id": "jez2xp010",
+   "instrument": "ACS/WFC",
+   "filters": "F814W",
+   "date": "2023-12-28",
+   "exptime": 690.0,
+   "proposal": "17189",
+   "target": "ANY"
+  },
+  {
+   "obs_id": "hst_17189_xp_acs_wfc_f606w_jez2xp",
+   "instrument": "ACS/WFC",
+   "filters": "F606W",
+   "date": "2023-12-28",
+   "exptime": 340.0,
+   "proposal": "17189",
+   "target": "ANY"
+  },
+  {
+   "obs_id": "hst_17189_xp_acs_wfc_f475w_jez2xp",
+   "instrument": "ACS/WFC",
+   "filters": "F475W",
+   "date": "2023-12-28",
+   "exptime": 766.0,
+   "proposal": "17189",
+   "target": "ANY"
+  },
+  {
+   "obs_id": "jez2xpf1q",
+   "instrument": "ACS/WFC",
+   "filters": "F606W",
+   "date": "2023-12-28",
+   "exptime": 340.0,
+   "proposal": "17189",
+   "target": "ANY"
+  },
+  {
+   "obs_id": "hst_17189_xl_acs_wfc_f814w_jez2xl",
+   "instrument": "ACS/WFC",
+   "filters": "F814W",
+   "date": "2023-12-28",
+   "exptime": 690.0,
+   "proposal": "17189",
+   "target": "ANY"
+  },
+  {
+   "obs_id": "hst_17457_18_wfc3_uvis_f657n_if8k18",
+   "instrument": "WFC3/UVIS",
+   "filters": "F657N",
+   "date": "2025-01-25",
+   "exptime": 2228.0,
+   "proposal": "17457",
+   "target": "NGC-3621-MOS"
+  },
+  {
+   "obs_id": "if8k18010",
+   "instrument": "WFC3/UVIS",
+   "filters": "F657N",
+   "date": "2025-01-25",
+   "exptime": 2228.0,
+   "proposal": "17457",
+   "target": "NGC-3621-MOS"
+  }
+ ],
+ "spectra": [
+  {
+   "obs_id": "ofbx02010",
+   "instrument": "STIS/NUV-MAMA",
+   "filters": "G230L",
+   "date": "2024-05-22",
+   "target": "SN2024GGI",
+   "proposal": "17614",
+   "sep_arcsec": 120.6
+  },
+  {
+   "obs_id": "ofoz03010",
+   "instrument": "STIS/FUV-MAMA",
+   "filters": "G140L",
+   "date": "2026-12-02",
+   "target": "SN-2024GGI",
+   "proposal": "18109",
+   "sep_arcsec": 120.6
+  },
+  {
+   "obs_id": "ofbx04030",
+   "instrument": "STIS/FUV-MAMA",
+   "filters": "G140L",
+   "date": "2024-11-29",
+   "target": "SN2024GGI",
+   "proposal": "17614",
+   "sep_arcsec": 120.6
+  },
+  {
+   "obs_id": "ofbx04020",
+   "instrument": "STIS/NUV-MAMA",
+   "filters": "G230L",
+   "date": "2024-11-28",
+   "target": "SN2024GGI",
+   "proposal": "17614",
+   "sep_arcsec": 120.6
+  },
+  {
+   "obs_id": "ofoz04010",
+   "instrument": "STIS/NUV-MAMA",
+   "filters": "G230L",
+   "date": "2026-12-01",
+   "target": "SN-2024GGI",
+   "proposal": "18109",
+   "sep_arcsec": 120.6
+  },
+  {
+   "obs_id": "ofbx04010",
+   "instrument": "STIS/NUV-MAMA",
+   "filters": "G230L",
+   "date": "2024-11-28",
+   "target": "SN2024GGI",
+   "proposal": "17614",
+   "sep_arcsec": 120.6
+  },
+  {
+   "obs_id": "ofoz04020",
+   "instrument": "STIS/NUV-MAMA",
+   "filters": "G230L",
+   "date": "2026-12-01",
+   "target": "SN-2024GGI",
+   "proposal": "18109",
+   "sep_arcsec": 120.6
+  },
+  {
+   "obs_id": "ofoz03020",
+   "instrument": "STIS/FUV-MAMA",
+   "filters": "G140L",
+   "date": "2026-12-02",
+   "target": "SN-2024GGI",
+   "proposal": "18109",
+   "sep_arcsec": 120.6
+  },
+  {
+   "obs_id": "hst_hasp_18109_stis_sn-2024ggi_ofoz",
+   "instrument": "STIS",
+   "filters": "G140L;G230L",
+   "date": "2026-12-01",
+   "target": "SN-2024GGI",
+   "proposal": "18109",
+   "sep_arcsec": 120.6
+  },
+  {
+   "obs_id": "hst_hsla_sn2024ggi--6623",
+   "instrument": "STIS",
+   "filters": "G140L;G230L",
+   "date": "2024-05-22",
+   "target": "SN 2024GGI",
+   "proposal": "MULTI",
+   "sep_arcsec": 120.5
+  },
+  {
+   "obs_id": "ofbx04040",
+   "instrument": "STIS/FUV-MAMA",
+   "filters": "G140L",
+   "date": "2024-11-29",
+   "target": "SN2024GGI",
+   "proposal": "17614",
+   "sep_arcsec": 120.6
+  },
+  {
+   "obs_id": "hst_hasp_17614_stis_sn2024ggi_ofbx",
+   "instrument": "STIS",
+   "filters": "G140L;G230L",
+   "date": "2024-05-22",
+   "target": "SN2024GGI",
+   "proposal": "17614",
+   "sep_arcsec": 120.6
+  },
+  {
+   "obs_id": "ofbx02020",
+   "instrument": "STIS/NUV-MAMA",
+   "filters": "G230L",
+   "date": "2024-05-22",
+   "target": "SN2024GGI",
+   "proposal": "17614",
+   "sep_arcsec": 120.6
+  }
+ ],
+ "phangs_acs_2019": [
+  {
+   "obs_id": "jdxr20020",
+   "filters": "F814W",
+   "contains_star": false,
+   "centre_sep_arcmin": 6.72
+  },
+  {
+   "obs_id": "jdxr21010",
+   "filters": "F606W",
+   "contains_star": false,
+   "centre_sep_arcmin": 4.28
+  },
+  {
+   "obs_id": "jdxr21020",
+   "filters": "F814W",
+   "contains_star": false,
+   "centre_sep_arcmin": 4.28
+  },
+  {
+   "obs_id": "jdxr20010",
+   "filters": "F606W",
+   "contains_star": false,
+   "centre_sep_arcmin": 6.72
+  }
+ ],
+ "roman_within_30arcmin": 0
+}

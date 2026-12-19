@@ -1,0 +1,1579 @@
+{
+ "chanmaster": [
+  {
+   "obsid": "9278",
+   "status": "archived",
+   "name": "NGC3621",
+   "ra": 169.56875,
+   "dec": -32.81417,
+   "time": 54531.4807175926,
+   "detector": "ACIS-S",
+   "exposure": 23370.0,
+   "dist_arcmin": 1.1360104852570199
+  },
+  {
+   "obsid": "31168",
+   "status": "archived",
+   "name": "SN 2024ggi",
+   "ra": 169.59204,
+   "dec": -32.83758,
+   "time": 61196.561087963,
+   "detector": "ACIS-S",
+   "exposure": 43280.0,
+   "dist_arcmin": 2.010058368690269
+  },
+  {
+   "obsid": "29383",
+   "status": "archived",
+   "name": "SN2024ggi",
+   "ra": 169.59205,
+   "dec": -32.83758,
+   "time": 60421.6922916667,
+   "detector": "ACIS-S",
+   "exposure": 15080.0,
+   "dist_arcmin": 2.01054273726789
+  },
+  {
+   "obsid": "29384",
+   "status": "archived",
+   "name": "SN2024ggi",
+   "ra": 169.59205,
+   "dec": -32.83758,
+   "time": 60426.9919328704,
+   "detector": "ACIS-S",
+   "exposure": 14780.0,
+   "dist_arcmin": 2.01054273726789
+  }
+ ],
+ "xmmmaster": [
+  {
+   "obsid": "0795660101",
+   "name": "NGC 3621",
+   "ra": 169.5687915,
+   "dec": -32.8140556,
+   "time": 58103.0954282407,
+   "status": "archived",
+   "dist_arcmin": 1.1425268243827604
+  },
+  {
+   "obsid": "0884030101",
+   "name": "4XMM J111816.0-324",
+   "ra": 169.5687915,
+   "dec": -32.8140556,
+   "time": 60116.8324884259,
+   "status": "archived",
+   "dist_arcmin": 1.1425268243827604
+  },
+  {
+   "obsid": "0884030201",
+   "name": "4XMM J111816.0-324",
+   "ra": 169.5687915,
+   "dec": -32.8140556,
+   "time": 60116.6762384259,
+   "status": "archived",
+   "dist_arcmin": 1.1425268243827604
+  },
+  {
+   "obsid": "0882480901",
+   "name": "2024ggi",
+   "ra": 169.5920415,
+   "dec": -32.8375555,
+   "time": 60465.6797800926,
+   "status": "archived",
+   "dist_arcmin": 2.0097239759609975
+  },
+  {
+   "obsid": "0882481001",
+   "name": "2024ggi",
+   "ra": 169.5920415,
+   "dec": -32.8375555,
+   "time": 60496.1845023148,
+   "status": "archived",
+   "dist_arcmin": 2.0097239759609975
+  }
+ ],
+ "swiftmastr": [
+  {
+   "name": "AT2024ggi",
+   "ra": 169.55730857,
+   "dec": -32.83122917,
+   "start_time": 60426.8568981482,
+   "obsid": "00016601037",
+   "xrt_exposure": 717.074,
+   "uvot_exposure": 450.67,
+   "dist_arcmin": 0.2522795897752133
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.55905677,
+   "dec": -32.82955603,
+   "start_time": 60419.4812152778,
+   "obsid": "00016601026",
+   "xrt_exposure": 1263.695,
+   "uvot_exposure": 912.738,
+   "dist_arcmin": 0.2789218368123583
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.55181757,
+   "dec": -32.82390026,
+   "start_time": 55774.7722222222,
+   "obsid": "00045607001",
+   "xrt_exposure": 949.359,
+   "uvot_exposure": 928.972,
+   "dist_arcmin": 0.2803410105702372
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.560088,
+   "dec": -32.82940592,
+   "start_time": 60429.681875,
+   "obsid": "00016601042",
+   "xrt_exposure": 1163.38,
+   "uvot_exposure": 808.829,
+   "dist_arcmin": 0.32727560488279656
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.56074983,
+   "dec": -32.82755625,
+   "start_time": 60453.2353587963,
+   "obsid": "00016601066",
+   "xrt_exposure": 1617.201,
+   "uvot_exposure": 1566.718,
+   "dist_arcmin": 0.3563747493803622
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.5553656,
+   "dec": -32.81991542,
+   "start_time": 59264.1503935185,
+   "obsid": "00045607016",
+   "xrt_exposure": 4671.663,
+   "uvot_exposure": 4590.555,
+   "dist_arcmin": 0.5089196026809037
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.55619028,
+   "dec": -32.83689359,
+   "start_time": 60456.983287037,
+   "obsid": "00016601068",
+   "xrt_exposure": 819.882,
+   "uvot_exposure": 794.757,
+   "dist_arcmin": 0.5310825745407767
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.5596166,
+   "dec": -32.83588924,
+   "start_time": 60417.7062152778,
+   "obsid": "00016601020",
+   "xrt_exposure": 1168.398,
+   "uvot_exposure": 813.646,
+   "dist_arcmin": 0.5440962175181384
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.56087226,
+   "dec": -32.82043272,
+   "start_time": 60431.9902430556,
+   "obsid": "00016601045",
+   "xrt_exposure": 621.807,
+   "uvot_exposure": 597.831,
+   "dist_arcmin": 0.5928971245387201
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.56411424,
+   "dec": -32.83356635,
+   "start_time": 60452.7742708333,
+   "obsid": "00016601065",
+   "xrt_exposure": 1632.255,
+   "uvot_exposure": 1607.783,
+   "dist_arcmin": 0.6117206001564005
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.56133067,
+   "dec": -32.83683621,
+   "start_time": 60442.5836111111,
+   "obsid": "00016601055",
+   "xrt_exposure": 687.144,
+   "uvot_exposure": 663.72,
+   "dist_arcmin": 0.6401755126683089
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.5668756,
+   "dec": -32.82815821,
+   "start_time": 60433.5680092593,
+   "obsid": "00016601048",
+   "xrt_exposure": 1120.766,
+   "uvot_exposure": 1094.464,
+   "dist_arcmin": 0.6625668786762562
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.55579194,
+   "dec": -32.81712894,
+   "start_time": 59665.6129050926,
+   "obsid": "00045607048",
+   "xrt_exposure": 4887.724,
+   "uvot_exposure": 4809.293,
+   "dist_arcmin": 0.6774100559969221
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.56822056,
+   "dec": -32.82861628,
+   "start_time": 60438.5596875,
+   "obsid": "00016601052",
+   "xrt_exposure": 900.119,
+   "uvot_exposure": 876.423,
+   "dist_arcmin": 0.7305996009646816
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.56812026,
+   "dec": -32.82590729,
+   "start_time": 60435.5444097222,
+   "obsid": "00016601049",
+   "xrt_exposure": 877.6,
+   "uvot_exposure": 851.765,
+   "dist_arcmin": 0.739194152267793
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.55523417,
+   "dec": -32.84108461,
+   "start_time": 60499.0027314815,
+   "obsid": "00016601074",
+   "xrt_exposure": 1997.892,
+   "uvot_exposure": 1989.985,
+   "dist_arcmin": 0.7716269719384076
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.56912879,
+   "dec": -32.82743509,
+   "start_time": 60428.6985763889,
+   "obsid": "00016601043",
+   "xrt_exposure": 1396.639,
+   "uvot_exposure": 1347.382,
+   "dist_arcmin": 0.777804366269251
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.56910457,
+   "dec": -32.82616044,
+   "start_time": 60450.9992592593,
+   "obsid": "00016601064",
+   "xrt_exposure": 5253.459,
+   "uvot_exposure": 5297.477,
+   "dist_arcmin": 0.7853359071223429
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.5649811,
+   "dec": -32.83736576,
+   "start_time": 60447.5943981481,
+   "obsid": "00016601063",
+   "xrt_exposure": 1544.49,
+   "uvot_exposure": 1495.666,
+   "dist_arcmin": 0.7862909266396574
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.57034095,
+   "dec": -32.83215512,
+   "start_time": 60426.9249652778,
+   "obsid": "00016601038",
+   "xrt_exposure": 501.455,
+   "uvot_exposure": 477.803,
+   "dist_arcmin": 0.8688089627281934
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.56847463,
+   "dec": -32.82067446,
+   "start_time": 60423.1780671296,
+   "obsid": "00016601033",
+   "xrt_exposure": 228.026,
+   "uvot_exposure": 152.47,
+   "dist_arcmin": 0.8722815330985071
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.571248,
+   "dec": -32.82433936,
+   "start_time": 60428.3645486111,
+   "obsid": "00016601041",
+   "xrt_exposure": 1185.955,
+   "uvot_exposure": 831.99,
+   "dist_arcmin": 0.914189906196503
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.56196229,
+   "dec": -32.84305576,
+   "start_time": 56156.0381712963,
+   "obsid": "00045607011",
+   "xrt_exposure": 2846.757,
+   "uvot_exposure": 2796.427,
+   "dist_arcmin": 0.9784466600410664
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.57264639,
+   "dec": -32.82347223,
+   "start_time": 60437.5062037037,
+   "obsid": "00016601051",
+   "xrt_exposure": 902.625,
+   "uvot_exposure": 878.465,
+   "dist_arcmin": 0.9962837840861576
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.54253836,
+   "dec": -32.84197825,
+   "start_time": 56153.1645601852,
+   "obsid": "00045607009",
+   "xrt_exposure": 6025.332,
+   "uvot_exposure": 5968.854,
+   "dist_arcmin": 0.9967667382628844
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.56663637,
+   "dec": -32.81500699,
+   "start_time": 60421.6450925926,
+   "obsid": "00016601028",
+   "xrt_exposure": 1150.852,
+   "uvot_exposure": 806.979,
+   "dist_arcmin": 1.028570740230532
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.57101553,
+   "dec": -32.83755123,
+   "start_time": 60439.0950925926,
+   "obsid": "00016601053",
+   "xrt_exposure": 1078.141,
+   "uvot_exposure": 1052.23,
+   "dist_arcmin": 1.0334579897798315
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.55877449,
+   "dec": -32.84506145,
+   "start_time": 60422.1784375,
+   "obsid": "00016601031",
+   "xrt_exposure": 794.397,
+   "uvot_exposure": 480.75,
+   "dist_arcmin": 1.0380950921806777
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.53328471,
+   "dec": -32.83180239,
+   "start_time": 59658.5269791667,
+   "obsid": "00045607045",
+   "xrt_exposure": 2404.498,
+   "uvot_exposure": 2354.568,
+   "dist_arcmin": 1.0524067064398694
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.54136754,
+   "dec": -32.84247424,
+   "start_time": 56151.161099537,
+   "obsid": "00045607008",
+   "xrt_exposure": 4561.611,
+   "uvot_exposure": 3278.551,
+   "dist_arcmin": 1.0551988159838155
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.57164226,
+   "dec": -32.8381961,
+   "start_time": 60436.658287037,
+   "obsid": "00016601050",
+   "xrt_exposure": 918.219,
+   "uvot_exposure": 894.847,
+   "dist_arcmin": 1.0810173233158065
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.54132264,
+   "dec": -32.84391254,
+   "start_time": 55777.0520833333,
+   "obsid": "00045607003",
+   "xrt_exposure": 1976.405,
+   "uvot_exposure": 1943.603,
+   "dist_arcmin": 1.1272281615801945
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.57246869,
+   "dec": -32.83881059,
+   "start_time": 60463.3652314815,
+   "obsid": "00016601069",
+   "xrt_exposure": 1017.962,
+   "uvot_exposure": 991.913,
+   "dist_arcmin": 1.1361172469508138
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.54525027,
+   "dec": -32.81064526,
+   "start_time": 55787.1465162037,
+   "obsid": "00045607007",
+   "xrt_exposure": 3933.366,
+   "uvot_exposure": 3897.842,
+   "dist_arcmin": 1.1416386825985172
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.57349848,
+   "dec": -32.83857457,
+   "start_time": 60447.8409259259,
+   "obsid": "00016601062",
+   "xrt_exposure": 1180.939,
+   "uvot_exposure": 1155.013,
+   "dist_arcmin": 1.172110301484781
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.57463042,
+   "dec": -32.8370792,
+   "start_time": 60414.7388425926,
+   "obsid": "00016601013",
+   "xrt_exposure": 1654.222,
+   "uvot_exposure": 1628.713,
+   "dist_arcmin": 1.1781826435106642
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.57799519,
+   "dec": -32.8282167,
+   "start_time": 60431.4576041667,
+   "obsid": "00016601044",
+   "xrt_exposure": 1248.575,
+   "uvot_exposure": 895.055,
+   "dist_arcmin": 1.2231564454174702
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.57191954,
+   "dec": -32.84227765,
+   "start_time": 60455.5367708333,
+   "obsid": "00016601067",
+   "xrt_exposure": 847.582,
+   "uvot_exposure": 822.759,
+   "dist_arcmin": 1.2430599716227528
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.57858624,
+   "dec": -32.82542346,
+   "start_time": 60420.5909375,
+   "obsid": "00016601027",
+   "xrt_exposure": 1203.186,
+   "uvot_exposure": 850.015,
+   "dist_arcmin": 1.2646854336368363
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.57434023,
+   "dec": -32.84060696,
+   "start_time": 60413.1500925926,
+   "obsid": "00016601005",
+   "xrt_exposure": 1068.109,
+   "uvot_exposure": 1042.479,
+   "dist_arcmin": 1.2749940601557812
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.57562841,
+   "dec": -32.81592214,
+   "start_time": 60414.2062037037,
+   "obsid": "00016601012",
+   "xrt_exposure": 57.634,
+   "uvot_exposure": 55.374,
+   "dist_arcmin": 1.3300014704129126
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.57380908,
+   "dec": -32.84280361,
+   "start_time": 60446.4624537037,
+   "obsid": "00016601059",
+   "xrt_exposure": 1592.128,
+   "uvot_exposure": 1543.373,
+   "dist_arcmin": 1.3352550603301718
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.54497406,
+   "dec": -32.84932645,
+   "start_time": 55781.99375,
+   "obsid": "00045607005",
+   "xrt_exposure": 275.945,
+   "uvot_exposure": 265.949,
+   "dist_arcmin": 1.3374536141168474
+  },
+  {
+   "name": "NGC_3621",
+   "ra": 169.56570386,
+   "dec": -32.80809338,
+   "start_time": 58102.8416319444,
+   "obsid": "00088212001",
+   "xrt_exposure": 1065.065,
+   "uvot_exposure": 1063.044,
+   "dist_arcmin": 1.353550840251931
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.57056859,
+   "dec": -32.84628743,
+   "start_time": 60469.5499652778,
+   "obsid": "00016601071",
+   "xrt_exposure": 932.768,
+   "uvot_exposure": 905.451,
+   "dist_arcmin": 1.3735925358308416
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.57704483,
+   "dec": -32.81620247,
+   "start_time": 60415.5242708333,
+   "obsid": "00016601019",
+   "xrt_exposure": 1534.461,
+   "uvot_exposure": 1483.111,
+   "dist_arcmin": 1.3809432547146858
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.57191322,
+   "dec": -32.84555585,
+   "start_time": 60469.6187037037,
+   "obsid": "00016601070",
+   "xrt_exposure": 478.41,
+   "uvot_exposure": 453.21,
+   "dist_arcmin": 1.3832990316299871
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.54933808,
+   "dec": -32.80543505,
+   "start_time": 59299.351099537,
+   "obsid": "00045607021",
+   "xrt_exposure": 1124.753,
+   "uvot_exposure": 1075.875,
+   "dist_arcmin": 1.3888677358189065
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.581,
+   "dec": -32.823,
+   "start_time": 60415.2089814815,
+   "obsid": "00016601018",
+   "xrt_exposure": 55.346,
+   "uvot_exposure": 0.0,
+   "dist_arcmin": 1.410798524204973
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.54986261,
+   "dec": -32.8047945,
+   "start_time": 60416.3119560185,
+   "obsid": "00045607064",
+   "xrt_exposure": 1672.341,
+   "uvot_exposure": 1399.172,
+   "dist_arcmin": 1.4229511569170417
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.58275311,
+   "dec": -32.82400782,
+   "start_time": 60430.0117708333,
+   "obsid": "00016601046",
+   "xrt_exposure": 772.247,
+   "uvot_exposure": 748.772,
+   "dist_arcmin": 1.4854158110423665
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.58352279,
+   "dec": -32.8300335,
+   "start_time": 60425.4069097222,
+   "obsid": "00016601036",
+   "xrt_exposure": 431.25,
+   "uvot_exposure": 406.64,
+   "dist_arcmin": 1.5054799571886175
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.5635284,
+   "dec": -32.80453281,
+   "start_time": 59285.4601157407,
+   "obsid": "00045607019",
+   "xrt_exposure": 4595.604,
+   "uvot_exposure": 3756.224,
+   "dist_arcmin": 1.5083228146820995
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.54537911,
+   "dec": -32.80379659,
+   "start_time": 59644.4615162037,
+   "obsid": "00045607043",
+   "xrt_exposure": 5094.993,
+   "uvot_exposure": 5001.741,
+   "dist_arcmin": 1.528582291461222
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.58203327,
+   "dec": -32.83903386,
+   "start_time": 60415.3946412037,
+   "obsid": "00016601017",
+   "xrt_exposure": 132.878,
+   "uvot_exposure": 132.384,
+   "dist_arcmin": 1.5656314125881179
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.56912817,
+   "dec": -32.85194573,
+   "start_time": 60513.2749652778,
+   "obsid": "00016601076",
+   "xrt_exposure": 1701.041,
+   "uvot_exposure": 1649.939,
+   "dist_arcmin": 1.6178307806086862
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.5716268,
+   "dec": -32.8052243,
+   "start_time": 55778.1881944444,
+   "obsid": "00045607004",
+   "xrt_exposure": 2477.007,
+   "uvot_exposure": 2441.882,
+   "dist_arcmin": 1.6518379916248167
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.58595467,
+   "dec": -32.83591239,
+   "start_time": 60412.3742592593,
+   "obsid": "00016601003",
+   "xrt_exposure": 1494.07,
+   "uvot_exposure": 1456.378,
+   "dist_arcmin": 1.6875995296147621
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.53068354,
+   "dec": -32.80770394,
+   "start_time": 59306.3073611111,
+   "obsid": "00045607023",
+   "xrt_exposure": 3984.312,
+   "uvot_exposure": 3905.566,
+   "dist_arcmin": 1.6958994366702569
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.58236769,
+   "dec": -32.84329908,
+   "start_time": 60411.9187037037,
+   "obsid": "00016601001",
+   "xrt_exposure": 1883.008,
+   "uvot_exposure": 1825.672,
+   "dist_arcmin": 1.7014834114740034
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.55908843,
+   "dec": -32.8000611,
+   "start_time": 59994.4733333333,
+   "obsid": "00045607057",
+   "xrt_exposure": 4092.021,
+   "uvot_exposure": 3987.198,
+   "dist_arcmin": 1.7148748957646407
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.52991749,
+   "dec": -32.80715816,
+   "start_time": 59302.1927662037,
+   "obsid": "00045607022",
+   "xrt_exposure": 3344.749,
+   "uvot_exposure": 3289.553,
+   "dist_arcmin": 1.7462312685124002
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.56931139,
+   "dec": -32.85460272,
+   "start_time": 60485.4582986111,
+   "obsid": "00016601072",
+   "xrt_exposure": 2003.331,
+   "uvot_exposure": 1953.841,
+   "dist_arcmin": 1.7634655713545544
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.53359471,
+   "dec": -32.80374562,
+   "start_time": 59383.0379050926,
+   "obsid": "00045607034",
+   "xrt_exposure": 2195.428,
+   "uvot_exposure": 2137.727,
+   "dist_arcmin": 1.788691123414741
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.52005077,
+   "dec": -32.83781297,
+   "start_time": 60064.3497453704,
+   "obsid": "00045607062",
+   "xrt_exposure": 5118.528,
+   "uvot_exposure": 5116.825,
+   "dist_arcmin": 1.79182185723947
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.58742838,
+   "dec": -32.83845329,
+   "start_time": 60413.8930092593,
+   "obsid": "00016601007",
+   "xrt_exposure": 1574.741,
+   "uvot_exposure": 985.247,
+   "dist_arcmin": 1.8048739539394665
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.59023871,
+   "dec": -32.8283131,
+   "start_time": 60414.6069097222,
+   "obsid": "00016601014",
+   "xrt_exposure": 150.429,
+   "uvot_exposure": 150.213,
+   "dist_arcmin": 1.8404424388816842
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.52486319,
+   "dec": -32.84716934,
+   "start_time": 55775.1083217593,
+   "obsid": "00045607002",
+   "xrt_exposure": 3861.224,
+   "uvot_exposure": 3809.358,
+   "dist_arcmin": 1.8444992422535262
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.52566119,
+   "dec": -32.80814496,
+   "start_time": 59388.5670601852,
+   "obsid": "00045607035",
+   "xrt_exposure": 2139.772,
+   "uvot_exposure": 2065.108,
+   "dist_arcmin": 1.8612522990911151
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.59071816,
+   "dec": -32.82660247,
+   "start_time": 60412.1625925926,
+   "obsid": "00016601002",
+   "xrt_exposure": 1582.076,
+   "uvot_exposure": 1615.297,
+   "dist_arcmin": 1.8673665837350089
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.59108694,
+   "dec": -32.83186037,
+   "start_time": 60422.3138541667,
+   "obsid": "00016601032",
+   "xrt_exposure": 298.351,
+   "uvot_exposure": 181.271,
+   "dist_arcmin": 1.8953426379939637
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.59049684,
+   "dec": -32.83735265,
+   "start_time": 60417.8443634259,
+   "obsid": "00016601023",
+   "xrt_exposure": 2266.37,
+   "uvot_exposure": 2249.159,
+   "dist_arcmin": 1.9315498287596313
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.527696,
+   "dec": -32.80417781,
+   "start_time": 60416.6409375,
+   "obsid": "00045607065",
+   "xrt_exposure": 1597.282,
+   "uvot_exposure": 1243.281,
+   "dist_arcmin": 1.9535442694714447
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.51473179,
+   "dec": -32.82887189,
+   "start_time": 59334.326087963,
+   "obsid": "00045607027",
+   "xrt_exposure": 3793.543,
+   "uvot_exposure": 3717.531,
+   "dist_arcmin": 1.9667693494731981
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.56336899,
+   "dec": -32.86037741,
+   "start_time": 60534.2881597222,
+   "obsid": "00016601080",
+   "xrt_exposure": 1547.028,
+   "uvot_exposure": 1522.664,
+   "dist_arcmin": 1.985783317408531
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.5919429,
+   "dec": -32.83836825,
+   "start_time": 60422.3173148148,
+   "obsid": "00016601030",
+   "xrt_exposure": 1938.1,
+   "uvot_exposure": 2001.791,
+   "dist_arcmin": 2.01901024088324
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.59222262,
+   "dec": -32.83829241,
+   "start_time": 60418.2902314815,
+   "obsid": "00016601024",
+   "xrt_exposure": 2396.969,
+   "uvot_exposure": 2370.455,
+   "dist_arcmin": 2.031119947507194
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.59213408,
+   "dec": -32.83975795,
+   "start_time": 60414.6103819444,
+   "obsid": "00016601015",
+   "xrt_exposure": 1479.307,
+   "uvot_exposure": 1469.154,
+   "dist_arcmin": 2.0546051627521984
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.57372498,
+   "dec": -32.79837206,
+   "start_time": 59630.3149884259,
+   "obsid": "00045607041",
+   "xrt_exposure": 4295.002,
+   "uvot_exposure": 4215.898,
+   "dist_arcmin": 2.0585307434160964
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.5657183,
+   "dec": -32.7954165,
+   "start_time": 55783.40625,
+   "obsid": "00045607006",
+   "xrt_exposure": 423.263,
+   "uvot_exposure": 412.256,
+   "dist_arcmin": 2.0626718123819714
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.59054037,
+   "dec": -32.81260438,
+   "start_time": 60676.7637615741,
+   "obsid": "00045607070",
+   "xrt_exposure": 1602.172,
+   "uvot_exposure": 1576.241,
+   "dist_arcmin": 2.080705747818055
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.53156502,
+   "dec": -32.79866745,
+   "start_time": 59662.7017939815,
+   "obsid": "00045607047",
+   "xrt_exposure": 1247.424,
+   "uvot_exposure": 1198.241,
+   "dist_arcmin": 2.0995107426114603
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.56821009,
+   "dec": -32.79488012,
+   "start_time": 59661.4351388889,
+   "obsid": "00045607046",
+   "xrt_exposure": 847.465,
+   "uvot_exposure": 513.262,
+   "dist_arcmin": 2.13313026210613
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.57531536,
+   "dec": -32.85923354,
+   "start_time": 60492.0985648148,
+   "obsid": "00016601073",
+   "xrt_exposure": 2173.982,
+   "uvot_exposure": 2124.091,
+   "dist_arcmin": 2.1520486835102344
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.56248569,
+   "dec": -32.7924284,
+   "start_time": 59243.70875,
+   "obsid": "00045607013",
+   "xrt_exposure": 4257.405,
+   "uvot_exposure": 2582.266,
+   "dist_arcmin": 2.1962449066664274
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.59635814,
+   "dec": -32.83659936,
+   "start_time": 60411.5862268519,
+   "obsid": "00045607063",
+   "xrt_exposure": 1048.049,
+   "uvot_exposure": 1022.244,
+   "dist_arcmin": 2.2060025825199294
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.59335028,
+   "dec": -32.81164413,
+   "start_time": 60690.7395486111,
+   "obsid": "00045607075",
+   "xrt_exposure": 1990.88,
+   "uvot_exposure": 1938.186,
+   "dist_arcmin": 2.233173766597899
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.5971395,
+   "dec": -32.83573773,
+   "start_time": 60417.8409259259,
+   "obsid": "00016601022",
+   "xrt_exposure": 518.985,
+   "uvot_exposure": 514.608,
+   "dist_arcmin": 2.2334825111907386
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.52655308,
+   "dec": -32.79872059,
+   "start_time": 59369.6323611111,
+   "obsid": "00045607032",
+   "xrt_exposure": 4375.236,
+   "uvot_exposure": 4284.822,
+   "dist_arcmin": 2.2417815783205497
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.57388969,
+   "dec": -32.79483441,
+   "start_time": 59257.2448611111,
+   "obsid": "00045607015",
+   "xrt_exposure": 4329.992,
+   "uvot_exposure": 4246.073,
+   "dist_arcmin": 2.2497550783378166
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.51904843,
+   "dec": -32.80363346,
+   "start_time": 59390.2781828704,
+   "obsid": "00045607036",
+   "xrt_exposure": 4801.605,
+   "uvot_exposure": 4721.251,
+   "dist_arcmin": 2.2906617776246287
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.55747088,
+   "dec": -32.78976981,
+   "start_time": 60754.4631597222,
+   "obsid": "00045607082",
+   "xrt_exposure": 1572.117,
+   "uvot_exposure": 1519.509,
+   "dist_arcmin": 2.3186379504750545
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.50804563,
+   "dec": -32.82147618,
+   "start_time": 59362.2682523148,
+   "obsid": "00045607031",
+   "xrt_exposure": 4630.517,
+   "uvot_exposure": 4552.711,
+   "dist_arcmin": 2.3396066964747098
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.5738796,
+   "dec": -32.8635421,
+   "start_time": 60527.3916087963,
+   "obsid": "00016601078",
+   "xrt_exposure": 426.235,
+   "uvot_exposure": 415.985,
+   "dist_arcmin": 2.346466962639559
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.54978572,
+   "dec": -32.7888443,
+   "start_time": 60744.1749537037,
+   "obsid": "00045607081",
+   "xrt_exposure": 1311.318,
+   "uvot_exposure": 1286.725,
+   "dist_arcmin": 2.3748675610978927
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.57597152,
+   "dec": -32.86324813,
+   "start_time": 60541.1159375,
+   "obsid": "00016601081",
+   "xrt_exposure": 1592.136,
+   "uvot_exposure": 1566.631,
+   "dist_arcmin": 2.3784188350487847
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.57241178,
+   "dec": -32.8661393,
+   "start_time": 60506.8923263889,
+   "obsid": "00016601075",
+   "xrt_exposure": 636.848,
+   "uvot_exposure": 611.225,
+   "dist_arcmin": 2.4585884793407513
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.55824953,
+   "dec": -32.78705346,
+   "start_time": 60728.5895486111,
+   "obsid": "00045607078",
+   "xrt_exposure": 1326.482,
+   "uvot_exposure": 1299.744,
+   "dist_arcmin": 2.484405833580334
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.59999405,
+   "dec": -32.84335844,
+   "start_time": 60418.7038078704,
+   "obsid": "00016601025",
+   "xrt_exposure": 238.178,
+   "uvot_exposure": 161.314,
+   "dist_arcmin": 2.5012952486323208
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.51614835,
+   "dec": -32.79979054,
+   "start_time": 59376.0892939815,
+   "obsid": "00045607033",
+   "xrt_exposure": 1534.41,
+   "uvot_exposure": 1675.481,
+   "dist_arcmin": 2.5525483620774416
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.52738883,
+   "dec": -32.7912894,
+   "start_time": 60015.5830555556,
+   "obsid": "00045607060",
+   "xrt_exposure": 4573.349,
+   "uvot_exposure": 4499.555,
+   "dist_arcmin": 2.587018043806375
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.60400422,
+   "dec": -32.83756658,
+   "start_time": 60413.6110648148,
+   "obsid": "00016601006",
+   "xrt_exposure": 1609.69,
+   "uvot_exposure": 1254.452,
+   "dist_arcmin": 2.5947900511271103
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.60097521,
+   "dec": -32.80982777,
+   "start_time": 60665.4631481481,
+   "obsid": "00045607067",
+   "xrt_exposure": 1920.588,
+   "uvot_exposure": 1870.145,
+   "dist_arcmin": 2.626875453554157
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.60581256,
+   "dec": -32.83101914,
+   "start_time": 60412.6892708333,
+   "obsid": "00016601004",
+   "xrt_exposure": 1577.094,
+   "uvot_exposure": 1553.612,
+   "dist_arcmin": 2.630719240758804
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.57015934,
+   "dec": -32.78587658,
+   "start_time": 60714.5694097222,
+   "obsid": "00045607076",
+   "xrt_exposure": 1338.899,
+   "uvot_exposure": 1313.998,
+   "dist_arcmin": 2.6759780047935164
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.5957985,
+   "dec": -32.8006194,
+   "start_time": 60683.508287037,
+   "obsid": "00045607071",
+   "xrt_exposure": 452.885,
+   "uvot_exposure": 429.82,
+   "dist_arcmin": 2.6934346149835253
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.57000484,
+   "dec": -32.87120367,
+   "start_time": 60530.8742592593,
+   "obsid": "00016601079",
+   "xrt_exposure": 1750.085,
+   "uvot_exposure": 1701.033,
+   "dist_arcmin": 2.702496717505739
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.50959795,
+   "dec": -32.80245303,
+   "start_time": 59341.019849537,
+   "obsid": "00045607028",
+   "xrt_exposure": 3958.337,
+   "uvot_exposure": 3815.901,
+   "dist_arcmin": 2.71216325252258
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.51687805,
+   "dec": -32.79528971,
+   "start_time": 59313.3434606481,
+   "obsid": "00045607024",
+   "xrt_exposure": 4728.726,
+   "uvot_exposure": 4649.946,
+   "dist_arcmin": 2.715492640528598
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.60519984,
+   "dec": -32.81306245,
+   "start_time": 60672.5131597222,
+   "obsid": "00045607069",
+   "xrt_exposure": 987.877,
+   "uvot_exposure": 961.992,
+   "dist_arcmin": 2.7510383672324092
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.52596316,
+   "dec": -32.78705464,
+   "start_time": 59270.9976157407,
+   "obsid": "00045607017",
+   "xrt_exposure": 4159.011,
+   "uvot_exposure": 4136.825,
+   "dist_arcmin": 2.8428080309654757
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.59901441,
+   "dec": -32.79996706,
+   "start_time": 60688.6534375,
+   "obsid": "00045607072",
+   "xrt_exposure": 1536.977,
+   "uvot_exposure": 1510.318,
+   "dist_arcmin": 2.8461086316181996
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.51550783,
+   "dec": -32.79239055,
+   "start_time": 59278.5018055556,
+   "obsid": "00045607018",
+   "xrt_exposure": 4398.228,
+   "uvot_exposure": 4316.551,
+   "dist_arcmin": 2.890443270192245
+  },
+  {
+   "name": "AT2024ggi",
+   "ra": 169.57831234,
+   "dec": -32.873302,
+   "start_time": 60520.8916319444,
+   "obsid": "00016601077",
+   "xrt_exposure": 1924.587,
+   "uvot_exposure": 1874.736,
+   "dist_arcmin": 2.971509994076169
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.55755321,
+   "dec": -32.77849048,
+   "start_time": 60001.6163888889,
+   "obsid": "00045607058",
+   "xrt_exposure": 4543.224,
+   "uvot_exposure": 4462.574,
+   "dist_arcmin": 2.993930053939888
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.57433417,
+   "dec": -32.78125159,
+   "start_time": 60739.8680208333,
+   "obsid": "00045607080",
+   "xrt_exposure": 1030.5,
+   "uvot_exposure": 1007.095,
+   "dist_arcmin": 3.007198478737474
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.61304987,
+   "dec": -32.8172446,
+   "start_time": 60618.8846875,
+   "obsid": "00045607066",
+   "xrt_exposure": 2813.188,
+   "uvot_exposure": 2764.12,
+   "dist_arcmin": 3.0632154690485662
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.49135609,
+   "dec": -32.83509867,
+   "start_time": 59348.2531944444,
+   "obsid": "00045607029",
+   "xrt_exposure": 4727.544,
+   "uvot_exposure": 4650.354,
+   "dist_arcmin": 3.17134891656146
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.60875352,
+   "dec": -32.80143688,
+   "start_time": 60670.9485763889,
+   "obsid": "00045607068",
+   "xrt_exposure": 724.607,
+   "uvot_exposure": 699.267,
+   "dist_arcmin": 3.208132209602308
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.49258646,
+   "dec": -32.81004133,
+   "start_time": 59355.0226157407,
+   "obsid": "00045607030",
+   "xrt_exposure": 4878.718,
+   "uvot_exposure": 4750.918,
+   "dist_arcmin": 3.271859579187893
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.56704813,
+   "dec": -32.77387585,
+   "start_time": 56154.0354050926,
+   "obsid": "00045607010",
+   "xrt_exposure": 3294.671,
+   "uvot_exposure": 3246.834,
+   "dist_arcmin": 3.3329393884940615
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.50651097,
+   "dec": -32.78649278,
+   "start_time": 59693.6094328704,
+   "obsid": "00045607053",
+   "xrt_exposure": 4011.65,
+   "uvot_exposure": 3883.167,
+   "dist_arcmin": 3.4582594557074517
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.50405263,
+   "dec": -32.78590056,
+   "start_time": 59320.4517824074,
+   "obsid": "00045607025",
+   "xrt_exposure": 4756.885,
+   "uvot_exposure": 4656.675,
+   "dist_arcmin": 3.570003333152779
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.50178948,
+   "dec": -32.78731579,
+   "start_time": 59327.4156712963,
+   "obsid": "00045607026",
+   "xrt_exposure": 4607.958,
+   "uvot_exposure": 4531.663,
+   "dist_arcmin": 3.5923615539007656
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.4834071,
+   "dec": -32.81471485,
+   "start_time": 59675.4934606481,
+   "obsid": "00045607050",
+   "xrt_exposure": 1393.029,
+   "uvot_exposure": 1366.867,
+   "dist_arcmin": 3.6383468812020197
+  },
+  {
+   "name": "NGC_3621",
+   "ra": 169.56078575,
+   "dec": -32.76374036,
+   "start_time": 58107.689537037,
+   "obsid": "00088212002",
+   "xrt_exposure": 922.433,
+   "uvot_exposure": 922.385,
+   "dist_arcmin": 3.889031191230077
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.48124899,
+   "dec": -32.80097296,
+   "start_time": 59679.3420833333,
+   "obsid": "00045607051",
+   "xrt_exposure": 4953.747,
+   "uvot_exposure": 4851.471,
+   "dist_arcmin": 4.005718767475814
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.48087679,
+   "dec": -32.79834283,
+   "start_time": 59707.2802662037,
+   "obsid": "00045607056",
+   "xrt_exposure": 4726.152,
+   "uvot_exposure": 4621.58,
+   "dist_arcmin": 4.089726925205259
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.47143201,
+   "dec": -32.82097353,
+   "start_time": 59250.3413773148,
+   "obsid": "00045607014",
+   "xrt_exposure": 4592.617,
+   "uvot_exposure": 3155.647,
+   "dist_arcmin": 4.1728481474755
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.49772033,
+   "dec": -32.77527586,
+   "start_time": 59697.4594328704,
+   "obsid": "00045607054",
+   "xrt_exposure": 961.828,
+   "uvot_exposure": 910.645,
+   "dist_arcmin": 4.254035758364536
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.51036404,
+   "dec": -32.76577477,
+   "start_time": 59700.1802546296,
+   "obsid": "00045607055",
+   "xrt_exposure": 4472.82,
+   "uvot_exposure": 4343.684,
+   "dist_arcmin": 4.341942376396107
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.56431544,
+   "dec": -32.75272531,
+   "start_time": 60022.4650115741,
+   "obsid": "00045607061",
+   "xrt_exposure": 4384.396,
+   "uvot_exposure": 4302.354,
+   "dist_arcmin": 4.564943463588958
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.58837965,
+   "dec": -32.7562481,
+   "start_time": 59236.0087384259,
+   "obsid": "00045607012",
+   "xrt_exposure": 3996.137,
+   "uvot_exposure": 3873.535,
+   "dist_arcmin": 4.662137774782648
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.48843484,
+   "dec": -32.76106161,
+   "start_time": 59686.4476157407,
+   "obsid": "00045607052",
+   "xrt_exposure": 4221.213,
+   "uvot_exposure": 4141.062,
+   "dist_arcmin": 5.207327966352326
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.48591626,
+   "dec": -32.75172083,
+   "start_time": 59672.3921180556,
+   "obsid": "00045607049",
+   "xrt_exposure": 3312.14,
+   "uvot_exposure": 3249.129,
+   "dist_arcmin": 5.727614575859986
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.56593058,
+   "dec": -32.73170662,
+   "start_time": 59651.3529166667,
+   "obsid": "00045607044",
+   "xrt_exposure": 3317.436,
+   "uvot_exposure": 3216.715,
+   "dist_arcmin": 5.827328657533289
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.45112947,
+   "dec": -32.77976603,
+   "start_time": 59292.5045833333,
+   "obsid": "00045607020",
+   "xrt_exposure": 4216.997,
+   "uvot_exposure": 4085.368,
+   "dist_arcmin": 5.937278034686869
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.54832792,
+   "dec": -32.7291248,
+   "start_time": 60008.6990162037,
+   "obsid": "00045607059",
+   "xrt_exposure": 4833.587,
+   "uvot_exposure": 4726.073,
+   "dist_arcmin": 5.955921266235127
+  },
+  {
+   "name": "J1117.7-3252",
+   "ra": 169.43932185,
+   "dec": -32.87419886,
+   "start_time": 57812.6161689815,
+   "obsid": "07006864001",
+   "xrt_exposure": 60.283,
+   "uvot_exposure": 59.478,
+   "dist_arcmin": 6.391155335424728
+  },
+  {
+   "name": "J1117.7-3252",
+   "ra": 169.43501831,
+   "dec": -32.87438493,
+   "start_time": 57817.7436574074,
+   "obsid": "07006864002",
+   "xrt_exposure": 501.452,
+   "uvot_exposure": 499.085,
+   "dist_arcmin": 6.592224360941436
+  },
+  {
+   "name": "NGC3621",
+   "ra": 169.54781294,
+   "dec": -32.70194248,
+   "start_time": 59637.4816550926,
+   "obsid": "00045607042",
+   "xrt_exposure": 4484.251,
+   "uvot_exposure": 4407.178,
+   "dist_arcmin": 7.586497329037451
+  }
+ ],
+ "numaster": [
+  {
+   "name": "NGC_3621",
+   "ra": 169.5962,
+   "dec": -32.8044,
+   "time": 58102.8341,
+   "obsid": "60371002002",
+   "obs_type": "N03",
+   "status": "archived",
+   "dist_arcmin": 2.576635897846499
+  },
+  {
+   "name": "SN2024ggi",
+   "ra": 169.5799,
+   "dec": -32.8688,
+   "time": 60413.2751,
+   "obsid": "91002519001",
+   "obs_type": "TOO",
+   "status": "archived",
+   "dist_arcmin": 2.765581190986146
+  },
+  {
+   "name": "SN2024ggi",
+   "ra": 169.5778,
+   "dec": -32.8831,
+   "time": 60413.2959,
+   "obsid": "91002519002",
+   "obs_type": "TOO",
+   "status": "archived",
+   "dist_arcmin": 3.5053780628855433
+  },
+  {
+   "name": "SN2024ggi",
+   "ra": 169.5646,
+   "dec": -32.8902,
+   "time": 60416.9522,
+   "obsid": "91002519004",
+   "obs_type": "TOO",
+   "status": "archived",
+   "dist_arcmin": 3.754983601590749
+  },
+  {
+   "name": "SN2024ggi",
+   "ra": 169.5595,
+   "dec": -32.8918,
+   "time": 60424.6327,
+   "obsid": "91002519006",
+   "obs_type": "TOO",
+   "status": "archived",
+   "dist_arcmin": 3.821900569834261
+  }
+ ],
+ "rosmaster": [],
+ "csc": [],
+ "xmmssc": [
+  {
+   "name": "5XMM J111813.7-324935",
+   "obsid": "",
+   "ra": 169.557360544217,
+   "dec": -32.8265288595005,
+   "error_radius": 2.03456,
+   "time": 58103.1080324074,
+   "dist_arcmin": 0.21101873792701847
+  }
+ ],
+ "swiftsxps": "not available",
+ "lsxps": "not available",
+ "rass2rxs": [],
+ "erassmain": "not available",
+ "uvotssc": "not available",
+ "xmmom": "not available",
+ "ulxngcat": []
+}

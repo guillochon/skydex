@@ -1,0 +1,6 @@
+dss,date,plate,survey,emulsion,filter,exposure_min,decimalyear,band,pixel_arcsec,n_cal,cal_scatter,faintest_cal,target_excess_sigma,limit_mag_3sigma,limit_absmag,empty_sky_limit_mag,disk_noise_over_sky,frac_random_above_target
+poss1_blue,1957-04-30,A3W8,POSSI-O,103aO,,7.0,1957.326,B,1.01,180,0.37,22.54,-0.99,19.74,-9.66,21.12,2.4,0.927
+poss1_red,1957-04-30,A2T0,POSSI-E,103aE,plexi,40.0,1957.326,R,1.01,163,0.217,20.26,-0.4,18.77,-10.52,20.12,2.54,0.665
+poss2ukstu_blue,1978-03-10,04HE,SERC-J,IIIaJ,GG395,70.0,1978.186,B,1.7,179,0.205,22.76,-0.17,18.13,-11.27,23.81,15.15,0.55
+poss2ukstu_ir,1989-01-29,A39E,SERC-I,IVN,RG715,90.0,1989.077,I,1.01,162,0.235,19.95,0.27,18.59,-10.65,20.41,2.45,0.398
+poss2ukstu_red,1992-04-25,A2EA,AAO-SES,IIIaF,RG610,60.0,1992.314,R,1.01,166,0.128,20.28,0.2,18.35,-10.94,21.36,5.97,0.427
