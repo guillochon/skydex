@@ -1,0 +1,14 @@
+data\u29r1i01t_c0m.fits 1994-08-17 F606W exptime 80.0
+   chip 1: star at x=-180 y=1955 -> OUTSIDE by 1155 px
+   chip 2: star at x=852 y=107 -> OUTSIDE by 52 px
+   chip 3: star at x=96 y=-813 -> OUTSIDE by 814 px
+   chip 4: star at x=-821 y=-51 -> OUTSIDE by 822 px
+data\u29r1i02t_c0m.fits 1994-08-17 F606W exptime 80.0
+   chip 1: star at x=-180 y=1955 -> OUTSIDE by 1155 px
+   chip 2: star at x=852 y=107 -> OUTSIDE by 52 px
+   chip 3: star at x=96 y=-813 -> OUTSIDE by 814 px
+   chip 4: star at x=-821 y=-51 -> OUTSIDE by 822 px
+hst_08816_qe_wfpc2_f218w_wf_drz.fits.gz TARGNAME=EARTH-CALIB IMAGETYP=ECAL EXPTIME=500.0 PHOTFLAM=0.0 median=2.96 robust_sigma=3.15 frac>8sigma=1.27e-03
+hst_08816_qe_wfpc2_f255w_wf_drz.fits.gz TARGNAME=EARTH-CALIB IMAGETYP=ECAL EXPTIME=160.0 PHOTFLAM=0.0 median=11.76 robust_sigma=12.5 frac>8sigma=7.21e-05
+hst_08816_qe_wfpc2_f300w_wf_drz.fits.gz TARGNAME=EARTH-CALIB IMAGETYP=ECAL EXPTIME=0.3 PHOTFLAM=0.0 median=4681 robust_sigma=993 frac>8sigma=5.97e-02
+hst_08816_qe_wfpc2_f336w_wf_drz.fits.gz TARGNAME=EARTH-CALIB IMAGETYP=ECAL EXPTIME=0.18 PHOTFLAM=0.0 median=8368 robust_sigma=8.15e+03 frac>8sigma=5.04e-04
