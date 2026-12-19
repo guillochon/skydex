@@ -1,0 +1,38 @@
+{
+ "FUV": {
+  "z0mgs_MWEXT_applied_mag": 0.723413188802,
+  "our_A": 0.57,
+  "z0mgs_ap7p5_mag_AB_noMWcorr": 20.12588158476089,
+  "mast_conv7p5_ap7p5_mag_AB": 20.4553316343345,
+  "diff_mag_z0mgs_minus_mast": -0.3294500495736088,
+  "z0mgs_over_mast_ratio_disk_median": 1.3137462698983637,
+  "fit_slope": 1.2203876129380338,
+  "fit_offset_frac_of_star_ap": 0.06921749588175134,
+  "fit_offset_sb_mag_arcsec2": 28.972972924180056,
+  "z0mgs_sb_at_star_mag_arcsec2": 25.92603986177245,
+  "mast_sb_at_star_7p5beam_mag_arcsec2": 26.256802808539398,
+  "z0mgs_excess_over_annulus_mag": null,
+  "z0mgs_excess_sigma": -0.16038916056773184,
+  "z0mgs_point_3sig_limit_mag_AB": 19.666168104825132,
+  "z0mgs_point_3sig_limit_absmag": -10.013831895174867,
+  "n_comp": 115
+ },
+ "NUV": {
+  "z0mgs_MWEXT_applied_mag": 0.723413188802,
+  "our_A": 0.58,
+  "z0mgs_ap7p5_mag_AB_noMWcorr": 19.664285370628317,
+  "mast_conv7p5_ap7p5_mag_AB": 19.824524590021575,
+  "diff_mag_z0mgs_minus_mast": -0.16023921939325803,
+  "z0mgs_over_mast_ratio_disk_median": 1.125265566312456,
+  "fit_slope": 1.0761011183447007,
+  "fit_offset_frac_of_star_ap": 0.07215482169433042,
+  "fit_offset_sb_mag_arcsec2": 28.29704219417235,
+  "z0mgs_sb_at_star_mag_arcsec2": 25.49297031036614,
+  "mast_sb_at_star_7p5beam_mag_arcsec2": 25.641627294393125,
+  "z0mgs_excess_over_annulus_mag": null,
+  "z0mgs_excess_sigma": -0.24703327790375992,
+  "z0mgs_point_3sig_limit_mag_AB": 19.578880074746554,
+  "z0mgs_point_3sig_limit_absmag": -10.111119925253446,
+  "n_comp": 105
+ }
+}

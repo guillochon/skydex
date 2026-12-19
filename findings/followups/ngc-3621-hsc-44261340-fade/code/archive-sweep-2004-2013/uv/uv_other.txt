@@ -1,0 +1,75 @@
+1995.011 1995-01-04 HST    WFPC2            F300W          1200 u2jp0s01t                                     prop=5764 contains=True 
+2001.318 2001-04-27 HST    WFPC2/WFC        F218W           500 u68tqe01r                                     prop=8816 contains=True 
+2001.318 2001-04-27 HST    WFPC2/WFC        F255W           160 u68tqe02r                                     prop=8816 contains=True 
+2001.318 2001-04-27 HST    WFPC2/WFC        F300W             0 u68tqe03r                                     prop=8816 contains=True 
+2005.141 2005-02-21 GALEX  GALEX            FUV           12107 2487607812083941376                           prop=-- contains=True IN-WINDOW
+2005.141 2005-02-21 GALEX  GALEX            NUV           12107 2487607812083941376                           prop=-- contains=True IN-WINDOW
+2007.090 2007-02-02 GALEX  GALEX            FUV             109 6386924733908123648                           prop=-- contains=False IN-WINDOW
+2007.090 2007-02-02 GALEX  GALEX            NUV             109 6386924733908123648                           prop=-- contains=False IN-WINDOW
+2007.090 2007-02-02 GALEX  GALEX            FUV             110 6386924725318189056                           prop=-- contains=True IN-WINDOW
+2007.090 2007-02-02 GALEX  GALEX            NUV             110 6386924725318189056                           prop=-- contains=True IN-WINDOW
+2011.583 2011-08-01 SWIFT  UVOT             UVW2            350 00045607001                                   prop=-- contains=True IN-WINDOW
+2011.583 2011-08-01 SWIFT  UVOT             UVM2            350 00045607001                                   prop=-- contains=True IN-WINDOW
+2011.583 2011-08-01 SWIFT  UVOT             UVW1            214 00045607001                                   prop=-- contains=True IN-WINDOW
+2011.584 2011-08-02 SWIFT  UVOT             UVW2           1277 00045607002                                   prop=-- contains=True IN-WINDOW
+2011.584 2011-08-02 SWIFT  UVOT             UVM2           1277 00045607002                                   prop=-- contains=True IN-WINDOW
+2011.584 2011-08-02 SWIFT  UVOT             UVW1           1196 00045607002                                   prop=-- contains=True IN-WINDOW
+2011.589 2011-08-04 SWIFT  UVOT             UVW2            665 00045607003                                   prop=-- contains=True IN-WINDOW
+2011.589 2011-08-04 SWIFT  UVOT             UVM2            665 00045607003                                   prop=-- contains=True IN-WINDOW
+2011.589 2011-08-04 SWIFT  UVOT             UVW1            584 00045607003                                   prop=-- contains=True IN-WINDOW
+2011.592 2011-08-05 SWIFT  UVOT             UVW2            812 00045607004                                   prop=-- contains=True IN-WINDOW
+2011.592 2011-08-05 SWIFT  UVOT             UVM2            812 00045607004                                   prop=-- contains=True IN-WINDOW
+2011.592 2011-08-05 SWIFT  UVOT             UVW1            779 00045607004                                   prop=-- contains=True IN-WINDOW
+2011.600 2011-08-08 HST    WFC3/UVIS        F275W          1480 ibiq07010                                     prop=12163 contains=False IN-WINDOW
+2011.600 2011-08-08 HST    WFC3/UVIS        F275W          1480 hst_12163_07_wfc3_uvis_f275w_ibiq07           prop=12163 contains=False IN-WINDOW
+2011.603 2011-08-08 SWIFT  UVOT             UVW2            101 00045607005                                   prop=-- contains=True IN-WINDOW
+2011.603 2011-08-08 SWIFT  UVOT             UVM2            101 00045607005                                   prop=-- contains=True IN-WINDOW
+2011.603 2011-08-08 SWIFT  UVOT             UVW1             59 00045607005                                   prop=-- contains=True IN-WINDOW
+2011.607 2011-08-10 SWIFT  UVOT             UVW2            131 00045607006                                   prop=-- contains=True IN-WINDOW
+2011.607 2011-08-10 SWIFT  UVOT             UVM2            131 00045607006                                   prop=-- contains=True IN-WINDOW
+2011.607 2011-08-10 SWIFT  UVOT             UVW1            144 00045607006                                   prop=-- contains=True IN-WINDOW
+2011.617 2011-08-14 SWIFT  UVOT             UVW2           1274 00045607007                                   prop=-- contains=True IN-WINDOW
+2011.617 2011-08-14 SWIFT  UVOT             UVM2           1274 00045607007                                   prop=-- contains=True IN-WINDOW
+2011.617 2011-08-14 SWIFT  UVOT             UVW1           1289 00045607007                                   prop=-- contains=True IN-WINDOW
+2012.612 2012-08-12 SWIFT  UVOT             UVW2           1218 00045607008                                   prop=-- contains=True IN-WINDOW
+2012.612 2012-08-12 SWIFT  UVOT             UVM2           1123 00045607008                                   prop=-- contains=True IN-WINDOW
+2012.615 2012-08-13 SWIFT  UVOT             UVW1            886 00045607008                                   prop=-- contains=True IN-WINDOW
+2012.618 2012-08-14 SWIFT  UVOT             UVW2           1918 00045607009                                   prop=-- contains=True IN-WINDOW
+2012.618 2012-08-14 SWIFT  UVOT             UVM2           1918 00045607009                                   prop=-- contains=True IN-WINDOW
+2012.618 2012-08-14 SWIFT  UVOT             UVW1           2038 00045607009                                   prop=-- contains=True IN-WINDOW
+2012.620 2012-08-15 SWIFT  UVOT             UVW2           1048 00045607010                                   prop=-- contains=True IN-WINDOW
+2012.620 2012-08-15 SWIFT  UVOT             UVM2           1048 00045607010                                   prop=-- contains=True IN-WINDOW
+2012.620 2012-08-15 SWIFT  UVOT             UVW1           1099 00045607010                                   prop=-- contains=True IN-WINDOW
+2012.626 2012-08-17 SWIFT  UVOT             UVW2            914 00045607011                                   prop=-- contains=True IN-WINDOW
+2012.626 2012-08-17 SWIFT  UVOT             UVM2            911 00045607011                                   prop=-- contains=True IN-WINDOW
+2012.626 2012-08-17 SWIFT  UVOT             UVW1            924 00045607011                                   prop=-- contains=True IN-WINDOW
+2017.956 2017-12-15 SWIFT  UVOT             UVM2           1046 00088212001                                   prop=-- contains=True 
+2017.969 2017-12-20 SWIFT  UVOT             UVW1            908 00088212002                                   prop=-- contains=True 
+2019.937 2019-12-08 HLSP   WFC3/UVIS        F275W          2322 hlsp_skysurf_hst_wfc3-uvis_sv-315_f275w       prop=15654 contains=False 
+2019.937 2019-12-08 HST    WFC3/UVIS        F275W          2322 hst_15654_21_wfc3_uvis_f275w_idxr21           prop=15654 contains=False 
+2019.937 2019-12-08 HST    WFC3/UVIS        F275W          2322 idxr21040                                     prop=15654 contains=False 
+2019.949 2019-12-13 HST    WFC3/UVIS        F275W          2322 idxr20040                                     prop=15654 contains=True 
+2019.949 2019-12-13 HLSP   WFC3/UVIS        F275W          2322 hlsp_skysurf_hst_wfc3-uvis_sv-316_f275w       prop=15654 contains=True 
+2019.949 2019-12-13 HST    WFC3/UVIS        F275W          2322 hst_15654_20_wfc3_uvis_f275w_idxr20           prop=15654 contains=True 
+2023.369 2023-05-15 HST    WFC3/UVIS        F300X         31732 hst_skycell-p0595x14y16_wfc3_uvis_f300x_all   prop=-- contains=False 
+2023.374 2023-05-17 HST    WFC3/UVIS        F300X          2442 hst_17189_xd_wfc3_uvis_f300x_iez2xd           prop=17189 contains=True 
+2023.374 2023-05-17 HST    WFC3/UVIS        F300X          2442 iez2xd030                                     prop=17189 contains=True 
+2023.374 2023-05-17 HST    WFC3/UVIS        F300X          2442 hst_17189_xe_wfc3_uvis_f300x_iez2xe           prop=17189 contains=False 
+2023.374 2023-05-17 HST    WFC3/UVIS        F300X          2442 iez2xe030                                     prop=17189 contains=False 
+2023.376 2023-05-18 HST    WFC3/UVIS        F300X          2442 hst_17189_xg_wfc3_uvis_f300x_iez2xg           prop=17189 contains=False 
+2023.376 2023-05-18 HST    WFC3/UVIS        F300X         22744 hst_skycell-p0595x15y16_wfc3_uvis_f300x_all   prop=-- contains=False 
+2023.376 2023-05-18 HST    WFC3/UVIS        F300X          2442 iez2xg030                                     prop=17189 contains=False 
+2023.377 2023-05-18 HST    WFC3/UVIS        F300X          2442 iez2xh030                                     prop=17189 contains=False 
+2023.377 2023-05-18 HST    WFC3/UVIS        F300X          2442 hst_17189_xh_wfc3_uvis_f300x_iez2xh           prop=17189 contains=False 
+2023.379 2023-05-19 HST    WFC3/UVIS        F300X          2442 hst_17189_xi_wfc3_uvis_f300x_iez2xi           prop=17189 contains=False 
+2023.379 2023-05-19 HST    WFC3/UVIS        F300X          2442 iez2xi030                                     prop=17189 contains=False 
+2023.385 2023-05-21 HST    WFC3/UVIS        F300X          2442 hst_17189_jp_wfc3_uvis_f300x_iez2jp           prop=17189 contains=False 
+2023.385 2023-05-21 HST    WFC3/UVIS        F300X          2442 iez2jp030                                     prop=17189 contains=False 
+2023.386 2023-05-21 HST    WFC3/UVIS        F300X          2442 hst_17189_x9_wfc3_uvis_f300x_iez2x9           prop=17189 contains=False 
+2023.386 2023-05-21 HST    WFC3/UVIS        F300X          2442 iez2x9030                                     prop=17189 contains=False 
+2023.386 2023-05-21 HST    WFC3/UVIS        F300X          2442 iez2xa030                                     prop=17189 contains=False 
+2023.386 2023-05-21 HST    WFC3/UVIS        F300X          2442 hst_17189_xa_wfc3_uvis_f300x_iez2xa           prop=17189 contains=False 
+2023.386 2023-05-21 HST    WFC3/UVIS        F300X          2442 hst_17189_xc_wfc3_uvis_f300x_iez2xc           prop=17189 contains=False 
+2023.386 2023-05-21 HST    WFC3/UVIS        F300X          2442 iez2xc030                                     prop=17189 contains=False 
+2024.362 2024-05-12 HST    WFC3/UVIS        F300X          2421 iez2xw030                                     prop=17189 contains=False 
+2024.362 2024-05-12 HST    WFC3/UVIS        F300X          2421 hst_17189_xw_wfc3_uvis_f300x_iez2xw           prop=17189 contains=False 

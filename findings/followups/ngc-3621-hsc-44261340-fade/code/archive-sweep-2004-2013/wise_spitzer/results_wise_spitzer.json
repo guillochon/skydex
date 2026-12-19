@@ -1,0 +1,1292 @@
+{
+ "target": {
+  "name": "HSC 44261340",
+  "galaxy": "NGC 3621",
+  "ra": 169.553735,
+  "dec": -32.828286,
+  "mu": 29.11,
+  "d_Mpc": 6.64
+ },
+ "A1_wise_epochs_covering_star": {
+  "allsky_4band_p1bm_frm": {
+   "W1": [
+    {
+     "start": "2010-06-19",
+     "end": "2010-06-23",
+     "n": 17,
+     "mean_year": 2010.473
+    }
+   ],
+   "W2": [
+    {
+     "start": "2010-06-19",
+     "end": "2010-06-23",
+     "n": 17,
+     "mean_year": 2010.473
+    }
+   ],
+   "W3": [
+    {
+     "start": "2010-06-19",
+     "end": "2010-06-23",
+     "n": 17,
+     "mean_year": 2010.473
+    }
+   ],
+   "W4": [
+    {
+     "start": "2010-06-19",
+     "end": "2010-06-23",
+     "n": 17,
+     "mean_year": 2010.473
+    }
+   ]
+  },
+  "allsky_2band_p1bm_frm": {
+   "W1": [
+    {
+     "start": "2010-12-25",
+     "end": "2010-12-29",
+     "n": 24,
+     "mean_year": 2010.987
+    }
+   ],
+   "W2": [
+    {
+     "start": "2010-12-25",
+     "end": "2010-12-29",
+     "n": 24,
+     "mean_year": 2010.987
+    }
+   ]
+  },
+  "neowiser_p1bm_frm": {
+   "W1": [
+    {
+     "start": "2013-12-25",
+     "end": "2013-12-31",
+     "n": 16,
+     "mean_year": 2013.995
+    },
+    {
+     "start": "2014-06-23",
+     "end": "2014-06-24",
+     "n": 16,
+     "mean_year": 2014.477
+    },
+    {
+     "start": "2014-12-29",
+     "end": "2014-12-30",
+     "n": 13,
+     "mean_year": 2014.994
+    },
+    {
+     "start": "2015-06-17",
+     "end": "2015-06-25",
+     "n": 17,
+     "mean_year": 2015.461
+    },
+    {
+     "start": "2015-12-26",
+     "end": "2016-01-02",
+     "n": 16,
+     "mean_year": 2015.986
+    },
+    {
+     "start": "2016-06-10",
+     "end": "2016-06-14",
+     "n": 18,
+     "mean_year": 2016.444
+    },
+    {
+     "start": "2016-12-27",
+     "end": "2016-12-28",
+     "n": 13,
+     "mean_year": 2016.988
+    },
+    {
+     "start": "2017-06-08",
+     "end": "2017-06-09",
+     "n": 15,
+     "mean_year": 2017.436
+    },
+    {
+     "start": "2017-12-26",
+     "end": "2017-12-27",
+     "n": 15,
+     "mean_year": 2017.986
+    },
+    {
+     "start": "2018-06-03",
+     "end": "2018-06-05",
+     "n": 15,
+     "mean_year": 2018.424
+    },
+    {
+     "start": "2018-12-25",
+     "end": "2018-12-29",
+     "n": 16,
+     "mean_year": 2018.984
+    },
+    {
+     "start": "2019-06-03",
+     "end": "2019-06-11",
+     "n": 17,
+     "mean_year": 2019.424
+    },
+    {
+     "start": "2019-12-27",
+     "end": "2019-12-28",
+     "n": 15,
+     "mean_year": 2019.99
+    },
+    {
+     "start": "2020-06-04",
+     "end": "2020-06-05",
+     "n": 13,
+     "mean_year": 2020.426
+    },
+    {
+     "start": "2020-12-25",
+     "end": "2020-12-27",
+     "n": 13,
+     "mean_year": 2020.985
+    },
+    {
+     "start": "2021-06-03",
+     "end": "2021-06-04",
+     "n": 14,
+     "mean_year": 2021.422
+    },
+    {
+     "start": "2021-12-25",
+     "end": "2021-12-29",
+     "n": 27,
+     "mean_year": 2021.986
+    },
+    {
+     "start": "2022-06-02",
+     "end": "2022-06-09",
+     "n": 15,
+     "mean_year": 2022.421
+    },
+    {
+     "start": "2022-12-27",
+     "end": "2022-12-28",
+     "n": 13,
+     "mean_year": 2022.988
+    },
+    {
+     "start": "2023-06-04",
+     "end": "2023-06-05",
+     "n": 14,
+     "mean_year": 2023.426
+    },
+    {
+     "start": "2023-12-26",
+     "end": "2024-01-03",
+     "n": 15,
+     "mean_year": 2023.987
+    },
+    {
+     "start": "2024-06-03",
+     "end": "2024-06-04",
+     "n": 8,
+     "mean_year": 2024.423
+    }
+   ],
+   "W2": [
+    {
+     "start": "2013-12-25",
+     "end": "2013-12-31",
+     "n": 16,
+     "mean_year": 2013.995
+    },
+    {
+     "start": "2014-06-23",
+     "end": "2014-06-24",
+     "n": 16,
+     "mean_year": 2014.477
+    },
+    {
+     "start": "2014-12-29",
+     "end": "2014-12-30",
+     "n": 13,
+     "mean_year": 2014.994
+    },
+    {
+     "start": "2015-06-17",
+     "end": "2015-06-25",
+     "n": 17,
+     "mean_year": 2015.461
+    },
+    {
+     "start": "2015-12-26",
+     "end": "2016-01-02",
+     "n": 16,
+     "mean_year": 2015.986
+    },
+    {
+     "start": "2016-06-10",
+     "end": "2016-06-14",
+     "n": 18,
+     "mean_year": 2016.444
+    },
+    {
+     "start": "2016-12-27",
+     "end": "2016-12-28",
+     "n": 14,
+     "mean_year": 2016.988
+    },
+    {
+     "start": "2017-06-08",
+     "end": "2017-06-09",
+     "n": 15,
+     "mean_year": 2017.436
+    },
+    {
+     "start": "2017-12-26",
+     "end": "2017-12-27",
+     "n": 15,
+     "mean_year": 2017.986
+    },
+    {
+     "start": "2018-06-03",
+     "end": "2018-06-05",
+     "n": 15,
+     "mean_year": 2018.424
+    },
+    {
+     "start": "2018-12-25",
+     "end": "2018-12-29",
+     "n": 16,
+     "mean_year": 2018.984
+    },
+    {
+     "start": "2019-06-03",
+     "end": "2019-06-11",
+     "n": 17,
+     "mean_year": 2019.424
+    },
+    {
+     "start": "2019-12-27",
+     "end": "2019-12-28",
+     "n": 15,
+     "mean_year": 2019.99
+    },
+    {
+     "start": "2020-06-04",
+     "end": "2020-06-05",
+     "n": 13,
+     "mean_year": 2020.426
+    },
+    {
+     "start": "2020-12-25",
+     "end": "2020-12-27",
+     "n": 13,
+     "mean_year": 2020.985
+    },
+    {
+     "start": "2021-06-03",
+     "end": "2021-06-04",
+     "n": 15,
+     "mean_year": 2021.422
+    },
+    {
+     "start": "2021-12-25",
+     "end": "2021-12-29",
+     "n": 27,
+     "mean_year": 2021.986
+    },
+    {
+     "start": "2022-06-02",
+     "end": "2022-06-09",
+     "n": 15,
+     "mean_year": 2022.421
+    },
+    {
+     "start": "2022-12-27",
+     "end": "2022-12-28",
+     "n": 13,
+     "mean_year": 2022.988
+    },
+    {
+     "start": "2023-06-04",
+     "end": "2023-06-05",
+     "n": 14,
+     "mean_year": 2023.426
+    },
+    {
+     "start": "2023-12-26",
+     "end": "2024-01-03",
+     "n": 17,
+     "mean_year": 2023.987
+    },
+    {
+     "start": "2024-06-03",
+     "end": "2024-06-04",
+     "n": 9,
+     "mean_year": 2024.423
+    }
+   ]
+  }
+ },
+ "A1_download": {
+  "note": "L1b 600\" cutouts from IRSA IBE; some frames return persistent HTTP 500",
+  "summary": "downloaded 664 failed 78"
+ },
+ "A2_wise_difference": {
+  "W1": {
+   "n_frames_total": 297,
+   "n_frames_2010": 36,
+   "n_frames_neowise": 261,
+   "calib_scale_gauss_to_allwise": 1.324,
+   "n_calib_stars": 7,
+   "calib_ratio_scatter": 0.035,
+   "ref_surface_brightness_star_uJy_per_pix": 13.499,
+   "n_random_matched": 843,
+   "diff_2010": {
+    "label": "2010 (Jun+Dec) stack minus NEOWISE 2013.99-2023.43 ref (2023.99 and 2024.42 visits unavailable: IBE HTTP 500)",
+    "flux_uJy": 7.11,
+    "random_median_uJy": -0.28,
+    "sigma_emp_uJy": 9.95,
+    "n_random": 843,
+    "snr": 0.74,
+    "star_percentile": 76.7,
+    "n_frames": 36,
+    "year": 2010.787
+   },
+   "visits": [
+    {
+     "label": "visit 0",
+     "flux_uJy": 8.83,
+     "random_median_uJy": 1.16,
+     "sigma_emp_uJy": 14.75,
+     "n_random": 843,
+     "snr": 0.52,
+     "star_percentile": 69.4,
+     "mjd": 55369.59,
+     "year": 2010.473,
+     "n_frames": 14,
+     "kind": "wise2010"
+    },
+    {
+     "label": "visit 1",
+     "flux_uJy": 1.66,
+     "random_median_uJy": -0.51,
+     "sigma_emp_uJy": 13.64,
+     "n_random": 843,
+     "snr": 0.16,
+     "star_percentile": 57.2,
+     "mjd": 55557.24,
+     "year": 2010.987,
+     "n_frames": 22,
+     "kind": "wise2010"
+    },
+    {
+     "label": "visit 2",
+     "flux_uJy": 10.45,
+     "random_median_uJy": 0.57,
+     "sigma_emp_uJy": 14.81,
+     "n_random": 843,
+     "snr": 0.67,
+     "star_percentile": 75.1,
+     "mjd": 56656.14,
+     "year": 2013.995,
+     "n_frames": 13,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 3",
+     "flux_uJy": -24.33,
+     "random_median_uJy": 0.72,
+     "sigma_emp_uJy": 14.9,
+     "n_random": 843,
+     "snr": -1.68,
+     "star_percentile": 5.5,
+     "mjd": 56832.08,
+     "year": 2014.477,
+     "n_frames": 12,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 4",
+     "flux_uJy": 16.17,
+     "random_median_uJy": 0.56,
+     "sigma_emp_uJy": 14.79,
+     "n_random": 843,
+     "snr": 1.06,
+     "star_percentile": 82.6,
+     "mjd": 57020.76,
+     "year": 2014.994,
+     "n_frames": 10,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 5",
+     "flux_uJy": -5.34,
+     "random_median_uJy": 1.61,
+     "sigma_emp_uJy": 15.95,
+     "n_random": 843,
+     "snr": -0.44,
+     "star_percentile": 32.7,
+     "mjd": 57190.84,
+     "year": 2015.46,
+     "n_frames": 13,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 6",
+     "flux_uJy": 22.45,
+     "random_median_uJy": 0.47,
+     "sigma_emp_uJy": 15.69,
+     "n_random": 843,
+     "snr": 1.4,
+     "star_percentile": 90.6,
+     "mjd": 57383.17,
+     "year": 2015.987,
+     "n_frames": 14,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 7",
+     "flux_uJy": -13.33,
+     "random_median_uJy": -0.29,
+     "sigma_emp_uJy": 13.09,
+     "n_random": 843,
+     "snr": -1.0,
+     "star_percentile": 17.9,
+     "mjd": 57550.44,
+     "year": 2016.444,
+     "n_frames": 17,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 8",
+     "flux_uJy": 2.1,
+     "random_median_uJy": 0.56,
+     "sigma_emp_uJy": 15.92,
+     "n_random": 843,
+     "snr": 0.1,
+     "star_percentile": 53.4,
+     "mjd": 57749.76,
+     "year": 2016.988,
+     "n_frames": 12,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 9",
+     "flux_uJy": -14.82,
+     "random_median_uJy": -1.21,
+     "sigma_emp_uJy": 14.75,
+     "n_random": 843,
+     "snr": -0.92,
+     "star_percentile": 17.9,
+     "mjd": 57913.14,
+     "year": 2017.436,
+     "n_frames": 12,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 10",
+     "flux_uJy": 29.07,
+     "random_median_uJy": -0.34,
+     "sigma_emp_uJy": 14.04,
+     "n_random": 843,
+     "snr": 2.09,
+     "star_percentile": 96.0,
+     "mjd": 58114.04,
+     "year": 2017.986,
+     "n_frames": 12,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 11",
+     "flux_uJy": 2.92,
+     "random_median_uJy": -0.54,
+     "sigma_emp_uJy": 13.96,
+     "n_random": 843,
+     "snr": 0.25,
+     "star_percentile": 58.4,
+     "mjd": 58273.57,
+     "year": 2018.423,
+     "n_frames": 13,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 12",
+     "flux_uJy": 7.5,
+     "random_median_uJy": 0.08,
+     "sigma_emp_uJy": 14.29,
+     "n_random": 843,
+     "snr": 0.52,
+     "star_percentile": 68.8,
+     "mjd": 58478.42,
+     "year": 2018.985,
+     "n_frames": 13,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 13",
+     "flux_uJy": -7.5,
+     "random_median_uJy": -0.12,
+     "sigma_emp_uJy": 15.75,
+     "n_random": 843,
+     "snr": -0.47,
+     "star_percentile": 31.3,
+     "mjd": 58638.34,
+     "year": 2019.423,
+     "n_frames": 13,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 14",
+     "flux_uJy": 0.87,
+     "random_median_uJy": 0.44,
+     "sigma_emp_uJy": 16.99,
+     "n_random": 843,
+     "snr": 0.03,
+     "star_percentile": 51.0,
+     "mjd": 58845.2,
+     "year": 2019.99,
+     "n_frames": 11,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 15",
+     "flux_uJy": -6.06,
+     "random_median_uJy": 0.11,
+     "sigma_emp_uJy": 14.75,
+     "n_random": 843,
+     "snr": -0.42,
+     "star_percentile": 32.0,
+     "mjd": 59004.81,
+     "year": 2020.426,
+     "n_frames": 12,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 16",
+     "flux_uJy": 7.78,
+     "random_median_uJy": -0.16,
+     "sigma_emp_uJy": 16.12,
+     "n_random": 843,
+     "snr": 0.49,
+     "star_percentile": 68.3,
+     "mjd": 59209.48,
+     "year": 2020.985,
+     "n_frames": 11,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 17",
+     "flux_uJy": -0.91,
+     "random_median_uJy": 1.44,
+     "sigma_emp_uJy": 15.74,
+     "n_random": 843,
+     "snr": -0.15,
+     "star_percentile": 43.8,
+     "mjd": 59368.93,
+     "year": 2021.422,
+     "n_frames": 12,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 18",
+     "flux_uJy": -9.22,
+     "random_median_uJy": 0.29,
+     "sigma_emp_uJy": 13.44,
+     "n_random": 843,
+     "snr": -0.71,
+     "star_percentile": 24.7,
+     "mjd": 59575.0,
+     "year": 2021.986,
+     "n_frames": 24,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 19",
+     "flux_uJy": 8.34,
+     "random_median_uJy": -0.83,
+     "sigma_emp_uJy": 16.79,
+     "n_random": 843,
+     "snr": 0.55,
+     "star_percentile": 70.5,
+     "mjd": 59733.76,
+     "year": 2022.421,
+     "n_frames": 11,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 20",
+     "flux_uJy": -5.5,
+     "random_median_uJy": -0.81,
+     "sigma_emp_uJy": 13.8,
+     "n_random": 843,
+     "snr": -0.34,
+     "star_percentile": 36.3,
+     "mjd": 59940.64,
+     "year": 2022.988,
+     "n_frames": 12,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 21",
+     "flux_uJy": 9.76,
+     "random_median_uJy": -0.38,
+     "sigma_emp_uJy": 14.18,
+     "n_random": 843,
+     "snr": 0.72,
+     "star_percentile": 76.5,
+     "mjd": 60100.34,
+     "year": 2023.426,
+     "n_frames": 14,
+     "kind": "neowise"
+    }
+   ],
+   "ref_stack_forced_flux_at_star_uJy": 89.5,
+   "ref_stack_random_median_uJy": 20.7,
+   "ref_stack_random_sigma_uJy": 123.7,
+   "neowise_visit_diff_scatter_at_star_uJy": 12.64
+  },
+  "W2": {
+   "n_frames_total": 301,
+   "n_frames_2010": 34,
+   "n_frames_neowise": 267,
+   "calib_scale_gauss_to_allwise": 1.264,
+   "n_calib_stars": 6,
+   "calib_ratio_scatter": 0.019,
+   "ref_surface_brightness_star_uJy_per_pix": 8.084,
+   "n_random_matched": 757,
+   "diff_2010": {
+    "label": "2010 (Jun+Dec) stack minus NEOWISE 2013.99-2023.43 ref (2023.99 and 2024.42 visits unavailable: IBE HTTP 500)",
+    "flux_uJy": 4.01,
+    "random_median_uJy": -1.41,
+    "sigma_emp_uJy": 16.47,
+    "n_random": 757,
+    "snr": 0.33,
+    "star_percentile": 64.9,
+    "n_frames": 34,
+    "year": 2010.775
+   },
+   "visits": [
+    {
+     "label": "visit 0",
+     "flux_uJy": 5.23,
+     "random_median_uJy": -2.79,
+     "sigma_emp_uJy": 25.49,
+     "n_random": 757,
+     "snr": 0.31,
+     "star_percentile": 60.5,
+     "mjd": 55369.59,
+     "year": 2010.473,
+     "n_frames": 14,
+     "kind": "wise2010"
+    },
+    {
+     "label": "visit 1",
+     "flux_uJy": 9.52,
+     "random_median_uJy": -1.28,
+     "sigma_emp_uJy": 22.34,
+     "n_random": 757,
+     "snr": 0.48,
+     "star_percentile": 68.3,
+     "mjd": 55557.31,
+     "year": 2010.987,
+     "n_frames": 20,
+     "kind": "wise2010"
+    },
+    {
+     "label": "visit 2",
+     "flux_uJy": -19.29,
+     "random_median_uJy": 0.46,
+     "sigma_emp_uJy": 26.11,
+     "n_random": 757,
+     "snr": -0.76,
+     "star_percentile": 20.9,
+     "mjd": 56656.14,
+     "year": 2013.995,
+     "n_frames": 13,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 3",
+     "flux_uJy": -0.48,
+     "random_median_uJy": -0.09,
+     "sigma_emp_uJy": 25.13,
+     "n_random": 757,
+     "snr": -0.02,
+     "star_percentile": 49.3,
+     "mjd": 56832.06,
+     "year": 2014.477,
+     "n_frames": 11,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 4",
+     "flux_uJy": 19.52,
+     "random_median_uJy": 1.1,
+     "sigma_emp_uJy": 32.01,
+     "n_random": 757,
+     "snr": 0.58,
+     "star_percentile": 71.2,
+     "mjd": 57020.7,
+     "year": 2014.994,
+     "n_frames": 12,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 5",
+     "flux_uJy": 4.6,
+     "random_median_uJy": 0.84,
+     "sigma_emp_uJy": 24.16,
+     "n_random": 757,
+     "snr": 0.16,
+     "star_percentile": 57.9,
+     "mjd": 57191.36,
+     "year": 2015.461,
+     "n_frames": 14,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 6",
+     "flux_uJy": 44.39,
+     "random_median_uJy": -3.56,
+     "sigma_emp_uJy": 24.13,
+     "n_random": 757,
+     "snr": 1.99,
+     "star_percentile": 93.0,
+     "mjd": 57383.2,
+     "year": 2015.987,
+     "n_frames": 13,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 7",
+     "flux_uJy": -26.81,
+     "random_median_uJy": -0.16,
+     "sigma_emp_uJy": 22.12,
+     "n_random": 757,
+     "snr": -1.2,
+     "star_percentile": 12.5,
+     "mjd": 57550.56,
+     "year": 2016.444,
+     "n_frames": 15,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 8",
+     "flux_uJy": 65.78,
+     "random_median_uJy": -1.56,
+     "sigma_emp_uJy": 27.46,
+     "n_random": 757,
+     "snr": 2.45,
+     "star_percentile": 97.1,
+     "mjd": 57749.71,
+     "year": 2016.988,
+     "n_frames": 12,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 9",
+     "flux_uJy": 12.6,
+     "random_median_uJy": 1.98,
+     "sigma_emp_uJy": 30.71,
+     "n_random": 757,
+     "snr": 0.35,
+     "star_percentile": 63.8,
+     "mjd": 57913.14,
+     "year": 2017.436,
+     "n_frames": 12,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 10",
+     "flux_uJy": 13.18,
+     "random_median_uJy": 0.28,
+     "sigma_emp_uJy": 24.88,
+     "n_random": 757,
+     "snr": 0.52,
+     "star_percentile": 70.5,
+     "mjd": 58114.0,
+     "year": 2017.986,
+     "n_frames": 12,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 11",
+     "flux_uJy": 3.31,
+     "random_median_uJy": -1.01,
+     "sigma_emp_uJy": 26.99,
+     "n_random": 757,
+     "snr": 0.16,
+     "star_percentile": 56.5,
+     "mjd": 58273.57,
+     "year": 2018.423,
+     "n_frames": 13,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 12",
+     "flux_uJy": -8.3,
+     "random_median_uJy": -1.87,
+     "sigma_emp_uJy": 27.94,
+     "n_random": 757,
+     "snr": -0.23,
+     "star_percentile": 41.7,
+     "mjd": 58478.41,
+     "year": 2018.985,
+     "n_frames": 12,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 13",
+     "flux_uJy": -16.16,
+     "random_median_uJy": 0.48,
+     "sigma_emp_uJy": 25.74,
+     "n_random": 757,
+     "snr": -0.65,
+     "star_percentile": 26.2,
+     "mjd": 58638.32,
+     "year": 2019.423,
+     "n_frames": 14,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 14",
+     "flux_uJy": 2.05,
+     "random_median_uJy": -0.33,
+     "sigma_emp_uJy": 24.98,
+     "n_random": 757,
+     "snr": 0.1,
+     "star_percentile": 52.8,
+     "mjd": 58845.18,
+     "year": 2019.99,
+     "n_frames": 13,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 15",
+     "flux_uJy": -16.68,
+     "random_median_uJy": -1.41,
+     "sigma_emp_uJy": 30.79,
+     "n_random": 757,
+     "snr": -0.5,
+     "star_percentile": 32.4,
+     "mjd": 59004.81,
+     "year": 2020.426,
+     "n_frames": 12,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 16",
+     "flux_uJy": 32.7,
+     "random_median_uJy": -1.49,
+     "sigma_emp_uJy": 25.82,
+     "n_random": 757,
+     "snr": 1.32,
+     "star_percentile": 88.8,
+     "mjd": 59209.47,
+     "year": 2020.985,
+     "n_frames": 12,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 17",
+     "flux_uJy": 2.5,
+     "random_median_uJy": 3.43,
+     "sigma_emp_uJy": 27.39,
+     "n_random": 757,
+     "snr": -0.03,
+     "star_percentile": 48.7,
+     "mjd": 59368.98,
+     "year": 2021.422,
+     "n_frames": 13,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 18",
+     "flux_uJy": -4.16,
+     "random_median_uJy": 0.2,
+     "sigma_emp_uJy": 21.95,
+     "n_random": 757,
+     "snr": -0.2,
+     "star_percentile": 41.6,
+     "mjd": 59575.06,
+     "year": 2021.986,
+     "n_frames": 25,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 19",
+     "flux_uJy": -53.75,
+     "random_median_uJy": 2.26,
+     "sigma_emp_uJy": 30.76,
+     "n_random": 757,
+     "snr": -1.82,
+     "star_percentile": 4.5,
+     "mjd": 59733.63,
+     "year": 2022.421,
+     "n_frames": 13,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 20",
+     "flux_uJy": 2.05,
+     "random_median_uJy": -0.61,
+     "sigma_emp_uJy": 26.35,
+     "n_random": 757,
+     "snr": 0.1,
+     "star_percentile": 53.0,
+     "mjd": 59940.64,
+     "year": 2022.988,
+     "n_frames": 12,
+     "kind": "neowise"
+    },
+    {
+     "label": "visit 21",
+     "flux_uJy": -15.29,
+     "random_median_uJy": 1.02,
+     "sigma_emp_uJy": 25.57,
+     "n_random": 757,
+     "snr": -0.64,
+     "star_percentile": 26.6,
+     "mjd": 60100.34,
+     "year": 2023.426,
+     "n_frames": 14,
+     "kind": "neowise"
+    }
+   ],
+   "ref_stack_forced_flux_at_star_uJy": 84.2,
+   "ref_stack_random_median_uJy": 24.0,
+   "ref_stack_random_sigma_uJy": 105.2,
+   "neowise_visit_diff_scatter_at_star_uJy": 25.38
+  },
+  "prediction": {
+   "W1": {
+    "year": 2010.787,
+    "linear_fade_uJy": 3.3,
+    "no_fade_until_after_2010_uJy": 9.45,
+    "sigma_emp_uJy": 9.95,
+    "linear_fade_in_sigma": 0.332,
+    "max_in_sigma": 0.95
+   },
+   "W2": {
+    "year": 2010.775,
+    "linear_fade_uJy": 2.74,
+    "no_fade_until_after_2010_uJy": 7.82,
+    "sigma_emp_uJy": 16.47,
+    "linear_fade_in_sigma": 0.166,
+    "max_in_sigma": 0.475
+   }
+  }
+ },
+ "A2_method": "Step A2: WISE W1/W2 difference test at HSC 44261340.\n- Inputs: L1b single-exposure cutouts (600\") of every frame containing the star (dl_wise.py):\n  2010-06 cryogenic 4-band, 2010-12 post-cryo 2-band, NEOWISE-R 2013-12 .. 2024-06.\n- Each frame: DN -> uJy/pix with MAGZP (F0 = 309.54 / 171.79 Jy), background = clipped median of pixels > 4.5' from\n  the nucleus, reprojected (bilinear, flux-conserving pixel-area scaling) onto a common 1.375\"/pix TAN grid.\n- Visit stacks = 3-sigma-clipped mean of the frames of each ~6-month visit. Reference = clipped mean of ALL NEOWISE frames.\n- Forced photometry: Gaussian-PSF-weighted flux (FWHM 6.1\"/6.8\") after subtracting an 15-25\" annulus median,\n  scaled to AllWISE w?mpro using isolated catalogue stars measured on the reference stack.\n- Empirical noise: same measurement at random disk positions (<3.5' from the nucleus, >15\" from the star, local\n  reference surface brightness within x0.5-2 of the star's) on every difference image; sigma = 1.4826 MAD.",
+ "A3_catalogues_within_10arcsec": {
+  "allwise": [],
+  "catwise2020": [],
+  "untimely_neo7_tile_1691m334_16_epochs_per_band": [],
+  "nearest_allwise_arcsec": 22.6,
+  "nearest_untimely_arcsec": "~29-31 (W1/W2, e000-e002)"
+ },
+ "B_spitzer_warm_mission": {
+  "sia2_rows_in_2009_05_15_to_2013_12_31_at_position": 0,
+  "sia2_rows_total": 4827,
+  "sia2_dates": {
+   "IRAC": [
+    [
+     "2004-05-27",
+     "SINGS1_159",
+     "SINGS: The Spitzer Infrared Nearby Galaxies Survey -- Physic"
+    ],
+    [
+     "2004-06-10",
+     "SINGS1_159",
+     "SINGS: The Spitzer Infrared Nearby Galaxies Survey -- Physic"
+    ],
+    [
+     "2014-03-24",
+     "SPIRITS10_10136",
+     "SPIRITS: SPitzer InfraRed Intensive Transients Survey"
+    ],
+    [
+     "2014-04-22",
+     "SPIRITS10_10136",
+     "SPIRITS: SPitzer InfraRed Intensive Transients Survey"
+    ],
+    [
+     "2014-08-20",
+     "SPIRITS10_10136",
+     "SPIRITS: SPitzer InfraRed Intensive Transients Survey"
+    ],
+    [
+     "2015-03-30",
+     "SPIRITS11_11063",
+     "SPIRITS: SPitzer InfraRed Intensive Transients Survey"
+    ],
+    [
+     "2015-04-06",
+     "SPIRITS11_11063",
+     "SPIRITS: SPitzer InfraRed Intensive Transients Survey"
+    ],
+    [
+     "2015-04-27",
+     "SPIRITS11_11063",
+     "SPIRITS: SPitzer InfraRed Intensive Transients Survey"
+    ],
+    [
+     "2015-09-06",
+     "SPIRITS11_11063",
+     "SPIRITS: SPitzer InfraRed Intensive Transients Survey"
+    ],
+    [
+     "2016-04-06",
+     "SPIRITS11_11063",
+     "SPIRITS: SPitzer InfraRed Intensive Transients Survey"
+    ],
+    [
+     "2016-04-13",
+     "SPIRITS11_11063",
+     "SPIRITS: SPitzer InfraRed Intensive Transients Survey"
+    ],
+    [
+     "2016-04-28",
+     "SPIRITS11_11063",
+     "SPIRITS: SPitzer InfraRed Intensive Transients Survey"
+    ],
+    [
+     "2016-10-11",
+     "SPIRITS13_13053",
+     "SPIRITS: SPitzer InfraRed Intensive Transients Survey"
+    ],
+    [
+     "2017-04-04",
+     "SPIRITS13_13053",
+     "SPIRITS: SPitzer InfraRed Intensive Transients Survey"
+    ],
+    [
+     "2017-09-16",
+     "SPIRITS13_13053",
+     "SPIRITS: SPitzer InfraRed Intensive Transients Survey"
+    ],
+    [
+     "2018-05-22",
+     "SPIRITS13_13053",
+     "SPIRITS: SPitzer InfraRed Intensive Transients Survey"
+    ],
+    [
+     "2018-09-28",
+     "SPIRITS13_13053",
+     "SPIRITS: SPitzer InfraRed Intensive Transients Survey"
+    ],
+    [
+     "2019-04-25",
+     "SPIRITS14_14089",
+     "SPIRITS: SPitzer InfraRed Intensive Transients Survey"
+    ],
+    [
+     "2019-05-30",
+     "SPIRITS14_14089",
+     "SPIRITS: SPitzer InfraRed Intensive Transients Survey"
+    ],
+    [
+     "2019-09-23",
+     "SPIRITS14_14089",
+     "SPIRITS: SPitzer InfraRed Intensive Transients Survey"
+    ],
+    [
+     "2019-10-29",
+     "SPIRITS14_14089",
+     "SPIRITS: SPitzer InfraRed Intensive Transients Survey"
+    ]
+   ],
+   "MIPS": [
+    [
+     "2004-06-21",
+     "SINGS1_159",
+     "SINGS: The Spitzer Infrared Nearby Galaxies Survey -- Physic"
+    ],
+    [
+     "2004-06-23",
+     "SINGS1_159",
+     "SINGS: The Spitzer Infrared Nearby Galaxies Survey -- Physic"
+    ]
+   ],
+   "IRS": [
+    [
+     "2006-02-01",
+     "SINGS1_159",
+     "SINGS: The Spitzer Infrared Nearby Galaxies Survey -- Physic"
+    ]
+   ]
+  },
+  "within_72arcsec_warm_rows": 0,
+  "sha_dataservice": "retired (HTTP 404); SIA2 spitzer_sha enumerates every SHA AOR product"
+ },
+ "B_mips24": {
+  "measurements": {
+   "ngc3621_mips24_image_v5-0.fits": {
+    "file": "ngc3621_mips24_image_v5-0.fits",
+    "flux_uJy": -33.4,
+    "local_galaxy_bg_MJysr": 1.148,
+    "global_bg_MJysr": -0.002,
+    "n_random": 875,
+    "random_median_uJy": 53.2,
+    "sigma_emp_uJy": 389.4,
+    "star_percentile": 40.0,
+    "snr": -0.22,
+    "limit3sig_uJy": 1168.1
+   },
+   "SPITZER_M1_5560320_0000_9_E6437975_maic.fits": {
+    "file": "SPITZER_M1_5560320_0000_9_E6437975_maic.fits",
+    "flux_uJy": 223.8,
+    "local_galaxy_bg_MJysr": 1.004,
+    "global_bg_MJysr": 26.666,
+    "n_random": 1038,
+    "random_median_uJy": 34.0,
+    "sigma_emp_uJy": 354.5,
+    "star_percentile": 67.3,
+    "snr": 0.54,
+    "limit3sig_uJy": 1253.4
+   },
+   "SPITZER_M1_5560576_0000_9_E6438513_maic.fits": {
+    "file": "SPITZER_M1_5560576_0000_9_E6438513_maic.fits",
+    "flux_uJy": -329.9,
+    "local_galaxy_bg_MJysr": 1.31,
+    "global_bg_MJysr": 26.999,
+    "n_random": 937,
+    "random_median_uJy": 32.9,
+    "sigma_emp_uJy": 403.3,
+    "star_percentile": 14.1,
+    "snr": -0.9,
+    "limit3sig_uJy": 1209.8
+   }
+  },
+  "bb297_through_MIRI_2024_uJy": {
+   "3.6": 0.06,
+   "4.5": 0.47,
+   "7.7": 8.17,
+   "21.0": 24.01,
+   "23.7": 22.47,
+   "24.0": 22.28
+  },
+  "bb_check_7p7_21": [
+   8.17,
+   24.01
+  ],
+  "photosphere_RJ_24um_from_2004_3p6_fade_uJy": 0.22,
+  "limit3sig_SINGS_uJy": 1168.1,
+  "limit3sig_nuLnu_Lsun": 203626.0,
+  "bb297_2024_nuLnu24_Lsun": 3917.0,
+  "limit_over_bb297_prediction": 52.0
+ },
+ "B_mips24_method": "Part B: MIPS 24 um (SINGS, 2004-06-21/23) forced aperture photometry at HSC 44261340, with empirical disk noise.\nAperture r=3.5\", sky annulus 6-8\", aperture correction 2.78 (MIPS Instrument Handbook point-source table).\nEmpirical noise: same measurement at random positions inside the disk whose local sky (annulus median) is within\nx0.5-x2 of the star's, excluding <12\" from the star. Also repeated on each SSC pbcd AOR mosaic (2004-06-21, -23).\nModel: single 297 K blackbody through the JWST/MIRI 2024 points (8.2 uJy @7.7, 24 uJy @21) -> F(24um).",
+ "B_irs": {
+  "aorkey": "9486592",
+  "aorlabel": "IRSM-0054 LL/SL nuc",
+  "aot": "IrsMap",
+  "object": "NGC3621",
+  "ra_ref_commanded": 169.56875,
+  "dec_ref_commanded": -32.8141666666666,
+  "steps_par": 1,
+  "steps_perp": 18,
+  "step_perp_arcsec": 1.85,
+  "step_par_arcsec": 28.35,
+  "ref_to_star_arcsec": 68.1695768304779,
+  "LL_module_LL_module_centre": {
+   "n_exp": 79,
+   "n_inside": 0,
+   "min_abs_perp": 45.34,
+   "par_range": [
+    -278.0,
+    275.1
+   ],
+   "perp_range": [
+    45.3,
+    91.1
+   ],
+   "closest": {
+    "file": "SPITZER_S2_9486592_0095_0000_7_bcd.fits",
+    "par": -119.95,
+    "perp": 45.34,
+    "inside": false
+   }
+  },
+  "Short-Lo_1st_targeted": {
+   "n_exp": 18,
+   "n_inside": 0,
+   "min_abs_perp": 0.88,
+   "par_range": [
+    67.5,
+    67.7
+   ],
+   "perp_range": [
+    -6.4,
+    25.0
+   ],
+   "closest": {
+    "file": "SPITZER_S0_9486592_0018_0000_7_bcd.fits",
+    "par": 67.52,
+    "perp": -6.44,
+    "inside": false
+   }
+  },
+  "Short-Lo_1st_other": {
+   "n_exp": 18,
+   "n_inside": 0,
+   "min_abs_perp": 0.69,
+   "par_range": [
+    145.9,
+    146.0
+   ],
+   "perp_range": [
+    -6.7,
+    24.8
+   ],
+   "closest": {
+    "file": "SPITZER_S0_9486592_0000_0000_7_bcd.fits",
+    "par": 145.86,
+    "perp": -6.69,
+    "inside": false
+   }
+  },
+  "Short-Lo_2nd_targeted": {
+   "n_exp": 18,
+   "n_inside": 0,
+   "min_abs_perp": 0.7,
+   "par_range": [
+    67.5,
+    67.7
+   ],
+   "perp_range": [
+    -6.7,
+    24.8
+   ],
+   "closest": {
+    "file": "SPITZER_S0_9486592_0000_0000_7_bcd.fits",
+    "par": 67.5,
+    "perp": -6.68,
+    "inside": false
+   }
+  },
+  "Short-Lo_2nd_other": {
+   "n_exp": 18,
+   "n_inside": 2,
+   "min_abs_perp": 0.88,
+   "par_range": [
+    -10.8,
+    -10.7
+   ],
+   "perp_range": [
+    -6.4,
+    25.0
+   ],
+   "closest": {
+    "file": "SPITZER_S0_9486592_0021_0000_7_bcd.fits",
+    "par": -10.8,
+    "perp": -0.88,
+    "inside": true
+   }
+  }
+ }
+}
