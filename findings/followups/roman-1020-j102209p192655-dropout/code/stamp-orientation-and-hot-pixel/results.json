@@ -1,0 +1,258 @@
+{
+ "neighbours_f158": [
+  {
+   "east": -1.7,
+   "north": -4.33,
+   "roman": 5.5,
+   "roman_if_north_south_swapped": 0.1
+  },
+  {
+   "east": 7.96,
+   "north": -1.03,
+   "roman": 12.1,
+   "roman_if_north_south_swapped": -0.2
+  },
+  {
+   "east": 3.29,
+   "north": -8.39,
+   "roman": 1.8,
+   "roman_if_north_south_swapped": -0.1
+  },
+  {
+   "east": -5.98,
+   "north": 10.79,
+   "roman": 1349.1,
+   "roman_if_north_south_swapped": 0.4
+  },
+  {
+   "east": 10.98,
+   "north": 9.04,
+   "roman": 4.9,
+   "roman_if_north_south_swapped": 0.1
+  },
+  {
+   "east": 0.39,
+   "north": -17.69,
+   "roman": 22.4,
+   "roman_if_north_south_swapped": -0.2
+  },
+  {
+   "east": -1.45,
+   "north": 19.74,
+   "roman": 6.6,
+   "roman_if_north_south_swapped": 0.2
+  },
+  {
+   "east": -10.33,
+   "north": 17.35,
+   "roman": 45.7,
+   "roman_if_north_south_swapped": -0.1
+  },
+  {
+   "east": 0.44,
+   "north": -21.42,
+   "roman": 4.7,
+   "roman_if_north_south_swapped": -0.0
+  },
+  {
+   "east": -16.61,
+   "north": 20.69,
+   "roman": 25.5,
+   "roman_if_north_south_swapped": -0.1
+  },
+  {
+   "east": -19.54,
+   "north": -20.49,
+   "roman": 7.9,
+   "roman_if_north_south_swapped": -0.2
+  },
+  {
+   "east": -21.92,
+   "north": 18.14,
+   "roman": 12.3,
+   "roman_if_north_south_swapped": -0.1
+  }
+ ],
+ "bands": {
+  "f213": {
+   "start_utc": "2026-10-24T14:39:08.086",
+   "hot_pixel_east": 0.654,
+   "hot_pixel_north": -1.48,
+   "hot_pixel_flags": 1073743877,
+   "flagged_hot_and_unusable": true,
+   "stamp_correlation": {
+    "north_up_east_left": 0.055,
+    "south_up_east_left": 0.837,
+    "north_up_east_right": -0.014,
+    "south_up_east_right": 0.042
+   },
+   "old_coadd_peak_sigma": 13.6,
+   "reprocessed_coadd_peak_sigma": 1.8,
+   "exposure4_peak_sigma": 0.8
+  },
+  "f062": {
+   "start_utc": "2026-10-24T15:04:39.705",
+   "hot_pixel_east": 0.643,
+   "hot_pixel_north": -1.408,
+   "hot_pixel_flags": 1073743877,
+   "flagged_hot_and_unusable": true,
+   "stamp_correlation": {
+    "north_up_east_left": -0.005,
+    "south_up_east_left": 0.83,
+    "north_up_east_right": -0.047,
+    "south_up_east_right": -0.041
+   },
+   "old_coadd_peak_sigma": 16.0,
+   "reprocessed_coadd_peak_sigma": 3.3,
+   "exposure4_peak_sigma": 1.9
+  },
+  "f106": {
+   "start_utc": "2026-10-24T15:29:24.490",
+   "hot_pixel_east": 0.609,
+   "hot_pixel_north": -1.393,
+   "hot_pixel_flags": 1073743877,
+   "flagged_hot_and_unusable": true,
+   "stamp_correlation": {
+    "north_up_east_left": -0.05,
+    "south_up_east_left": 0.826,
+    "north_up_east_right": 0.028,
+    "south_up_east_right": -0.004
+   },
+   "old_coadd_peak_sigma": 16.1,
+   "reprocessed_coadd_peak_sigma": 3.6,
+   "exposure4_peak_sigma": 2.1
+  },
+  "f129": {
+   "start_utc": "2026-10-24T15:53:22.442",
+   "hot_pixel_east": 0.59,
+   "hot_pixel_north": -1.387,
+   "hot_pixel_flags": 1073743877,
+   "flagged_hot_and_unusable": true,
+   "stamp_correlation": {
+    "north_up_east_left": -0.03,
+    "south_up_east_left": 0.827,
+    "north_up_east_right": 0.039,
+    "south_up_east_right": 0.025
+   },
+   "old_coadd_peak_sigma": 15.0,
+   "reprocessed_coadd_peak_sigma": 1.9,
+   "exposure4_peak_sigma": 1.4
+  },
+  "f158": {
+   "start_utc": "2026-10-24T16:17:51.616",
+   "hot_pixel_east": 0.566,
+   "hot_pixel_north": -1.377,
+   "hot_pixel_flags": 1073743877,
+   "flagged_hot_and_unusable": true,
+   "stamp_correlation": {
+    "north_up_east_left": -0.023,
+    "south_up_east_left": 0.842,
+    "north_up_east_right": -0.012,
+    "south_up_east_right": -0.011
+   },
+   "old_coadd_peak_sigma": 16.0,
+   "reprocessed_coadd_peak_sigma": 2.0,
+   "exposure4_peak_sigma": 1.7
+  },
+  "f184": {
+   "start_utc": "2026-10-24T16:42:05.180",
+   "hot_pixel_east": 0.553,
+   "hot_pixel_north": -1.37,
+   "hot_pixel_flags": 1073743877,
+   "flagged_hot_and_unusable": true,
+   "stamp_correlation": {
+    "north_up_east_left": -0.02,
+    "south_up_east_left": 0.829,
+    "north_up_east_right": -0.022,
+    "south_up_east_right": 0.074
+   },
+   "old_coadd_peak_sigma": 4.1,
+   "reprocessed_coadd_peak_sigma": 2.2,
+   "exposure4_peak_sigma": 1.6
+  },
+  "f087": {
+   "start_utc": "2026-10-24T17:06:40.598",
+   "hot_pixel_east": 0.535,
+   "hot_pixel_north": -1.315,
+   "hot_pixel_flags": 1073743877,
+   "flagged_hot_and_unusable": true,
+   "stamp_correlation": {
+    "north_up_east_left": -0.027,
+    "south_up_east_left": 0.832,
+    "north_up_east_right": -0.0,
+    "south_up_east_right": -0.034
+   },
+   "old_coadd_peak_sigma": 16.2,
+   "reprocessed_coadd_peak_sigma": 2.0,
+   "exposure4_peak_sigma": 1.8
+  }
+ },
+ "hot_pixel_elsewhere": [
+  {
+   "exposure": "r0102003002001001001_0004_wfi01_f213",
+   "arcsec_from_target": 203.6,
+   "value_sigma": -356.0,
+   "flags": 1073743877
+  },
+  {
+   "exposure": "r0102003002001002001_0004_wfi01_f062",
+   "arcsec_from_target": 203.7,
+   "value_sigma": 263.0,
+   "flags": 1073743877
+  },
+  {
+   "exposure": "r0102003002001003001_0004_wfi01_f106",
+   "arcsec_from_target": 203.7,
+   "value_sigma": 317.0,
+   "flags": 1073743877
+  },
+  {
+   "exposure": "r0102003002001004001_0004_wfi01_f129",
+   "arcsec_from_target": 203.7,
+   "value_sigma": -419.0,
+   "flags": 1073743877
+  },
+  {
+   "exposure": "r0102003002001005001_0004_wfi01_f158",
+   "arcsec_from_target": 203.8,
+   "value_sigma": -403.0,
+   "flags": 1073743877
+  },
+  {
+   "exposure": "r0102003002001006001_0004_wfi01_f184",
+   "arcsec_from_target": 203.8,
+   "value_sigma": 345.0,
+   "flags": 1073743877
+  },
+  {
+   "exposure": "r0102003002001007001_0004_wfi01_f087",
+   "arcsec_from_target": 203.8,
+   "value_sigma": 291.0,
+   "flags": 1073743877
+  },
+  {
+   "exposure": "r0102003002001005001_0001_wfi01_f158",
+   "arcsec_from_target": 289.4,
+   "value_sigma": 229.0,
+   "flags": 1073743877
+  },
+  {
+   "exposure": "r0102003002001005001_0002_wfi01_f158",
+   "arcsec_from_target": 205.5,
+   "value_sigma": -448.0,
+   "flags": 1073743877
+  },
+  {
+   "exposure": "r0102003002001002001_0001_wfi01_f062",
+   "arcsec_from_target": 289.3,
+   "value_sigma": -446.0,
+   "flags": 1073743877
+  }
+ ],
+ "hot_pixel_shift_arcsec": 0.203,
+ "versions": {
+  "old_coadd": "1.0.2",
+  "reprocessed_coadd": "1.2.0",
+  "single_exposures": "1.2.0"
+ }
+}
