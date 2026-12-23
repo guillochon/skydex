@@ -1,0 +1,19 @@
+{
+ "BP_vs_G": [
+  0.92,
+  0.14,
+  32
+ ],
+ "BP_vs_G_noise_per_epoch": 0.157,
+ "RP_vs_G": [
+  1.5,
+  0.99,
+  32
+ ],
+ "RP_vs_G_noise_per_epoch": 0.515,
+ "ATLAS_o_vs_c": [
+  0.89,
+  0.09,
+  27
+ ]
+}

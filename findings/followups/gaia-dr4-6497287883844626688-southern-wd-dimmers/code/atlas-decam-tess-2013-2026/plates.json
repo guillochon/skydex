@@ -1,0 +1,107 @@
+[
+ {
+  "star": "A",
+  "survey": "SERC-J",
+  "date": "1975-10-05",
+  "predicted_mag": 18.29,
+  "snr": 36.3,
+  "fainter_by_raw": -0.02,
+  "blue_controls": 5,
+  "blue_median": -0.33,
+  "blue_scatter": 0.13,
+  "white_dwarf_controls": 2,
+  "wd_offsets": [
+   -0.4,
+   0.1
+  ],
+  "fainter_by": 0.31,
+  "blue_max": 0.43,
+  "field_scatter": 0.13
+ },
+ {
+  "star": "A",
+  "survey": "AAO-SES",
+  "date": "1991-11-08",
+  "predicted_mag": 18.47,
+  "snr": 21.9,
+  "fainter_by_raw": -0.0,
+  "blue_controls": 4,
+  "blue_median": 0.0,
+  "blue_scatter": 0.13,
+  "white_dwarf_controls": 2,
+  "wd_offsets": [
+   -0.04,
+   0.14
+  ],
+  "fainter_by": -0.01,
+  "blue_max": 0.13,
+  "field_scatter": 0.11
+ },
+ {
+  "star": "A",
+  "survey": "SERC-I",
+  "date": "1994-10-13",
+  "predicted_mag": 18.4,
+  "snr": 9.8,
+  "fainter_by_raw": 0.22,
+  "blue_controls": 4,
+  "blue_median": 0.06,
+  "blue_scatter": 0.44,
+  "white_dwarf_controls": 2,
+  "wd_offsets": [
+   -0.37,
+   -0.17
+  ],
+  "fainter_by": 0.15,
+  "blue_max": 0.37,
+  "field_scatter": 0.19
+ },
+ {
+  "star": "C",
+  "survey": "SERC-J",
+  "date": "1980-07-19",
+  "predicted_mag": 18.49,
+  "snr": 31.7,
+  "fainter_by_raw": 0.0,
+  "blue_controls": 0,
+  "blue_median": NaN,
+  "blue_scatter": NaN,
+  "white_dwarf_controls": 0,
+  "wd_offsets": [],
+  "fainter_by": NaN,
+  "blue_max": NaN,
+  "field_scatter": 0.14
+ },
+ {
+  "star": "C",
+  "survey": "AAO-SES",
+  "date": "1995-08-19",
+  "predicted_mag": 18.69,
+  "snr": 26.2,
+  "fainter_by_raw": -0.17,
+  "blue_controls": 2,
+  "blue_median": 0.05,
+  "blue_scatter": 0.2,
+  "white_dwarf_controls": 0,
+  "wd_offsets": [],
+  "fainter_by": -0.22,
+  "blue_max": 0.13,
+  "field_scatter": 0.12
+ },
+ {
+  "star": "C",
+  "survey": "SERC-I",
+  "date": "1982-08-12",
+  "predicted_mag": 18.63,
+  "snr": 8.2,
+  "fainter_by_raw": 0.33,
+  "blue_controls": 5,
+  "blue_median": -0.09,
+  "blue_scatter": 0.49,
+  "white_dwarf_controls": 0,
+  "wd_offsets": [],
+  "fainter_by": 0.42,
+  "blue_max": 0.58,
+  "field_scatter": 0.18
+ }
+]

@@ -1,0 +1,54 @@
+{
+ "quiet_scatter": 0.0132,
+ "quiet_pairs": 61,
+ "quiet_max_sigma": 2.12,
+ "quiet_max_change": 0.062,
+ "march_2019": [
+  0.067,
+  0.0045,
+  7
+ ],
+ "jun_nov_2019": [
+  0.029,
+  0.0042,
+  10
+ ],
+ "jun_nov_faintest_and_brightest": [
+  0.045,
+  0.015
+ ],
+ "pairs_active": [
+  {
+   "mjd": 58321.57,
+   "hours": 6.004,
+   "first": 0.12,
+   "second": 0.197,
+   "change": 0.077,
+   "sigma": 4.539
+  },
+  {
+   "mjd": 58321.644,
+   "hours": 4.228,
+   "first": 0.089,
+   "second": 0.197,
+   "change": 0.108,
+   "sigma": 5.998
+  },
+  {
+   "mjd": 58321.644,
+   "hours": 6.004,
+   "first": 0.089,
+   "second": 0.17,
+   "change": 0.081,
+   "sigma": 4.374
+  },
+  {
+   "mjd": 58623.893,
+   "hours": 1.777,
+   "first": 0.182,
+   "second": 0.055,
+   "change": -0.128,
+   "sigma": -7.336
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "DECam_Gaia_2014_2017": 0.998,
+ "gap_2020_2021": 0.032,
+ "ATLAS": 0.829,
+ "surviving_periods_d": [
+  1401.0,
+  1402.0
+ ],
+ "counts": {
+  "ATLAS": 499,
+  "Gaia": 93,
+  "DECam": 33,
+  "SkyMapper": 31
+ }
+}

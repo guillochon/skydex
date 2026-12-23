@@ -1,0 +1,58 @@
+{
+ "dips": [
+  {
+   "mjd": 58341.853,
+   "depth_mag": 0.289,
+   "loss_pct": 23.4,
+   "normal_before_h": 4.2,
+   "normal_after_h": 1.8,
+   "neighbour_change": -0.045
+  },
+  {
+   "mjd": 58350.857,
+   "depth_mag": 0.329,
+   "loss_pct": 26.1,
+   "normal_before_h": 4.2,
+   "normal_after_h": 1.8,
+   "neighbour_change": 0.004
+  },
+  {
+   "mjd": 58351.108,
+   "depth_mag": 0.152,
+   "loss_pct": 13.0,
+   "normal_before_h": 4.2,
+   "normal_after_h": 1025.5,
+   "neighbour_change": 0.004
+  },
+  {
+   "mjd": 58351.182,
+   "depth_mag": 0.319,
+   "loss_pct": 25.5,
+   "normal_before_h": 6.0,
+   "normal_after_h": 1023.7,
+   "neighbour_change": null
+  },
+  {
+   "mjd": 58393.911,
+   "depth_mag": 0.513,
+   "loss_pct": 37.6,
+   "normal_before_h": 1.8,
+   "normal_after_h": 821.3,
+   "neighbour_change": 0.001
+  },
+  {
+   "mjd": 58445.633,
+   "depth_mag": 0.148,
+   "loss_pct": 12.8,
+   "normal_before_h": 1.8,
+   "normal_after_h": 2238.9,
+   "neighbour_change": 0.001
+  }
+ ],
+ "n_active_transits": 14,
+ "span": [
+  58341.85253348347,
+  58445.63308210826
+ ],
+ "n_consistent_periods": 63
+}

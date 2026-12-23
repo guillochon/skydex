@@ -1,0 +1,27 @@
+{
+ "n": 84,
+ "seasons": 26,
+ "scatter_mag": 0.083,
+ "scatter_within_seasons": 0.034,
+ "median_error": 0.016,
+ "raw": {
+  "best_d": 8.3675,
+  "best": 0.318,
+  "shuffled_95pct": 0.306,
+  "power_4019": 0.282,
+  "amp_4019": 0.06,
+  "fap_shuffle": 0.05
+ },
+ "detrended": {
+  "best_d": 0.1915,
+  "best": 0.22,
+  "shuffled_95pct": 0.25,
+  "power_4019": 0.045,
+  "amp_4019": 0.008,
+  "fap_shuffle": 0.675
+ },
+ "injected_0.06mag_after_detrending": [
+  0.08,
+  0.274
+ ]
+}
