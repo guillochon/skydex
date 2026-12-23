@@ -1,0 +1,76 @@
+file,instrument,filter,exptime_s,start_utc,band,status,observed_fraction_of_c5_psf,c5_uJy,c5_err_uJy,c5_joint_uJy,c5_joint_err_uJy,noirlab_md5
+tu757605,mosaic_2,r SDSS c6018,300.0,2006-09-04T05:29:53,r,rejected: c5 pixels masked or off the usable detector,0.02,,,,,b228ae35fb0bc3087cad54075a5745b2
+tu754921,mosaic_2,i SDSS c6019,450.0,2006-09-04T05:36:35,i,rejected: c5 pixels masked or off the usable detector,0.02,,,,,b497358ae1109c87fffee8130900213f
+tu765401,mosaic_2,z SDSS c6020,235.0,2006-09-04T05:45:48,z,rejected: c5 pixels masked or off the usable detector,0.24,,,,,ae5cb8207d9a4aadcddc384ae5e2a47b
+tu757624,mosaic_2,r SDSS c6018,300.0,2006-09-04T05:55:12,r,rejected: c5 pixels masked or off the usable detector,,,,,,2434791439659d04c5dfea6cf80eaa42
+tu754941,mosaic_2,i SDSS c6019,450.0,2006-09-04T06:01:54,i,rejected: c5 pixels masked or off the usable detector,0.03,,,,,3e8dbca42109a672e163ca198a013b96
+tu765411,mosaic_2,z SDSS c6020,235.0,2006-09-04T06:11:06,z,rejected: c5 pixels masked or off the usable detector,0.17,,,,,69d560e64038f7f156cf49870c763ede
+tu754953,mosaic_2,i SDSS c6019,450.0,2006-09-04T06:16:43,i,rejected: c5 pixels masked or off the usable detector,0.01,,,,,53b544804d3c1dc622f83cf81aca913c
+tu765421,mosaic_2,z SDSS c6020,235.0,2006-09-04T06:25:55,z,rejected: c5 pixels masked or off the usable detector,0.32,,,,,44b953910c40a025f2528673a30f93b6
+tu766448,mosaic_2,r SDSS c6018,20.0,2006-09-04T09:28:41,r,used,1.00,-0.240,0.446,-0.284,0.552,64d2b24511bfaffd73637c1f6b965322
+tu766102,mosaic_2,i SDSS c6019,20.0,2006-09-04T09:30:42,i,used,1.00,-0.488,0.844,-1.143,1.006,cdd46c22ff140f736a38ff33fac9db7c
+tu766778,mosaic_2,z SDSS c6020,20.0,2006-09-04T09:32:44,z,used,1.00,3.616,2.456,3.882,3.860,f10e112bfcb63e10a97b397b34314cdc
+tu543387,mosaic_2,V Harris c6026,10.0,2007-08-20T02:49:44,V,used,1.00,-0.436,3.153,2.739,4.847,fd77ce7f6b06847ce6c5f0db52920ac6
+tu538596,mosaic_2,V Harris c6026,60.0,2007-08-20T02:51:35,V,used,1.00,0.566,2.016,3.243,2.496,419bc92112b43b822cd620c88d8121b8
+tu543317,mosaic_2,I c6028,10.0,2007-08-20T02:54:17,I,used,1.00,3.709,2.321,4.408,3.252,50cf98037a2a54757a15bc221ce0f5ee
+tu542589,mosaic_2,I c6028,60.0,2007-08-20T02:56:08,I,used,1.00,1.490,1.374,0.764,1.617,4373bc936b13f37f8d94b67f574f0616
+tu543437,mosaic_2,V Harris c6026,30.0,2007-08-22T10:14:57,V,used,1.00,0.463,0.661,0.578,0.774,16e11deabc439beb7ffa7d18b24d0e1c
+tu543343,mosaic_2,I c6028,30.0,2007-08-22T10:17:09,I,used,1.00,0.557,1.846,0.127,2.439,4d6d5e05c4d2676cb489b1060c1f395c
+c4d_141020_053840_ooi_r_v1,decam,r DECam SDSS c0002 6415.0 1480.0,90.0,2014-10-20T05:36:20,r,used,1.00,1.852,0.398,1.993,0.514,77660960c5d01a247b2654f60bbab9c9
+c4d_141020_062251_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,90.0,2014-10-20T06:20:28,i,rejected: c5 pixels masked or off the usable detector,,,,,,8f9a620c609138b2290902e03c6ca172
+c4d_141114_053751_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,90.0,2014-11-14T05:35:32,i,rejected: c5 pixels masked or off the usable detector,0.07,,,,,afeca0f4b36b54a6be5bf1de1aff5322
+c4d_141116_052436_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,90.0,2014-11-16T05:22:18,i,rejected: c5 pixels masked or off the usable detector,,,,,,7969c11391e04fb8bc21413c711d6153
+c4d_141211_033133_ooi_z_v1,decam,z DECam SDSS c0004 9260.0 1520.0,90.0,2014-12-11T03:29:07,z,used,1.00,4.388,0.723,3.676,0.824,138cc734a3ff0dfe0bf387174993de65
+c4d_141231_011306_ooi_z_v1,decam,z DECam SDSS c0004 9260.0 1520.0,90.0,2014-12-31T01:10:48,z,rejected: c5 pixels masked or off the usable detector,,,,,,70b3da5edba453a2b0885f2352b93aff
+c4d_150817_081812_ooi_r_v1,decam,r DECam SDSS c0002 6415.0 1480.0,90.0,2015-08-17T08:15:51,r,used,1.00,0.472,0.528,0.025,0.670,0303b878275b7d0ccf73daa1d0c11cec
+c4d_150824_070125_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,90.0,2015-08-24T06:59:06,i,rejected: c5 pixels masked or off the usable detector,0.03,,,,,d2d73cac6b3a079828e02364573b6b39
+c4d_151012_015901_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,300.0,2015-10-12T01:53:11,i,rejected: c5 pixels masked or off the usable detector,,,,,,3022363e0ac6f226059b030a96fa40f6
+c4d_151012_020428_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,300.0,2015-10-12T01:58:38,i,rejected: c5 pixels masked or off the usable detector,,,,,,6066a43c3a1ba946983be1c7fb3e64c2
+c4d_151012_021523_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,300.0,2015-10-12T02:09:34,i,rejected: c5 pixels masked or off the usable detector,,,,,,a03c7dac9b5e7cb3a54cf0cfc076e89a
+c4d_151012_022051_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,300.0,2015-10-12T02:15:02,i,rejected: c5 pixels masked or off the usable detector,,,,,,79a4a8da92774b248673c249c927d672
+c4d_151012_022621_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,300.0,2015-10-12T02:20:31,i,rejected: c5 pixels masked or off the usable detector,,,,,,2a3d1fb9a10b27867df76a408fcd16a8
+c4d_151012_023717_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,300.0,2015-10-12T02:31:27,i,rejected: c5 pixels masked or off the usable detector,,,,,,c87e3b85bf515642f7242b008fc07a00
+c4d_151012_024245_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,300.0,2015-10-12T02:36:55,i,rejected: c5 pixels masked or off the usable detector,,,,,,3312c3ab90f4ba96bb21017266fad8ff
+c4d_151012_025344_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,300.0,2015-10-12T02:47:53,i,rejected: c5 pixels masked or off the usable detector,,,,,,4390221b2efa11e26fbf8922ddab88a6
+c4d_151012_025912_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,300.0,2015-10-12T02:53:22,i,rejected: c5 pixels masked or off the usable detector,,,,,,54ef5bde14690fdda64c8b9be42373c2
+c4d_151012_030442_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,300.0,2015-10-12T02:58:51,i,rejected: c5 pixels masked or off the usable detector,,,,,,69342bb742c7d03c5fabb0f446039e61
+c4d_151012_031539_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,300.0,2015-10-12T03:09:48,i,rejected: c5 pixels masked or off the usable detector,,,,,,46c7191864d8ce8de62ce72e82ee3758
+c4d_151012_032109_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,300.0,2015-10-12T03:15:19,i,rejected: c5 pixels masked or off the usable detector,,,,,,95ebadfe2aa1179e1fd18a7b53e7dfec
+c4d_151012_033206_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,300.0,2015-10-12T03:26:15,i,rejected: c5 pixels masked or off the usable detector,,,,,,d0c9a640d141c817d63af405d33a0b33
+c4d_151013_024059_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,300.0,2015-10-13T02:35:10,i,rejected: c5 pixels masked or off the usable detector,0.00,,,,,6cf66339cc4d31659950aff0ed837e5f
+c4d_151013_024630_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,300.0,2015-10-13T02:40:39,i,rejected: c5 pixels masked or off the usable detector,0.00,,,,,5d34549878d12132de8ae02b43265e95
+c4d_151013_025159_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,300.0,2015-10-13T02:46:08,i,rejected: c5 pixels masked or off the usable detector,0.00,,,,,d2a3cd8fc3e19cb4e21f9fb79772d2ba
+c4d_151013_025727_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,300.0,2015-10-13T02:51:37,i,rejected: c5 pixels masked or off the usable detector,0.00,,,,,9d90c4f4195726b471414eb589d31e9c
+c4d_151013_030300_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,300.0,2015-10-13T02:57:05,i,rejected: c5 pixels masked or off the usable detector,0.00,,,,,12f211b6ce0b5cddba6fdce0f3b83501
+c4d_151013_030823_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,300.0,2015-10-13T03:02:34,i,rejected: c5 pixels masked or off the usable detector,0.00,,,,,21e88b69df618800bdd80a4bef44290c
+c4d_151115_014634_ooi_z_v1,decam,z DECam SDSS c0004 9260.0 1520.0,90.0,2015-11-15T01:44:13,z,used,1.00,1.644,2.291,-0.880,2.733,deab71e77dc1698c12f80ecabda76dbb
+c4d_151118_015116_ooi_z_v1,decam,z DECam SDSS c0004 9260.0 1520.0,90.0,2015-11-18T01:48:42,z,used,0.95,0.821,0.465,0.718,0.469,1bf0234588e7cc062d83ca1e955edff5
+c4d_160829_073036_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,90.0,2016-08-29T07:28:14,i,used,1.00,0.554,0.414,0.519,0.476,5bcb24ebcf754303e58485ce388bba59
+c4d_160903_091312_ooi_z_v1,decam,z DECam SDSS c0004 9260.0 1520.0,90.0,2016-09-03T09:10:51,z,used,1.00,2.448,1.340,2.059,1.731,e33a2647160f966572929b0658133717
+c4d_160905_092455_ooi_z_v1,decam,z DECam SDSS c0004 9260.0 1520.0,90.0,2016-09-05T09:22:34,z,used,1.00,1.891,1.419,-2.265,2.602,c5b40cc98852bccea416b6a2f36efd2c
+c4d_160906_083005_ooi_z_v1,decam,z DECam SDSS c0004 9260.0 1520.0,90.0,2016-09-06T08:27:47,z,used,1.00,0.948,0.873,-0.266,0.769,cf6aa11f168ecd92e9ef41c4c1299399
+c4d_160914_033300_ooi_z_v1,decam,z DECam SDSS c0004 9260.0 1520.0,90.0,2016-09-14T03:30:38,z,used,1.00,-0.357,1.249,-1.498,2.662,41083d532511f678de97b5835f1dca66
+c4d_160925_052630_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,90.0,2016-09-25T05:24:10,i,used,1.00,0.428,0.453,0.636,0.662,e8cd7fe278d8eaee4296413b244c97c1
+c4d_161111_032627_ooi_z_v1,decam,z DECam SDSS c0004 9260.0 1520.0,90.0,2016-11-11T03:24:06,z,used,1.00,0.846,0.771,1.156,0.867,384c5621ab501f80aaa93e7eb2c30594
+c4d_161219_030549_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,90.0,2016-12-19T03:03:29,i,used,1.00,0.746,0.399,1.024,0.402,92d225f9e03e084c9bb89aad43635788
+c4d_170106_035410_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,90.0,2017-01-06T03:51:50,i,used,1.00,2.712,1.554,3.544,2.382,ec1cbe31a8aceffe19edcf6b6c62e98e
+c4d_180814_095119_ooi_z_v1,decam,z DECam SDSS c0004 9260.0 1520.0,120.0,2018-08-14T09:51:19,z,used,1.00,2.204,0.583,0.454,0.637,8728cb89313b0dddfc0097db8340dbe1
+c4d_180814_095348_ooi_z_v1,decam,z DECam SDSS c0004 9260.0 1520.0,120.0,2018-08-14T09:53:48,z,used,1.00,1.978,0.648,0.272,0.662,6e817fce84ab0112a20c35104cec0087
+c4d_180814_095616_ooi_z_v1,decam,z DECam SDSS c0004 9260.0 1520.0,120.0,2018-08-14T09:56:16,z,rejected: c5 pixels masked or off the usable detector,0.28,,,,,380605ba3c780b1b174097237bffa1a8
+c4d_180814_095845_ooi_z_v1,decam,z DECam SDSS c0004 9260.0 1520.0,120.0,2018-08-14T09:58:45,z,rejected: c5 pixels masked or off the usable detector,0.73,,,,,ced838d9376da1e42d6ee4aae0021711
+c4d_180814_100114_ooi_z_v1,decam,z DECam SDSS c0004 9260.0 1520.0,120.0,2018-08-14T10:01:14,z,rejected: c5 pixels masked or off the usable detector,0.03,,,,,004682ce44454e167f821fded81044a6
+c4d_190806_045305_ooi_r_v1,decam,r DECam SDSS c0002 6415.0 1480.0,600.0,2019-08-06T04:53:05,r,rejected: c5 pixels masked or off the usable detector,0.00,,,,,770c9f823cbb0afddc6b5696f2134aca
+c4d_190806_051403_ooi_r_v1,decam,r DECam SDSS c0002 6415.0 1480.0,600.0,2019-08-06T05:14:03,r,rejected: c5 pixels masked or off the usable detector,0.00,,,,,ab4feeeafd845522d241354ec5ec2960
+c4d_190806_052432_ooi_r_v1,decam,r DECam SDSS c0002 6415.0 1480.0,600.0,2019-08-06T05:24:32,r,rejected: c5 pixels masked or off the usable detector,0.00,,,,,2d6c5ae7d2eaef0720c7a4e81b257664
+c4d_190806_055557_ooi_r_v1,decam,r DECam SDSS c0002 6415.0 1480.0,600.0,2019-08-06T05:55:57,r,rejected: c5 pixels masked or off the usable detector,0.00,,,,,d04f9d21f87a5f0265c22e2db6a903c1
+c4d_190806_081217_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,600.0,2019-08-06T08:12:17,i,rejected: c5 pixels masked or off the usable detector,0.00,,,,,4100328098f7f10d6a51a3c06290d09d
+c4d_190806_083315_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,600.0,2019-08-06T08:33:15,i,rejected: c5 pixels masked or off the usable detector,0.00,,,,,9777e562bee9b9ff1078f32df8ed4a57
+c4d_190806_084344_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,600.0,2019-08-06T08:43:44,i,rejected: c5 pixels masked or off the usable detector,0.00,,,,,8848fa12a24f33c24db0908d8744bdbb
+c4d_190806_085413_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,600.0,2019-08-06T08:54:13,i,rejected: c5 pixels masked or off the usable detector,0.00,,,,,332c4caa802d6deb89017df1ee32d942
+c4d_190806_090442_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,600.0,2019-08-06T09:04:42,i,rejected: c5 pixels masked or off the usable detector,0.00,,,,,c67684ee429817d94f0216d0ca35f625
+c4d_190806_091510_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,600.0,2019-08-06T09:15:10,i,rejected: c5 pixels masked or off the usable detector,0.00,,,,,0d8cd2d0096aacc4592d120e21afe1cb
+c4d_190806_095705_ooi_r_v1,decam,r DECam SDSS c0002 6415.0 1480.0,600.0,2019-08-06T09:57:05,r,rejected: c5 pixels masked or off the usable detector,0.00,,,,,c697586329268d38e4b58b84282bfd4a
+c4d_210721_084444_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,300.0,2021-07-21T08:44:44,i,rejected: c5 pixels masked or off the usable detector,0.00,,,,,d1ba2daebae82f78be7acf41520d0e3b
+c4d_210721_085541_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,300.0,2021-07-21T08:55:41,i,rejected: c5 pixels masked or off the usable detector,0.00,,,,,d2128f25e77bb137e40bc4e74c8f39e8
+c4d_210721_090109_ooi_i_v1,decam,i DECam SDSS c0003 7835.0 1470.0,300.0,2021-07-21T09:01:09,i,rejected: c5 pixels masked or off the usable detector,0.00,,,,,95c1e03c4d91af0387bb2f29110ee4fd
+c4d_210727_095831_ooi_z_v1,decam,z DECam SDSS c0004 9260.0 1520.0,300.0,2021-07-27T09:58:31,z,rejected: c5 pixels masked or off the usable detector,0.02,,,,,9837ebe9afd4803f1ca92c0098ada665
