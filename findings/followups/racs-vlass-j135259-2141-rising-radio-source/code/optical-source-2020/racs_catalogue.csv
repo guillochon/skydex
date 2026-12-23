@@ -1,0 +1,4 @@
+catalogue,freq_MHz,date,separation_arcsec,peak_flux,e_peak_flux,total_flux,e_total_flux,s_code
+racs_low2_v02,887.5,2022-04-05,0.67,1.946,0.232,2.122,0.38,S
+racs_mid_components_v01,1367.5,2022-05-25,0.87,3.464,0.278,3.831,0.461,M
+racs_high_components_v01,1655.5,2022-01-21,0.27,2.001,0.284,1.912,0.396,S

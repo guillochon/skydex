@@ -1,0 +1,9 @@
+c4d_210126_083745_ooi_u_v1.fits.fz MJD 59240.36 stars 10 scale scatter 0.081
+c4d_210126_084049_ooi_u_v1.fits.fz MJD 59240.36 stars 10 scale scatter 0.133
+c4d_210408_042102_ooi_u_v1.fits.fz MJD 59312.18 stars 10 scale scatter 0.122
+c4d_210408_042230_ooi_u_v1.fits.fz MJD 59312.18 stars 10 scale scatter 0.117
+common area 18.6 arcmin2
+FWHM VST 1.99 DECam 1.34; aperture correction 1.68
+u difference 2020-01-28 minus 2021: 3.28 uJy; blank median 0.02 scatter 1.06 (n=641); galaxies median 0.46 scatter 1.21 (n=9)
+blank positions at or above the target value: 5 of 641
+galaxy total u (3 arcsec aperture) VST 10.95, DECam 5.41 uJy

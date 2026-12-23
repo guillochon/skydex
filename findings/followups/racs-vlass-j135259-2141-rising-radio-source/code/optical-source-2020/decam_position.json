@@ -1,0 +1,32 @@
+{
+ "gaia_stars": 10,
+ "decam_minus_gaia": [
+  0.044,
+  0.016
+ ],
+ "star_scatter": [
+  0.005,
+  0.006
+ ],
+ "psf_fwhm": 1.01,
+ "source_fwhm": 1.26,
+ "injected_fwhm_16_50_84": [
+  0.96,
+  1.0,
+  1.05
+ ],
+ "injected_fwhm_fraction_above_source": 0.014,
+ "n_injected": 348,
+ "ra": 208.247022,
+ "dec": -21.693183,
+ "err_e": 0.032,
+ "err_n": 0.031,
+ "from_radio_e_n": [
+  0.064,
+  -0.1
+ ],
+ "from_galaxy_e_n": [
+  -1.093,
+  0.551
+ ]
+}

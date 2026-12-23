@@ -1,0 +1,18 @@
+{
+ "zg": {
+  "n_on": 10,
+  "n_off": 65,
+  "excess": 2.1,
+  "sky_scatter": 1.5,
+  "sky_at_or_above": 17,
+  "n_sky": 245
+ },
+ "zr": {
+  "n_on": 14,
+  "n_off": 86,
+  "excess": 3.06,
+  "sky_scatter": 1.82,
+  "sky_at_or_above": 32,
+  "n_sky": 245
+ }
+}

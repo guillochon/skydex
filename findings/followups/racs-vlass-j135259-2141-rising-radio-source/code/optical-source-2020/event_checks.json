@@ -1,0 +1,18 @@
+{
+ "fwhm_major_minor": [
+  1.2,
+  0.91
+ ],
+ "injected_major_16_50_84": [
+  1.01,
+  1.1,
+  1.21
+ ],
+ "n_injected": 156,
+ "injected_as_elongated": 0.2,
+ "known_asteroids_within_1deg": 234,
+ "nearest_arcsec": 58.4,
+ "per_deg2_V21_22p8": 33.4,
+ "median_trail_arcsec": 0.56,
+ "expected_within_0p15_arcsec_any_image": 6e-06
+}

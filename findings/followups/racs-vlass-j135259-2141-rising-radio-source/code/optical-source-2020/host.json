@@ -1,0 +1,35 @@
+{
+ "galaxies_r_below_20p1": 117,
+ "area_deg2": 0.0624,
+ "chance_within_1p35_arcsec": 0.00083,
+ "chance_blue_g_r_below_0p4": 5.7e-05,
+ "by_redshift": {
+  "0.013": {
+   "dL_Mpc": 58,
+   "M_z_optical_source": -12.5,
+   "M_r_galaxy": -13.9,
+   "L_1p37GHz_erg_s_Hz": 3.2e+28,
+   "nuLnu_1p37GHz_erg_s": 4.4e+37,
+   "L_3GHz_erg_s_Hz": 1.6e+28,
+   "offset_kpc": 0.36
+  },
+  "0.033": {
+   "dL_Mpc": 150,
+   "M_z_optical_source": -14.6,
+   "M_r_galaxy": -16.0,
+   "L_1p37GHz_erg_s_Hz": 2.1e+29,
+   "nuLnu_1p37GHz_erg_s": 2.9e+38,
+   "L_3GHz_erg_s_Hz": 1.1e+29,
+   "offset_kpc": 0.9
+  },
+  "0.107": {
+   "dL_Mpc": 511,
+   "M_z_optical_source": -17.2,
+   "M_r_galaxy": -18.6,
+   "L_1p37GHz_erg_s_Hz": 2.3e+30,
+   "nuLnu_1p37GHz_erg_s": 3.1e+39,
+   "L_3GHz_erg_s_Hz": 1.2e+30,
+   "offset_kpc": 2.68
+  }
+ }
+}

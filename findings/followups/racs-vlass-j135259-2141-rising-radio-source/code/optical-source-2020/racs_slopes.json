@@ -1,0 +1,35 @@
+{
+ "low2-mid1": {
+  "alpha": 1.33,
+  "err": 0.33,
+  "field_median": -0.91,
+  "field_16_84": [
+   -1.17,
+   -0.46
+  ],
+  "n_field": 34,
+  "field_at_or_above": 0
+ },
+ "mid1-high1": {
+  "alpha": -2.87,
+  "err": 0.85,
+  "field_median": -0.76,
+  "field_16_84": [
+   -1.24,
+   -0.11
+  ],
+  "n_field": 30,
+  "field_at_or_above": 29
+ },
+ "low2-high1": {
+  "alpha": 0.04,
+  "err": 0.3,
+  "field_median": -0.84,
+  "field_16_84": [
+   -1.31,
+   -0.59
+  ],
+  "n_field": 33,
+  "field_at_or_above": 2
+ }
+}
