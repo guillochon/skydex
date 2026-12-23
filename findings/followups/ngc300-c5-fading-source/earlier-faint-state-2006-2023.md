@@ -37,6 +37,10 @@ reproduce:
       label: "Artificial-star recoveries"
     - path: findings/followups/ngc300-c5-fading-source/code/earlier-faint-state-2006-2023/recurrence.py
       label: "Periodic-model test"
+    - path: findings/followups/ngc300-c5-fading-source/code/earlier-faint-state-2006-2023/figures.py
+      label: "Makes both figures from the committed files"
+    - path: findings/followups/ngc300-c5-fading-source/code/earlier-faint-state-2006-2023/stamps.json
+      label: "Image stamps used in the second figure"
     - path: findings/followups/ngc300-c5-fading-source/code/earlier-faint-state-2006-2023/scene_fit.py
       label: "Scene-model photometry"
 ---

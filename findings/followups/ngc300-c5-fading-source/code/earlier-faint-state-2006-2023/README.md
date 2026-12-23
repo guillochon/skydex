@@ -6,7 +6,7 @@
 | `nightly.json` | Per-frame, nightly and grouped fluxes with blank-position errors and constant-star checks |
 | `injections.json` | Artificial-star recoveries at c5 (2 μJy, star image taken from each frame) |
 | `recurrence.py`, `recurrence.json` | Periodic-model test, runs from `nightly.json` |
-| `figures.py`, `stamps.npz` | Makes both figures from committed files |
+| `figures.py`, `stamps.json` | Makes both figures from committed files |
 | `hst_template.py` | Cuts the 2014 Hubble images (MAST `jcfp02010`, `jcfp02020`) and converts them to μJy per pixel |
 | `scene_fit.py` | Fits one ground-based frame with the 2014 Hubble scene |
 | `combine.py`, `inject.py` | Nightly combination and artificial-star test |
