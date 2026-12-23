@@ -1,0 +1,8 @@
+archive,data,date,use,result
+LBT archive,LBC red and blue SN 2013dy imaging (PI Milne): 7 I and 8 R plus 8 V and 7 B frames of 240 s,2014-10-22,mid-fade,"Position covered; on the edge of a bright-star bleed trail; known neighbour not recovered; no useful limit"
+IRSA Spitzer Heritage Archive,"13 IRAC epochs in both 3.6 and 4.5 um, programmes 10136 10139 10152 11063",2014-02-03 to 2016-09-16,infrared change,"Best roll-matched pair 2014-09-05 to 2015-09-14: -5.4 +- 4.9 uJy (3.6 um), +7.2 +- 5.0 uJy (4.5 um)"
+MAST,JWST NIRCam F115W and F444W programme 1995,2022-11-05,survivor,"No valid pixels at the position in either mosaic (detector gap confirmed)"
+CADC and NOIRLab,Kitt Peak 0.9 m CCD frames up to 180 s,2010-12-08 to 2010-12-11,pre-2013,"Listed only; no filter in the index; not downloaded; too shallow for a 24.3 mag star"
+NOIRLab,WIYN WHIRC,2012-10-25 and 2014-11-03,infrared,"Pointings are more than 0.1 deg away"
+IRSA,CatWISE2020,2010 to 2018,infrared,"Only the W1 = 7.9 star 8.9 arcsec away; no usable limit"
+SMOKA,Subaru archive,2026-12-23,mid-fade FOCAS,"Did not respond; frames still unmeasured"
