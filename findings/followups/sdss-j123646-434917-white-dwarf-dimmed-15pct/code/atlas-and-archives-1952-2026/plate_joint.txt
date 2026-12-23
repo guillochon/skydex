@@ -1,0 +1,22 @@
+O115 WDs 46 blends/outliers dropped 5 params [23.15  0.78  0.82]
+  target S/N 18.2, expected 20.8; ratio 0.88 | ratios of WDs within 0.45 mag n=28: 16/50/84 pct [0.95 1.01 1.13]; min 0.77; fraction <= target 0.107
+    fade 0.0: expect S/N 20.8 +- 2.0 (n=26), target is -1.2 sigma, frac of WDs this low 0.08
+    fade 0.2: expect S/N 17.9 +- 1.9 (n=26), target is +0.2 sigma, frac of WDs this low 0.58
+    fade 0.3: expect S/N 16.6 +- 2.9 (n=27), target is +0.6 sigma, frac of WDs this low 0.78
+    fade 0.4: expect S/N 15.4 +- 2.9 (n=26), target is +1.0 sigma, frac of WDs this low 0.85
+    fade 0.5: expect S/N 14.3 +- 2.6 (n=23), target is +1.5 sigma, frac of WDs this low 0.91
+    fade 0.6: expect S/N 13.2 +- 2.7 (n=19), target is +1.8 sigma, frac of WDs this low 0.89
+    fade 0.8: expect S/N 11.4 +- 3.5 (n=10), target is +1.9 sigma, frac of WDs this low 1.00
+    fade 1.0: expect S/N 9.8 +- 3.5 (n=6), target is +2.3 sigma, frac of WDs this low 1.00
+  all WDs incl. dropped, lowest ratios: [(19.8, 0.35, 0.9, 0.07), (18.93, 0.27, 5.4, 0.2), (20.14, 0.4, 2.2, 0.22), (19.89, 0.45, 7.8, 0.67)] dropped: [(19.8, 37.5, 2.97), (19.8, 0.9, 0.07), (18.93, 5.4, 0.2), (20.07, 102.6, 10.22), (20.14, 2.2, 0.22)]
+E115 WDs 46 blends/outliers dropped 5 params [ 6.88  0.98 -0.69]
+  target S/N 1.6, expected 7.4; ratio 0.22 | ratios of WDs within 0.45 mag n=27: 16/50/84 pct [0.76 0.99 1.16]; min 0.32; fraction <= target 0.000
+    fade 0.0: expect S/N 7.4 +- 1.1 (n=25), target is -4.5 sigma, frac of WDs this low 0.00
+    fade 0.2: expect S/N 6.2 +- 0.9 (n=26), target is -4.3 sigma, frac of WDs this low 0.00
+    fade 0.3: expect S/N 5.6 +- 0.8 (n=26), target is -4.0 sigma, frac of WDs this low 0.00
+    fade 0.4: expect S/N 5.2 +- 1.1 (n=26), target is -2.8 sigma, frac of WDs this low 0.00
+    fade 0.5: expect S/N 4.7 +- 0.9 (n=24), target is -2.9 sigma, frac of WDs this low 0.04
+    fade 0.6: expect S/N 4.3 +- 0.8 (n=20), target is -2.7 sigma, frac of WDs this low 0.05
+    fade 0.8: expect S/N 3.6 +- 0.8 (n=11), target is -1.9 sigma, frac of WDs this low 0.00
+    fade 1.0: expect S/N 3.0 +- 0.7 (n=6), target is -1.4 sigma, frac of WDs this low 0.00
+  all WDs incl. dropped, lowest ratios: [(19.78, -0.18, 1.4, 0.33), (19.8, 0.35, 2.7, 0.49), (19.2, 0.36, 5.9, 0.6), (19.16, -0.17, 5.6, 0.73)] dropped: [(19.8, 52.0, 8.85), (18.98, 53.3, 4.79), (19.45, 39.3, 6.19), (20.02, 18.3, 4.41), (20.07, 84.4, 18.1)]

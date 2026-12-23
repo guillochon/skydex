@@ -1,0 +1,10 @@
+55728_30959 mjd 55728.31 fwhm 1.20 star flux 1468 +- 506, PSF-weighted coverage 0.62
+  star / normal = 0.37 +- 0.13 (this frame) ; per reference frame [0.36 0.42 0.35 0.38 0.38] ref err [0.11 0.14 0.06 0.06 0.17] nstars [5. 6. 7. 7. 8.]
+  mask control, bright: masked/full median 1.012 sd 0.007 n=10
+  all comps: (masked-full)/err sd 1.07 max|.| 2.9 n=34
+  similar-brightness comps, star's mask applied: rel flux [1.04 0.82 1.07 1.12 1.33 1.03 0.95 1.09 1.22 0.86 1.04 1.05 1.04] median 1.04 sd 0.13; formal 0.11
+55728_31943 mjd 55728.32 fwhm 1.76 star flux 3980 +- 775, PSF-weighted coverage 0.49
+  star / normal = 0.96 +- 0.19 (this frame) ; per reference frame [1.1  0.91 0.99 0.99] ref err [0.14 0.06 0.06 0.17] nstars [5. 6. 6. 8.]
+  mask control, bright: masked/full median 1.002 sd 0.010 n=9
+  all comps: (masked-full)/err sd 1.66 max|.| 8.4 n=33
+  similar-brightness comps, star's mask applied: rel flux [1.08 0.95 0.99 1.78 0.91 0.89 1.48 1.11 0.7  0.92] median 0.97 sd 0.30; formal 0.15

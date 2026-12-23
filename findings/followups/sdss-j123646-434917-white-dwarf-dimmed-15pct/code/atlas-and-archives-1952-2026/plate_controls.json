@@ -1,0 +1,242 @@
+{
+ "POSS-I O": {
+  "plate": "POSS-I O",
+  "offset_arcsec": [
+   -0.01,
+   0.25
+  ],
+  "target_sn": 17.5,
+  "noise": 2913.7239067697556,
+  "same mag +-0.15": {
+   "n": 18,
+   "sn_med": 11.5,
+   "sn16": 7.7,
+   "sn84": 16.6,
+   "frac_below_target": 0.944,
+   "frac_sn_lt3": 0.0
+  },
+  "0.5 fainter +-0.15": {
+   "n": 19,
+   "sn_med": 6.1,
+   "sn16": 3.0,
+   "sn84": 10.5,
+   "frac_below_target": 1.0,
+   "frac_sn_lt3": 0.158
+  },
+  "same mag, blue": {
+   "n": 12,
+   "sn_med": 16.9,
+   "sn16": 13.0,
+   "sn84": 24.3,
+   "frac_below_target": 0.667,
+   "frac_sn_lt3": 0.0
+  },
+  "target_mag": 18.91,
+  "expected": 19.42,
+  "comp_scatter_mag": 0.51,
+  "dmag": -0.51,
+  "frac_comps_as_faint": 0.933,
+  "n": 45,
+  "colour_slope": 0.88
+ },
+ "POSS-I E": {
+  "plate": "POSS-I E",
+  "offset_arcsec": [
+   -1.73,
+   -1.57
+  ],
+  "target_sn": 1.2,
+  "noise": 1114.3842245286314,
+  "same mag +-0.15": {
+   "n": 27,
+   "sn_med": 7.9,
+   "sn16": 6.4,
+   "sn84": 10.6,
+   "frac_below_target": 0.0,
+   "frac_sn_lt3": 0.0
+  },
+  "0.5 fainter +-0.15": {
+   "n": 42,
+   "sn_med": 5.4,
+   "sn16": 4.1,
+   "sn84": 7.0,
+   "frac_below_target": 0.024,
+   "frac_sn_lt3": 0.048
+  },
+  "same mag, blue": {
+   "n": 19,
+   "sn_med": 6.5,
+   "sn16": 4.5,
+   "sn84": 8.8,
+   "frac_below_target": 0.0,
+   "frac_sn_lt3": 0.105
+  },
+  "target_mag": 20.8,
+  "expected": 19.48,
+  "comp_scatter_mag": 0.23,
+  "dmag": 1.32,
+  "frac_comps_as_faint": 0.0,
+  "n": 77,
+  "colour_slope": -0.2
+ },
+ "Quick V": {
+  "plate": "Quick V",
+  "offset_arcsec": [
+   -0.36,
+   0.55
+  ],
+  "target_sn": 3.6,
+  "noise": 905.8710713532964,
+  "same mag +-0.15": {
+   "n": 18,
+   "sn_med": 7.4,
+   "sn16": 5.3,
+   "sn84": 10.1,
+   "frac_below_target": 0.0,
+   "frac_sn_lt3": 0.0
+  },
+  "0.5 fainter +-0.15": {
+   "n": 19,
+   "sn_med": 4.8,
+   "sn16": 3.6,
+   "sn84": 6.2,
+   "frac_below_target": 0.158,
+   "frac_sn_lt3": 0.158
+  },
+  "same mag, blue": {
+   "n": 12,
+   "sn_med": 5.7,
+   "sn16": 4.2,
+   "sn84": 7.1,
+   "frac_below_target": 0.083,
+   "frac_sn_lt3": 0.0
+  },
+  "target_mag": 20.43,
+  "expected": 19.42,
+  "comp_scatter_mag": 0.36,
+  "dmag": 1.01,
+  "frac_comps_as_faint": 0.0,
+  "n": 45,
+  "colour_slope": -0.58
+ },
+ "POSS-II J": {
+  "plate": "POSS-II J",
+  "offset_arcsec": [
+   -0.11,
+   -0.06
+  ],
+  "target_sn": 30.7,
+  "noise": 2801.1039701802047,
+  "same mag +-0.15": {
+   "n": 18,
+   "sn_med": 26.1,
+   "sn16": 23.9,
+   "sn84": 29.3,
+   "frac_below_target": 0.889,
+   "frac_sn_lt3": 0.0
+  },
+  "0.5 fainter +-0.15": {
+   "n": 19,
+   "sn_med": 17.3,
+   "sn16": 13.5,
+   "sn84": 20.5,
+   "frac_below_target": 1.0,
+   "frac_sn_lt3": 0.0
+  },
+  "same mag, blue": {
+   "n": 12,
+   "sn_med": 30.2,
+   "sn16": 24.1,
+   "sn84": 34.6,
+   "frac_below_target": 0.583,
+   "frac_sn_lt3": 0.0
+  },
+  "target_mag": 19.16,
+  "expected": 19.42,
+  "comp_scatter_mag": 0.2,
+  "dmag": -0.26,
+  "frac_comps_as_faint": 0.956,
+  "n": 45,
+  "colour_slope": 0.43
+ },
+ "POSS-II N": {
+  "plate": "POSS-II N",
+  "offset_arcsec": [
+   -0.09,
+   -0.02
+  ],
+  "target_sn": 1.8,
+  "noise": 2100.031956413335,
+  "same mag +-0.15": {
+   "n": 36,
+   "sn_med": 3.1,
+   "sn16": 2.1,
+   "sn84": 3.9,
+   "frac_below_target": 0.056,
+   "frac_sn_lt3": 0.444
+  },
+  "0.5 fainter +-0.15": {
+   "n": 40,
+   "sn_med": 1.9,
+   "sn16": 1.2,
+   "sn84": 3.0,
+   "frac_below_target": 0.375,
+   "frac_sn_lt3": 0.825
+  },
+  "same mag, blue": {
+   "n": 37,
+   "sn_med": 2.8,
+   "sn16": 1.7,
+   "sn84": 3.8,
+   "frac_below_target": 0.189,
+   "frac_sn_lt3": 0.514
+  },
+  "target_mag": 20.22,
+  "expected": 19.59,
+  "comp_scatter_mag": 0.32,
+  "dmag": 0.63,
+  "frac_comps_as_faint": 0.069,
+  "n": 102,
+  "colour_slope": -0.27
+ },
+ "POSS-II F": {
+  "plate": "POSS-II F",
+  "offset_arcsec": [
+   -0.15,
+   0.04
+  ],
+  "target_sn": 8.7,
+  "noise": 2373.6583176566824,
+  "same mag +-0.15": {
+   "n": 27,
+   "sn_med": 9.7,
+   "sn16": 8.6,
+   "sn84": 10.7,
+   "frac_below_target": 0.222,
+   "frac_sn_lt3": 0.0
+  },
+  "0.5 fainter +-0.15": {
+   "n": 42,
+   "sn_med": 6.8,
+   "sn16": 5.2,
+   "sn84": 7.8,
+   "frac_below_target": 0.952,
+   "frac_sn_lt3": 0.0
+  },
+  "same mag, blue": {
+   "n": 19,
+   "sn_med": 7.5,
+   "sn16": 6.1,
+   "sn84": 9.9,
+   "frac_below_target": 0.737,
+   "frac_sn_lt3": 0.0
+  },
+  "target_mag": 19.59,
+  "expected": 19.48,
+  "comp_scatter_mag": 0.13,
+  "dmag": 0.11,
+  "frac_comps_as_faint": 0.234,
+  "n": 77,
+  "colour_slope": -0.14
+ }
+}
