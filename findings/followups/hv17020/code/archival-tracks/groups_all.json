@@ -1,0 +1,4 @@
+{"CFHT new 2011-2013":["meas_cfht.json:^(2011-08-04|2012-09|2013)"],"HSC new 2017-2019":["meas_hsc.json:^201(?!.*(124594|124604|124634|124664|124674|130012|130034|130074|132336|132364|124556))"],"DECam DES 2013-2018":["meas_decam.json:^201"],"DECam ODIN 2023":["meas_decam.json:^2023"],
+"new data before 2017":["meas_cfht.json:^(2011-08-04|2012-09|2013)","meas_decam.json:^201[3-6]"],
+"new data after 2017 season":["meas_hsc.json:^2019","meas_decam.json:^(2018|2023)"],
+"all new data":["meas_cfht.json:^(2011-08-04|2012-09|2013)","meas_hsc.json:^201(?!.*(124594|124604|124634|124664|124674|130012|130034|130074|132336|132364|124556))","meas_decam.json:^20"]}

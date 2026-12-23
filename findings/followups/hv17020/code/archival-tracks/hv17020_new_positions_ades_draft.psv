@@ -1,0 +1,40 @@
+# version=2017
+# observatory
+! mpcCode T14
+# submitter
+! name J. Guillochon
+# observers
+! name Archival data (complete before use)
+# measurers
+! name J. Guillochon
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line DRAFT, NOT SUBMITTED. Archival images: CFHT 3.6 m, MegaCam. Positions tied to Gaia DR3 field stars.
+! line Matched-filter peak within 0.8 arcsec of the published-orbit prediction. notes K: several exposures aligned on the predicted motion.
+! line The 2017-06-27 and 2017-08-27 positions lie 0.20 and 0.27 arcsec from the prediction (see the follow-up text).
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|notes|remarks
+HV17020|CCD|T14|2011-08-04T12:47:44.256Z|354.4986385|-0.7477088|0.071|0.071|Gaia3|25.09|0.19|Pr|PS1_DR1|K|S/N 5.6; exposures 1325271p 1325272p
+HV17020|CCD|T14|2012-09-19T16:53:19.083Z|355.1082022|-0.7431299|0.085|0.085|Gaia3|||||K|S/N 5.1; exposures 1571783p 1571798p 1571813p 1571827p 1571828p 1571836p 1572118p
+# observatory
+! mpcCode T09
+# submitter
+! name J. Guillochon
+# observers
+! name Archival data (complete before use)
+# measurers
+! name J. Guillochon
+# telescope
+! design Reflector
+! aperture 8.2
+! detector CCD
+# comment
+! line DRAFT, NOT SUBMITTED. Archival images: Subaru 8.2 m, Hyper Suprime-Cam (HSC-SSP PDR3). Positions tied to Gaia DR3 field stars.
+! line Matched-filter peak within 0.8 arcsec of the published-orbit prediction. notes K: several exposures aligned on the predicted motion.
+! line The 2017-06-27 and 2017-08-27 positions lie 0.20 and 0.27 arcsec from the prediction (see the follow-up text).
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|notes|remarks
+HV17020|CCD|T09|2017-06-27T14:33:02.830Z|1.3742413|+0.8651988|0.049|0.049|Gaia3|24.81|0.13|Pi|PS1_DR1||S/N 8.5; exposures 119410
+HV17020|CCD|T09|2017-08-18T09:29:26.633Z|1.1421347|+0.7361512|0.109|0.109|Gaia3|25.84|0.23|Pg|PS1_DR1|K|S/N 4.7; exposures 126392 126424 126434
+HV17020|CCD|T09|2017-08-27T14:40:47.052Z|1.0444112|+0.6884691|0.075|0.075|Gaia3|25.30|0.18|Pg|PS1_DR1||S/N 5.9; exposures 128450

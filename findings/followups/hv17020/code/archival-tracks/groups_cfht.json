@@ -1,0 +1,1 @@
+{"2006-08-22 (published)":["meas_cfht.json:^2006"],"2011-08-04 (new)":["meas_cfht.json:^2011-08-04"],"2011-08-31 (published)":["meas_cfht.json:^2011-08-31"],"2012-09-19/20 (new)":["meas_cfht.json:^2012-09"],"2013-08-30 (new)":["meas_cfht.json:^2013"],"2012+2013 (new)":["meas_cfht.json:^(2012-09|2013)"],"all new CFHT":["meas_cfht.json:^(2011-08-04|2012-09|2013)"]}

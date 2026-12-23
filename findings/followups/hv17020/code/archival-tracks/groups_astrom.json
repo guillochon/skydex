@@ -1,0 +1,4 @@
+{"ccds":{"cfht":"cfht_ccds.csv","hsc":"hsc_ccds.csv"},"images":{"cfht":"~/hv17020/cfht","hsc":"~/hv17020/hsc"},
+"groups":{"863260p":["meas_cfht.json:863260p"],"863266p":["meas_cfht.json:863266p"],"863272p":["meas_cfht.json:863272p"],"1332235p":["meas_cfht.json:1332235p"],"1332236p":["meas_cfht.json:1332236p"],
+"124594":["meas_hsc.json:124594"],"124604":["meas_hsc.json:124604"],"124634":["meas_hsc.json:124634"],"124674":["meas_hsc.json:124674"],"130012":["meas_hsc.json:130012"],"130034":["meas_hsc.json:130034"],"132336":["meas_hsc.json:132336"],"132364":["meas_hsc.json:132364"],
+"new 2011-08-04 r":["meas_cfht.json:^2011-08-04"],"new 2012-09-19/20 gri":["meas_cfht.json:^2012-09"],"new 2017-06-20 z":["meas_hsc.json:116644"],"new 2017-06-27 i2":["meas_hsc.json:119410"],"new 2017-07-30 r2":["meas_hsc.json:124556"],"new 2017-08-18 g":["meas_hsc.json:^2017-08-18"],"new 2017-08-27 g":["meas_hsc.json:128450"],"new 2019-10-23 z":["meas_hsc.json:186358"]}}
