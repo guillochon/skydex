@@ -134,7 +134,7 @@ Pan-STARRS shows no dip on 29 nights from 2010 to 2015. On sky-survey plates fro
 ## Limits
 
 - Most short dips are missed. A one-day dip had a 27% chance of being observed at all since 2018, and 32% in PTF.
-- Comparison stars pass the dip limit on 4 of 6,077 ZTF r nights and 5 of 5,401 g nights. In ATLAS o, seven comparison stars and two blank positions beside the bright neighbour pass the limit 0 times in either direction on 4,643 nights.
+- Comparison stars pass the dip limit on 4 of 6,077 ZTF r nights and 5 of 5,401 g nights. In ATLAS o, eight comparison stars and two blank positions beside the bright neighbour pass the limit 0 times in either direction on 5,162 nights.
 - PTF catalogue "fades" of up to 1.4 mag in 2010 are detector-edge artefacts and vanish in our photometry.
 - In TESS, artificial dips came back at 91 to 105% strength. Quiet sectors gave false signals of up to 29% of the star's light, so the 25% fade TESS shows on 9-15 December 2022 supports the ZTF dip but does not prove it.
 
