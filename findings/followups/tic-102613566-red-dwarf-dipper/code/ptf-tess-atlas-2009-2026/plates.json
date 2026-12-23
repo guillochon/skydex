@@ -1,0 +1,98 @@
+{
+ "poss1_red": {
+  "year": 1954.08,
+  "sn": 52.29175657488688,
+  "residual_mag": 0.18468378604904653,
+  "slope": 0.7840804633352593,
+  "field_red_n": 28,
+  "field_red_median": -0.023894228226858272,
+  "field_red_scatter": 0.12462583298408024,
+  "field_red_max": 0.2511224578215336,
+  "field_red_fainter_03": 0,
+  "reddest": 2.674017,
+  "astrom_scatter": [
+   0.09920678791090462,
+   0.11518260213148891
+  ]
+ },
+ "poss1_blue": {
+  "year": 1954.08,
+  "sn": 11.161171472244163,
+  "residual_mag": 0.22165990088724996,
+  "slope": 1.2151057121390496,
+  "field_red_n": 28,
+  "field_red_median": 0.1404483257355683,
+  "field_red_scatter": 0.26192008143651946,
+  "field_red_max": 0.7664575272191364,
+  "field_red_fainter_03": 6,
+  "reddest": 2.674017,
+  "astrom_scatter": [
+   0.14784010902370293,
+   0.11572181668854017
+  ]
+ },
+ "quickv": {
+  "year": 1983.84,
+  "sn": 7.718763821676772,
+  "residual_mag": 0.44425192754566284,
+  "slope": 0.8189205224192749,
+  "field_red_n": 27,
+  "field_red_median": -0.009081021577508811,
+  "field_red_scatter": 0.15526482599013686,
+  "field_red_max": 0.4867240929827456,
+  "field_red_fainter_03": 1,
+  "reddest": 2.674017,
+  "astrom_scatter": [
+   0.11345644020344159,
+   0.14873028252092638
+  ]
+ },
+ "poss2ukstu_red": {
+  "year": 1993.72,
+  "sn": 71.25647479909182,
+  "residual_mag": 0.12417380448971214,
+  "slope": 0.5519781983936233,
+  "field_red_n": 27,
+  "field_red_median": 0.016697338907859096,
+  "field_red_scatter": 0.06598110852303038,
+  "field_red_max": 0.17338073123760817,
+  "field_red_fainter_03": 0,
+  "reddest": 2.6505184,
+  "astrom_scatter": [
+   0.06920214432337508,
+   0.06380074089954502
+  ]
+ },
+ "poss2ukstu_blue": {
+  "year": 1994.02,
+  "sn": 36.073106274661725,
+  "residual_mag": -0.40927208918272373,
+  "slope": 0.8115081255427705,
+  "field_red_n": 27,
+  "field_red_median": 0.04860401598841885,
+  "field_red_scatter": 0.10635747589791032,
+  "field_red_max": 0.2459269083079091,
+  "field_red_fainter_03": 0,
+  "reddest": 2.6505184,
+  "astrom_scatter": [
+   0.06676265548051825,
+   0.07025347963621481
+  ]
+ },
+ "poss2ukstu_ir": {
+  "year": 1997.85,
+  "sn": 87.57288745745711,
+  "residual_mag": 0.07768486971503484,
+  "slope": 0.6122333151575657,
+  "field_red_n": 27,
+  "field_red_median": -0.008815212533131578,
+  "field_red_scatter": 0.08405330297340524,
+  "field_red_max": 0.13081143014556765,
+  "field_red_fainter_03": 0,
+  "reddest": 2.6505184,
+  "astrom_scatter": [
+   0.06964712267300917,
+   0.06744205421860766
+  ]
+ }
+}

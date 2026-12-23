@@ -1,0 +1,135 @@
+{
+ "counts": [
+  {
+   "survey": "ATLAS",
+   "band": "c",
+   "star_nights": 151,
+   "star_dips": 0,
+   "ctrl_stars": 7,
+   "ctrl_nights": 1117,
+   "ctrl_dips": 1,
+   "star_bright": 7,
+   "star_dips_not_dec2019": 0,
+   "ctrl_bright": 0
+  },
+  {
+   "survey": "ATLAS",
+   "band": "o",
+   "star_nights": 499,
+   "star_dips": 7,
+   "ctrl_stars": 7,
+   "ctrl_nights": 3606,
+   "ctrl_dips": 0,
+   "star_bright": 2,
+   "star_dips_not_dec2019": 2,
+   "ctrl_bright": 0
+  },
+  {
+   "survey": "Gaia",
+   "band": "G",
+   "star_nights": 72,
+   "star_dips": 1,
+   "ctrl_stars": 0,
+   "ctrl_nights": 0,
+   "ctrl_dips": 0,
+   "star_bright": 0,
+   "star_dips_not_dec2019": 0,
+   "ctrl_bright": 0
+  },
+  {
+   "survey": "PTF",
+   "band": "g",
+   "star_nights": 70,
+   "star_dips": 1,
+   "ctrl_stars": 15,
+   "ctrl_nights": 1047,
+   "ctrl_dips": 0,
+   "star_bright": 1,
+   "star_dips_not_dec2019": 1,
+   "ctrl_bright": 0
+  },
+  {
+   "survey": "PTF",
+   "band": "r",
+   "star_nights": 310,
+   "star_dips": 4,
+   "ctrl_stars": 15,
+   "ctrl_nights": 4791,
+   "ctrl_dips": 0,
+   "star_bright": 2,
+   "star_dips_not_dec2019": 4,
+   "ctrl_bright": 0
+  },
+  {
+   "survey": "ZTF",
+   "band": "g",
+   "star_nights": 461,
+   "star_dips": 7,
+   "ctrl_stars": 28,
+   "ctrl_nights": 5401,
+   "ctrl_dips": 5,
+   "star_bright": 7,
+   "star_dips_not_dec2019": 6,
+   "ctrl_bright": 39
+  },
+  {
+   "survey": "ZTF",
+   "band": "r",
+   "star_nights": 532,
+   "star_dips": 14,
+   "ctrl_stars": 28,
+   "ctrl_nights": 6077,
+   "ctrl_dips": 4,
+   "star_bright": 6,
+   "star_dips_not_dec2019": 11,
+   "ctrl_bright": 5
+  }
+ ],
+ "largest_brightening": {
+  "red": 0.21823052162130208,
+  "g": 0.42452606476881183
+ },
+ "ptf_R_frames": {
+  "n": 595,
+  "below": 1,
+  "above": 1
+ },
+ "all": {
+  "events": 15,
+  "clustering": {
+   "median_gap_days": 316.13846715678204,
+   "shuffled_median": 223.5039365010472,
+   "p_more_clustered": 0.8965
+  },
+  "period": {
+   "best_days": 373.13432835820817,
+   "rayleigh": 0.7621940601205854,
+   "shuffled_median": 0.7167118811384723,
+   "p": 0.158,
+   "range_days": [
+    5,
+    2000
+   ],
+   "trials": 9975
+  }
+ },
+ "secure": {
+  "events": 11,
+  "clustering": {
+   "median_gap_days": 364.4346181583901,
+   "shuffled_median": 304.3069259575087,
+   "p_more_clustered": 0.755
+  },
+  "period": {
+   "best_days": 5.166890565257814,
+   "rayleigh": 0.7872844878673049,
+   "shuffled_median": 0.8135576548833434,
+   "p": 0.748,
+   "range_days": [
+    5,
+    2000
+   ],
+   "trials": 9975
+  }
+ }
+}
