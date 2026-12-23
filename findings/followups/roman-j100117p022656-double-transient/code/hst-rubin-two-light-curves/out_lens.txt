@@ -1,0 +1,25 @@
+zs zl sigma[km/s] M_E[1e10 Msun] ratio(first/second) needed for 12,16,20 d delay, total magnification at 16 d
+0.85 0.1 129 0.94 [nan nan nan] mu_tot None
+0.85 0.2 140 2.01 [nan nan nan] mu_tot None
+0.85 0.3 155 3.3 [4.17 9.95  nan] mu_tot 2.4
+0.85 0.5 201 7.56 [1.6  1.9  2.26] mu_tot 6.5
+0.85 0.7 316 21.96 [1.15 1.21 1.27] mu_tot 21.3
+0.85 0.771 440 44.18 [1.07 1.09 1.12] mu_tot 44.6
+1.0 0.1 127 0.93 [nan nan nan] mu_tot None
+1.0 0.2 137 1.92 [nan nan nan] mu_tot None
+1.0 0.3 149 3.06 [ 4.92 16.03   nan] mu_tot 2.3
+1.0 0.5 182 6.25 [1.78 2.2  2.76] mu_tot 5.3
+1.0 0.7 243 12.96 [1.27 1.38 1.5 ] mu_tot 12.6
+1.0 0.771 281 18.0 [1.18 1.25 1.32] mu_tot 18.2
+1.15 0.1 127 0.91 [nan nan nan] mu_tot None
+1.15 0.2 135 1.86 [nan nan nan] mu_tot None
+1.15 0.3 145 2.9 [ 5.62 27.73   nan] mu_tot 2.1
+1.15 0.5 172 5.54 [1.93 2.46 3.24] mu_tot 4.7
+1.15 0.7 213 9.97 [1.37 1.52 1.7 ] mu_tot 9.7
+1.15 0.771 235 12.54 [1.27 1.38 1.49] mu_tot 12.7
+G thetaE 0.85 0.036
+G thetaE 1.0 0.088
+G thetaE 1.15 0.126
+G thetaE 1.5 0.184
+rate/yr rest 0.002 P(second within +-20 d observed) 0.00012367479557908985
+rate/yr rest 0.01 P(second within +-20 d observed) 0.0006183739778954493
