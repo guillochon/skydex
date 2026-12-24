@@ -1,0 +1,133 @@
+source,z,delta_chi2
+host SPHEREx + Legacy Surveys,0.0,21.8
+host SPHEREx + Legacy Surveys,0.003,19.5
+host SPHEREx + Legacy Surveys,0.006,17.0
+host SPHEREx + Legacy Surveys,0.009,14.3
+host SPHEREx + Legacy Surveys,0.012,11.9
+host SPHEREx + Legacy Surveys,0.015,9.6
+host SPHEREx + Legacy Surveys,0.018,8.1
+host SPHEREx + Legacy Surveys,0.021,6.7
+host SPHEREx + Legacy Surveys,0.024,5.5
+host SPHEREx + Legacy Surveys,0.027,4.3
+host SPHEREx + Legacy Surveys,0.03,3.2
+host SPHEREx + Legacy Surveys,0.033,2.3
+host SPHEREx + Legacy Surveys,0.036,1.7
+host SPHEREx + Legacy Surveys,0.039,1.3
+host SPHEREx + Legacy Surveys,0.042,0.9
+host SPHEREx + Legacy Surveys,0.045,0.3
+host SPHEREx + Legacy Surveys,0.048,0.0
+host SPHEREx + Legacy Surveys,0.051,0.1
+host SPHEREx + Legacy Surveys,0.054,0.7
+host SPHEREx + Legacy Surveys,0.057,1.5
+host SPHEREx + Legacy Surveys,0.06,2.4
+host SPHEREx + Legacy Surveys,0.063,3.7
+host SPHEREx + Legacy Surveys,0.066,5.7
+host SPHEREx + Legacy Surveys,0.069,7.8
+host SPHEREx + Legacy Surveys,0.072,10.2
+host SPHEREx + Legacy Surveys,0.075,13.3
+host SPHEREx + Legacy Surveys,0.078,16.9
+host SPHEREx + Legacy Surveys,0.081,20.8
+host SPHEREx + Legacy Surveys,0.084,24.0
+host SPHEREx + Legacy Surveys,0.087,28.0
+host SPHEREx + Legacy Surveys,0.09,32.5
+host SPHEREx + Legacy Surveys,0.093,37.6
+host SPHEREx + Legacy Surveys,0.096,41.8
+host SPHEREx + Legacy Surveys,0.099,45.9
+host SPHEREx + Legacy Surveys,0.102,50.8
+host SPHEREx + Legacy Surveys,0.105,55.2
+host SPHEREx + Legacy Surveys,0.108,59.7
+host SPHEREx + Legacy Surveys,0.111,63.7
+host SPHEREx + Legacy Surveys,0.114,67.4
+host SPHEREx + Legacy Surveys,0.117,71.0
+host SPHEREx + Legacy Surveys,0.12,74.4
+host SPHEREx + Legacy Surveys,0.123,78.0
+host SPHEREx + Legacy Surveys,0.126,81.1
+host SPHEREx + Legacy Surveys,0.129,83.9
+host SPHEREx + Legacy Surveys,0.132,87.6
+host SPHEREx + Legacy Surveys,0.135,91.3
+host SPHEREx + Legacy Surveys,0.138,95.1
+host SPHEREx + Legacy Surveys,0.141,98.3
+host SPHEREx + Legacy Surveys,0.144,102.3
+host SPHEREx + Legacy Surveys,0.147,106.6
+host SPHEREx + Legacy Surveys,0.15,111.0
+host SPHEREx + Legacy Surveys,0.153,115.5
+host SPHEREx + Legacy Surveys,0.156,120.3
+host SPHEREx + Legacy Surveys,0.159,125.4
+host SPHEREx + Legacy Surveys,0.162,130.1
+host SPHEREx + Legacy Surveys,0.165,134.4
+host SPHEREx + Legacy Surveys,0.168,139.2
+host SPHEREx + Legacy Surveys,0.171,145.1
+host SPHEREx + Legacy Surveys,0.174,151.2
+host SPHEREx + Legacy Surveys,0.177,157.1
+host SPHEREx + Legacy Surveys,0.18,162.8
+host SPHEREx + Legacy Surveys,0.183,168.4
+host SPHEREx + Legacy Surveys,0.186,173.9
+host SPHEREx + Legacy Surveys,0.189,178.3
+host SPHEREx + Legacy Surveys,0.192,181.8
+host SPHEREx + Legacy Surveys,0.195,185.6
+host SPHEREx + Legacy Surveys,0.198,190.2
+host SPHEREx + Legacy Surveys,0.201,194.8
+host SPHEREx + Legacy Surveys,0.204,200.0
+host SPHEREx + Legacy Surveys,0.207,205.3
+host SPHEREx + Legacy Surveys,0.21,211.4
+host SPHEREx + Legacy Surveys,0.213,217.9
+host SPHEREx + Legacy Surveys,0.216,223.6
+host SPHEREx + Legacy Surveys,0.219,229.5
+host SPHEREx + Legacy Surveys,0.222,235.3
+host SPHEREx + Legacy Surveys,0.225,241.1
+host SPHEREx + Legacy Surveys,0.228,246.2
+host SPHEREx + Legacy Surveys,0.231,250.7
+host SPHEREx + Legacy Surveys,0.234,254.4
+host SPHEREx + Legacy Surveys,0.237,258.2
+host SPHEREx + Legacy Surveys,0.24,262.4
+host SPHEREx + Legacy Surveys,0.243,266.8
+host SPHEREx + Legacy Surveys,0.246,272.3
+host SPHEREx + Legacy Surveys,0.249,277.7
+host SPHEREx + Legacy Surveys,0.252,284.1
+host SPHEREx + Legacy Surveys,0.255,290.9
+host SPHEREx + Legacy Surveys,0.258,297.6
+host SPHEREx + Legacy Surveys,0.261,304.6
+host SPHEREx + Legacy Surveys,0.264,311.4
+host SPHEREx + Legacy Surveys,0.267,317.7
+host SPHEREx + Legacy Surveys,0.27,323.2
+host SPHEREx + Legacy Surveys,0.273,328.9
+host SPHEREx + Legacy Surveys,0.276,334.0
+host SPHEREx + Legacy Surveys,0.279,338.9
+host SPHEREx + Legacy Surveys,0.282,344.0
+host SPHEREx + Legacy Surveys,0.285,348.6
+host SPHEREx + Legacy Surveys,0.288,353.6
+host SPHEREx + Legacy Surveys,0.291,359.0
+host SPHEREx + Legacy Surveys,0.294,364.2
+host SPHEREx + Legacy Surveys,0.297,369.6
+transient Gaia spectra,0.0,44.5
+transient Gaia spectra,0.006,38.3
+transient Gaia spectra,0.012,36.6
+transient Gaia spectra,0.018,35.3
+transient Gaia spectra,0.024,32.3
+transient Gaia spectra,0.03,22.3
+transient Gaia spectra,0.036,10.8
+transient Gaia spectra,0.042,5.4
+transient Gaia spectra,0.048,4.0
+transient Gaia spectra,0.054,0.0
+transient Gaia spectra,0.06,0.0
+transient Gaia spectra,0.066,6.7
+transient Gaia spectra,0.072,9.7
+transient Gaia spectra,0.078,15.2
+transient Gaia spectra,0.084,19.3
+transient Gaia spectra,0.09,24.9
+transient Gaia spectra,0.096,31.5
+transient Gaia spectra,0.102,35.9
+transient Gaia spectra,0.108,37.3
+transient Gaia spectra,0.114,39.0
+transient Gaia spectra,0.12,40.1
+transient Gaia spectra,0.126,41.8
+transient Gaia spectra,0.13,43.5
+transient Gaia spectra,0.142,46.2
+transient Gaia spectra,0.154,38.2
+transient Gaia spectra,0.166,34.1
+transient Gaia spectra,0.178,34.5
+transient Gaia spectra,0.19,35.2
+transient Gaia spectra,0.202,36.8
+transient Gaia spectra,0.214,43.3
+transient Gaia spectra,0.226,40.9
+transient Gaia spectra,0.238,40.2
