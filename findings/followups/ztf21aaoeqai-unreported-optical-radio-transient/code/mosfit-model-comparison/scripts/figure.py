@@ -1,17 +1,19 @@
-"""Both figures, from summary.json, curves.npz, samples.csv, radio.json, bbody.json and phot.csv."""
+"""Both figures, from summary.json, curves.csv, samples.csv, radio.json, bbody.json and phot.csv."""
 import csv,json,os,sys,numpy as np,matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 from scipy.stats import gaussian_kde
 H=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'); A=sys.argv[1] if len(sys.argv)>1 else H+'/out'
-S=json.load(open(H+'/out/summary.json')); C=np.load(H+'/out/curves.npz'); RAD=json.load(open(H+'/out/radio.json')); BB=json.load(open(H+'/out/bbody.json'))
+S=json.load(open(H+'/out/summary.json')); C={}
+for r in csv.DictReader(open(H+'/out/curves.csv')): C.setdefault((r['model'],r['band']),[]).append([float(r[x]) for x in ('mjd','p16','p50','p84')])
+RAD=json.load(open(H+'/out/radio.json')); BB=json.load(open(H+'/out/bbody.json'))
 INK,SUB,GRID='#1f2328','#59636e','#e4e7eb'; BLUE,OR,AQ,YE,MG='#257de0','#f47230','#00b894','#f2a600','#ee7fac'
 plt.rcParams.update({'font.size':9,'axes.edgecolor':'#b8bfc7','axes.linewidth':.7,'text.color':INK,'axes.labelcolor':INK,'xtick.color':SUB,'ytick.color':SUB,'axes.spines.top':False,'axes.spines.right':False,'font.family':'DejaVu Sans'})
 D=[(float(r['mjd']),r['band'],float(r['flux']),float(r['err'])) for r in csv.DictReader(open(H+'/data/phot.csv'))]
 M=[('ni','Nickel supernova'),('magnetar','Magnetar'),('csm_wind','Shock in a dense wind'),('csm_shell','Shock in a dense shell'),('tde','Tidal disruption (MOSFiT)')]
 B=[('zg',BLUE,'o','-','ZTF g'),('zr',OR,'o','-','ZTF r'),('ac',BLUE,'s','--','ATLAS c'),('ao',OR,'s','--','ATLAS o')]
-fig,ax=plt.subplots(2,3,figsize=(11,6.6)); T=C['T']-59271
+fig,ax=plt.subplots(2,3,figsize=(11,6.6)); 
 for a,(k,lab) in zip(ax.flat,M):
     for i,(b,c,mk,ls,bl) in enumerate(B):
-        q=np.percentile(C[k][:,i],[16,50,84],axis=0); a.fill_between(T,q[0],q[2],color=c,alpha=.16,lw=0); a.plot(T,q[1],ls,color=c,lw=1.6)
+        T,*q=np.array(C[k,b]).T; T=T-59271; a.fill_between(T,q[0],q[2],color=c,alpha=.16,lw=0); a.plot(T,q[1],ls,color=c,lw=1.6)
         d=np.array([(t-59271,f,e) for t,x,f,e in D if x==b and 59262<t<59350]); a.errorbar(d[:,0],d[:,1],d[:,2],fmt=mk,ms=4,color=c,mfc=c if mk=='o' else 'white',mew=1,elinewidth=.7,lw=0,label=bl,zorder=3)
     a.axhline(0,color=GRID,lw=.8,zorder=0); a.set(xlim=(-9,78),ylim=(-22,118)); a.set_title(lab,loc='left',fontsize=10,weight='bold'); a.text(.98,.93,f"χ² = {S['models'][k]['chi2']:.0f} (121 points)",transform=a.transAxes,ha='right',color=SUB)
 for a in ax[:,0]: a.set_ylabel('Flux density (µJy)')
