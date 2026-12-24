@@ -1,0 +1,14 @@
+survey,date,mjd,band,value,error,unit,kind,note
+ROSAT All-Sky Survey,1990-10-15 to 1990-10-17,48180.9,0.1-2.4 keV,0.0644,0.0176,ct/s,detection,"2RXS J091105.7+515807; all counts below 0.4 keV; 41.8 arcsec from host"
+POSS-II red plate,1991-02-12,48299,red optical,19.5,,mag,2-sigma limit on added light,"host 0.15 mag brighter than SDSS r; galaxy scatter 0.19 mag"
+WENSS,1992.145,48674,325 MHz,12.2,,mJy,3-sigma limit,frame date; image rms 4.1 mJy
+ROSAT PSPC RP201127N00,1992-10-27 to 1992-10-30,48924,0.1-0.4 keV,0.0075,0.0049,ct/s,not significant,"52 arcmin off axis; 1445 s effective"
+NVSS,1993-11-15,49306,1.4 GHz,3.90,0.55,mJy,detection,image header date; forced fit at the FIRST position; catalog lists 4.1 +- 0.5
+POSS-II infrared plate,1996-12-02,50419,near-infrared,18.72,0.33,mag,host only,no change from SDSS
+POSS-II blue plate,1997-02-05,50484,blue optical,19.67,0.23,mag,host only,no change from SDSS
+FIRST,1997-05-02,50570.9,1.4 GHz,11.12,0.13,mJy,detection,catalog peak; integrated 10.96 mJy
+TGSS ADR1,2010 to 2012,,150 MHz,12.6,,mJy,3-sigma limit,survey date range; image rms 4.2 mJy
+LoTSS DR3,2017-04 to 2018-02 (mosaic start dates),,144 MHz,1.505,0.095,mJy,detection,0.14 arcsec from the FIRST position
+VLASS 1.2,2019-04-18,58591.15,3 GHz,-0.043,0.162,mJy,forced fit,Quick Look
+VLASS 2.2,2021-11-22,59540.33,3 GHz,0.126,0.166,mJy,forced fit,Quick Look
+VLASS 3.2,2024-06-30,60491.87,3 GHz,0.031,0.166,mJy,forced fit,Quick Look
