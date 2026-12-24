@@ -1,0 +1,497 @@
+{
+ "A_ni": {
+  "model": "ni",
+  "zprior": "flat",
+  "nlive": 500,
+  "seed": 21,
+  "slices": 13
+ },
+ "A_csm_shell": {
+  "model": "csm_shell",
+  "zprior": "flat",
+  "nlive": 500,
+  "seed": 21,
+  "slices": 13
+ },
+ "A_csm_wind": {
+  "model": "csm_wind",
+  "zprior": "flat",
+  "nlive": 500,
+  "seed": 21,
+  "slices": 13
+ },
+ "A_tde": {
+  "model": "tde",
+  "zprior": "flat",
+  "nlive": 500,
+  "seed": 21,
+  "slices": 13
+ },
+ "A_magnetar": {
+  "model": "magnetar",
+  "zprior": "flat",
+  "nlive": 500,
+  "seed": 21,
+  "slices": 13
+ },
+ "A_ni_ord": {
+  "model": "ni",
+  "zprior": "flat",
+  "nlive": 500,
+  "seed": 21,
+  "slices": 13,
+  "cap": {
+   "MNi": 0.6,
+   "EK": 20
+  }
+ },
+ "B_ni": {
+  "model": "ni",
+  "zprior": "flat",
+  "nlive": 500,
+  "seed": 22,
+  "slices": 13
+ },
+ "B_csm_shell": {
+  "model": "csm_shell",
+  "zprior": "flat",
+  "nlive": 500,
+  "seed": 22,
+  "slices": 13
+ },
+ "B_csm_wind": {
+  "model": "csm_wind",
+  "zprior": "flat",
+  "nlive": 500,
+  "seed": 22,
+  "slices": 13
+ },
+ "B_tde": {
+  "model": "tde",
+  "zprior": "flat",
+  "nlive": 500,
+  "seed": 22,
+  "slices": 13
+ },
+ "B_magnetar": {
+  "model": "magnetar",
+  "zprior": "flat",
+  "nlive": 500,
+  "seed": 22,
+  "slices": 13
+ },
+ "B_ni_ord": {
+  "model": "ni",
+  "zprior": "flat",
+  "nlive": 500,
+  "seed": 22,
+  "slices": 13,
+  "cap": {
+   "MNi": 0.6,
+   "EK": 20
+  }
+ },
+ "C_ni_cut": {
+  "model": "ni_cut",
+  "nlive": 300,
+  "seed": 31,
+  "zprior": "flat",
+  "slices": 13
+ },
+ "C_magnetar_cut": {
+  "model": "magnetar_cut",
+  "nlive": 300,
+  "seed": 31,
+  "zprior": "flat",
+  "slices": 13
+ },
+ "ztf_ni": {
+  "model": "ni",
+  "nlive": 300,
+  "seed": 31,
+  "bands": [
+   "zg",
+   "zr"
+  ],
+  "zprior": "flat",
+  "slices": 13
+ },
+ "ztf_magnetar": {
+  "model": "magnetar",
+  "nlive": 300,
+  "seed": 31,
+  "bands": [
+   "zg",
+   "zr"
+  ],
+  "zprior": "flat",
+  "slices": 13
+ },
+ "ztf_csm_shell": {
+  "model": "csm_shell",
+  "nlive": 400,
+  "seed": 31,
+  "bands": [
+   "zg",
+   "zr"
+  ],
+  "zprior": "flat",
+  "slices": 13
+ },
+ "ztf_csm_wind": {
+  "model": "csm_wind",
+  "nlive": 400,
+  "seed": 31,
+  "bands": [
+   "zg",
+   "zr"
+  ],
+  "zprior": "flat",
+  "slices": 13
+ },
+ "ztf_tde": {
+  "model": "tde",
+  "nlive": 800,
+  "seed": 31,
+  "bands": [
+   "zg",
+   "zr"
+  ],
+  "zprior": "flat",
+  "slices": 13
+ },
+ "nog_ni": {
+  "model": "ni",
+  "nlive": 300,
+  "seed": 31,
+  "bands": [
+   "zr",
+   "ac",
+   "ao"
+  ],
+  "zprior": "flat",
+  "slices": 13
+ },
+ "nog_magnetar": {
+  "model": "magnetar",
+  "nlive": 300,
+  "seed": 31,
+  "bands": [
+   "zr",
+   "ac",
+   "ao"
+  ],
+  "zprior": "flat",
+  "slices": 13
+ },
+ "nog_csm_shell": {
+  "model": "csm_shell",
+  "nlive": 400,
+  "seed": 31,
+  "bands": [
+   "zr",
+   "ac",
+   "ao"
+  ],
+  "zprior": "flat",
+  "slices": 13
+ },
+ "nog_csm_wind": {
+  "model": "csm_wind",
+  "nlive": 400,
+  "seed": 31,
+  "bands": [
+   "zr",
+   "ac",
+   "ao"
+  ],
+  "zprior": "flat",
+  "slices": 13
+ },
+ "nog_tde": {
+  "model": "tde",
+  "nlive": 800,
+  "seed": 31,
+  "bands": [
+   "zr",
+   "ac",
+   "ao"
+  ],
+  "zprior": "flat",
+  "slices": 13
+ },
+ "inj_ni_ni": {
+  "model": "ni",
+  "nlive": 300,
+  "seed": 31,
+  "data": "data/inj_ni.csv",
+  "zprior": "flat",
+  "slices": 13
+ },
+ "inj_ni_magnetar": {
+  "model": "magnetar",
+  "nlive": 300,
+  "seed": 31,
+  "data": "data/inj_ni.csv",
+  "zprior": "flat",
+  "slices": 13
+ },
+ "inj_ni_csm_shell": {
+  "model": "csm_shell",
+  "nlive": 400,
+  "seed": 31,
+  "data": "data/inj_ni.csv",
+  "zprior": "flat",
+  "slices": 13
+ },
+ "inj_ni_tde": {
+  "model": "tde",
+  "nlive": 800,
+  "seed": 31,
+  "data": "data/inj_ni.csv",
+  "zprior": "flat",
+  "slices": 13
+ },
+ "inj_csm_shell_ni": {
+  "model": "ni",
+  "nlive": 300,
+  "seed": 31,
+  "data": "data/inj_csm_shell.csv",
+  "zprior": "flat",
+  "slices": 13
+ },
+ "inj_csm_shell_magnetar": {
+  "model": "magnetar",
+  "nlive": 300,
+  "seed": 31,
+  "data": "data/inj_csm_shell.csv",
+  "zprior": "flat",
+  "slices": 13
+ },
+ "inj_csm_shell_csm_shell": {
+  "model": "csm_shell",
+  "nlive": 400,
+  "seed": 31,
+  "data": "data/inj_csm_shell.csv",
+  "zprior": "flat",
+  "slices": 13
+ },
+ "inj_csm_shell_tde": {
+  "model": "tde",
+  "nlive": 800,
+  "seed": 31,
+  "data": "data/inj_csm_shell.csv",
+  "zprior": "flat",
+  "slices": 13
+ },
+ "inj_tde_ni": {
+  "model": "ni",
+  "nlive": 300,
+  "seed": 31,
+  "data": "data/inj_tde.csv",
+  "zprior": "flat",
+  "slices": 13
+ },
+ "inj_tde_magnetar": {
+  "model": "magnetar",
+  "nlive": 300,
+  "seed": 31,
+  "data": "data/inj_tde.csv",
+  "zprior": "flat",
+  "slices": 13
+ },
+ "inj_tde_csm_shell": {
+  "model": "csm_shell",
+  "nlive": 400,
+  "seed": 31,
+  "data": "data/inj_tde.csv",
+  "zprior": "flat",
+  "slices": 13
+ },
+ "inj_tde_tde": {
+  "model": "tde",
+  "nlive": 800,
+  "seed": 31,
+  "data": "data/inj_tde.csv",
+  "zprior": "flat",
+  "slices": 13
+ },
+ "zp_ni": {
+  "model": "ni",
+  "nlive": 300,
+  "seed": 31,
+  "base": {
+   "zg": 3.0,
+   "zr": 3.0
+  },
+  "zprior": "flat",
+  "slices": 13
+ },
+ "zp_magnetar": {
+  "model": "magnetar",
+  "nlive": 300,
+  "seed": 31,
+  "base": {
+   "zg": 3.0,
+   "zr": 3.0
+  },
+  "zprior": "flat",
+  "slices": 13
+ },
+ "zp_csm_shell": {
+  "model": "csm_shell",
+  "nlive": 400,
+  "seed": 31,
+  "base": {
+   "zg": 3.0,
+   "zr": 3.0
+  },
+  "zprior": "flat",
+  "slices": 13
+ },
+ "zp_csm_wind": {
+  "model": "csm_wind",
+  "nlive": 400,
+  "seed": 31,
+  "base": {
+   "zg": 3.0,
+   "zr": 3.0
+  },
+  "zprior": "flat",
+  "slices": 13
+ },
+ "zp_tde": {
+  "model": "tde",
+  "nlive": 800,
+  "seed": 31,
+  "base": {
+   "zg": 3.0,
+   "zr": 3.0
+  },
+  "zprior": "flat",
+  "slices": 13
+ },
+ "zp_ni_ord": {
+  "model": "ni",
+  "nlive": 300,
+  "seed": 31,
+  "base": {
+   "zg": 3.0,
+   "zr": 3.0
+  },
+  "cap": {
+   "MNi": 0.6,
+   "EK": 20
+  },
+  "zprior": "flat",
+  "slices": 13
+ },
+ "own_ni": {
+  "model": "ni",
+  "nlive": 300,
+  "seed": 31,
+  "data": "data/phot_own.csv",
+  "zprior": "flat",
+  "slices": 13
+ },
+ "own_csm_shell": {
+  "model": "csm_shell",
+  "nlive": 400,
+  "seed": 31,
+  "data": "data/phot_own.csv",
+  "zprior": "flat",
+  "slices": 13
+ },
+ "H_tde": {
+  "model": "tde",
+  "zprior": "flat",
+  "nlive": 1500,
+  "seed": 23,
+  "slices": 13
+ },
+ "H_csm_wind": {
+  "model": "csm_wind",
+  "zprior": "flat",
+  "nlive": 1500,
+  "seed": 23,
+  "slices": 13
+ },
+ "inj_ni_csm_wind": {
+  "model": "csm_wind",
+  "zprior": "flat",
+  "nlive": 500,
+  "seed": 32,
+  "slices": 13,
+  "data": "data/inj_ni.csv"
+ },
+ "inj_csm_shell_csm_wind": {
+  "model": "csm_wind",
+  "zprior": "flat",
+  "nlive": 500,
+  "seed": 32,
+  "slices": 13,
+  "data": "data/inj_csm_shell.csv"
+ },
+ "W_tde": {
+  "model": "tde",
+  "zprior": "flat",
+  "nlive": 600,
+  "seed": 41,
+  "slices": 13,
+  "override": {
+   "bhmass": [
+    "log",
+    10000.0,
+    1000000000.0
+   ],
+   "efficiency": [
+    "log",
+    0.0001,
+    0.4
+   ],
+   "Tviscous": [
+    "log",
+    0.001,
+    1000
+   ],
+   "lphoto": [
+    "lin",
+    0,
+    8
+   ],
+   "Rph0": [
+    "log",
+    0.0001,
+    100000000.0
+   ]
+  }
+ },
+ "ts_11": {
+  "model": "ni",
+  "zprior": "flat",
+  "nlive": 500,
+  "seed": 11,
+  "slices": 13
+ },
+ "ts_12": {
+  "model": "ni",
+  "zprior": "flat",
+  "nlive": 500,
+  "seed": 12,
+  "slices": 13
+ },
+ "tw_11": {
+  "model": "ni",
+  "zprior": "flat",
+  "nlive": 500,
+  "seed": 11,
+  "walks": 100
+ },
+ "tw_12": {
+  "model": "ni",
+  "zprior": "flat",
+  "nlive": 500,
+  "seed": 12,
+  "walks": 100
+ }
+}
