@@ -1,0 +1,19 @@
+feature,case,visits,change_A,err_A,ratio,ratio_err
+He II 4686 + C III 4650,all visits,81,33.322,6.147,0.614,0.113
+He II 4686 + C III 4650,"scrambled phases, sd",81,0.0,7.941,0.0,0.146
+He II 4686 + C III 4650,"scrambled phases, largest",81,29.181,0.0,0.537,0.0
+He II 4686 + C III 4650,deeper-dip half,52,29.75,5.993,0.548,0.11
+He II 4686 + C III 4650,shallower-dip half,29,50.229,15.954,0.925,0.294
+He II 4686 + C III 4650,injected ratio 0,81,-0.255,7.611,-0.005,0.14
+He II 4686 + C III 4650,injected ratio 0.5,81,25.02,8.944,0.461,0.165
+He II 4686 + C III 4650,injected ratio 1.0,81,53.496,8.022,0.985,0.148
+He II 4686 + C III 4650,injected ratio 1.5,81,79.398,7.909,1.462,0.146
+H-alpha,all visits,79,27.986,10.067,0.622,0.224
+H-alpha,"scrambled phases, sd",79,0.0,8.763,0.0,0.195
+H-alpha,"scrambled phases, largest",79,29.401,0.0,0.653,0.0
+H-alpha,deeper-dip half,51,26.645,10.18,0.592,0.226
+H-alpha,shallower-dip half,28,39.723,26.831,0.883,0.596
+H-alpha,injected ratio 0,79,-1.189,9.026,-0.026,0.201
+H-alpha,injected ratio 0.5,79,21.896,9.144,0.487,0.203
+H-alpha,injected ratio 1.0,79,47.58,9.881,1.057,0.22
+H-alpha,injected ratio 1.5,79,63.764,7.62,1.417,0.169

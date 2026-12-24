@@ -1,0 +1,7 @@
+model,steady_light_over_star,chi2
+contactw,0,161.5
+doublew,0,205.5
+contactw,0.05,159.2
+doublew,0.05,214.2
+contactw,0.1,164.7
+doublew,0.1,222.4
