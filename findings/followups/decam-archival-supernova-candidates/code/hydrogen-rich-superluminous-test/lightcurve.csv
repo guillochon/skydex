@@ -1,0 +1,74 @@
+mjd,band,flux_nanomaggy,error_nanomaggy,source,season
+55518.417,Pan-STARRS r,-0.014,0.653,this work,other year
+55546.412,Pan-STARRS i,0.314,0.609,this work,other year
+55901.431,Pan-STARRS i,0.799,0.575,this work,other year
+56235.43,Pan-STARRS i,0.005,0.495,this work,other year
+56260.406,Pan-STARRS i,0.907,0.749,this work,other year
+56284.39,Pan-STARRS r,-0.333,0.781,this work,other year
+56292.266,Pan-STARRS r,-0.054,1.054,this work,other year
+56590.576,Pan-STARRS i,-0.274,0.406,this work,other year
+56592.543,Pan-STARRS i,0.193,0.524,this work,other year
+56648.335,Pan-STARRS r,0.04,0.584,this work,other year
+56656.278,Pan-STARRS r,-0.212,0.588,this work,other year
+56664.356,Pan-STARRS r,-0.894,1.036,this work,other year
+56668.273,Pan-STARRS i,0.627,0.649,this work,other year
+56698.248,Pan-STARRS i,-0.889,0.429,this work,other year
+56904.408,DECam r,0.158,0.099,this work,event
+56906.398,DECam g,-0.054,0.088,this work,event
+56912.581,Pan-STARRS i,1.405,0.445,this work,event
+56915.373,DECam z,0.051,0.523,this work,event
+56915.379,DECam z,0.727,0.357,this work,event
+56916.383,DECam z,0.808,0.421,this work,event
+56920.391,VST r,3.027,0.205,finding,event
+56924.355,DECam i,3.779,0.17,this work,event
+56924.356,DECam g,5.621,0.051,this work,event
+56924.358,DECam r,4.621,0.093,this work,event
+56930.341,DECam g,7.485,0.05,this work,event
+56930.343,DECam r,7.198,0.094,this work,event
+56930.344,DECam i,5.943,0.17,this work,event
+56943.553,Pan-STARRS r,11.258,0.652,this work,event
+56947.34,Gaia G,11.008,0.565,finding,event
+56947.516,Gaia G,11.21,0.67,finding,event
+56947.59,Gaia G,10.995,0.57,finding,event
+56947.766,Gaia G,10.688,0.64,finding,event
+56963.313,DECam r,10.714,0.262,this work,event
+56964.357,DECam i,10.502,0.17,this work,event
+56967.485,Pan-STARRS i,9.934,0.635,this work,event
+56971.438,Pan-STARRS i,10.882,0.573,this work,event
+56982.306,DECam i,9.159,0.188,this work,event
+56989.301,DECam g,5.105,0.63,this work,event
+56989.305,DECam i,8.5,0.317,this work,event
+56990.416,Pan-STARRS i,8.577,0.581,this work,event
+56991.296,DECam g,4.287,0.185,this work,event
+56992.281,DECam g,4.399,0.071,this work,event
+57000.401,Pan-STARRS r,6.442,0.465,this work,event
+57002.204,DECam z,7.734,0.35,this work,event
+57003.266,DECam z,7.324,0.35,this work,event
+57003.267,DECam i,6.781,0.17,this work,event
+57005.196,DECam z,7.275,0.35,this work,event
+57006.256,DECam r,5.956,0.093,this work,event
+57008.235,DECam g,3.065,0.059,this work,event
+57013.517,Gaia G,4.384,0.285,finding,event
+57017.179,DECam g,2.359,0.06,this work,event
+57045.244,Pan-STARRS i,4.326,0.299,this work,event
+57047.245,Pan-STARRS i,4.061,0.445,this work,event
+57373.247,DECam i,0.251,0.17,this work,event
+57373.248,DECam r,0.405,0.129,this work,event
+57373.249,DECam g,0.116,0.061,this work,event
+57431.086,DECam z,1.116,0.35,this work,event
+57701.344,DECam i,0.11,0.191,this work,other year
+57727.28,DECam g,0.246,0.075,this work,other year
+57742.244,DECam z,0.133,0.35,this work,other year
+58081.3,DECam i,0.066,0.17,this work,other year
+58081.301,DECam r,-0.164,0.115,this work,other year
+58081.303,DECam g,-0.089,0.094,this work,other year
+58085.233,DECam z,-0.35,0.35,this work,other year
+58097.198,DECam i,-0.021,0.17,this work,other year
+58098.258,DECam r,-0.065,0.093,this work,other year
+58100.246,DECam g,-0.03,0.161,this work,other year
+58127.175,DECam g,0.014,0.054,this work,other year
+58156.098,DECam g,-0.06,0.076,this work,other year
+58413.338,DECam z,0.292,0.35,this work,other year
+58449.254,DECam i,-0.101,0.17,this work,other year
+58456.053,DECam r,0.136,0.096,this work,other year
+58456.054,DECam g,-0.193,0.104,this work,other year
