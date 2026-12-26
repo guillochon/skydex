@@ -28,8 +28,14 @@ def asassn(b):
 def ps1():
     p=pd.read_csv('raw/ps1_det.csv'); p=p[(p.psfFlux>0)&(p.psfQfPerfect>.95)]
     d=pd.DataFrame(dict(t=bjd(p.obsTime.values+2400000.5),m=-2.5*np.log10(p.psfFlux)+8.9,e=.02,g=p.filterID.map(dict(zip(range(1,6),'grizy'))),info=p.infoFlag)); return d
+# DASCH DR7 times these two plates with the longitude of Bloemfontein, but the logbook places the telescope at Arequipa.
+# {plate: DASCH mid-exposure JD}. Add 390.7 min (the difference in longitude), only while the archive still serves the old time.
+MF1926={10116:2424622.223045,10124:2424623.220234}; SHIFT=390.7/1440
+def fix1926(d):
+    old=d.plate_number.map(MF1926); k=(d.series=='mf')&((d.date_jd-old).abs()<.01); d=d.copy(); d.loc[k,'date_jd']+=SHIFT
+    return d
 def dasch(fn='raw/dasch_apass_406541342104538.json'):
-    d=pd.read_csv(io.StringIO('\n'.join(json.load(open(fn))))); d=d[(d.magcal_magdep<30)]
+    d=pd.read_csv(io.StringIO('\n'.join(json.load(open(fn))))); d=fix1926(d[(d.magcal_magdep<30)])
     d=d.assign(t=bjd(d.date_jd.values),m=d.magcal_magdep,e=d.magcal_local_rms,g=d.series); return d
 def X(t,P,nh,base=1):
     a=2*np.pi*(np.asarray(t)-T0)/P; k=np.arange(1,nh+1); return np.c_[np.cos(a[:,None]*k),np.sin(a[:,None]*k)]
