@@ -1,0 +1,101 @@
+## dips.py fits
+109-day: k 0.1048 +- 0.0032 (light of neighbours not removed)  b 0.10  T14 7.58 +- 0.17 h  resamples 72
+   mid-times ['1522.8581+-0.0056', '2286.0572+-0.0030', '4357.7693+-0.0052']
+   S8 alone: k 0.1099 T14 7.76 h tc 1522.8607
+   S36 alone: k 0.1061 T14 7.66 h tc 2286.0596
+   S110 alone: k 0.0999 T14 7.27 h tc 4357.7657
+second set: k 0.0908 +- 0.0045 (light of neighbours not removed)  b 0.21  T14 6.59 +- 0.23 h  resamples 54
+   mid-times ['1566.2682+-0.0071', '3746.7249+-0.0076', '4369.6571+-0.0077']
+   S9 alone: k 0.0884 T14 7.64 h tc 1566.2529
+   S89 alone: k 0.0936 T14 6.75 h tc 3746.7288
+   S110 alone: k 0.0989 T14 7.39 h tc 4369.6721
+   311-day unit 311.4877; middle dip is 62 +- 14 min late
+radius ratio second/109-day 0.866 +- 0.050 -> 0.72 Rjup for 0.83 Rjup
+
+## dips.py scan
+scatter of all box depths 0.97 ppt
+deepest dips
+  S35 2266.40  25.8 +- 1.9
+  S8 1522.87  13.7 +- 0.8
+  S36 2286.07  12.7 +- 0.8
+  S111 4377.67  10.9 +- 2.6
+  S110 4369.68  10.4 +- 1.0
+  S110 4357.77  10.4 +- 0.9
+  S89 3746.73  9.5 +- 0.8
+  S9 1566.28  7.6 +- 0.6
+  S35 2255.51  5.8 +- 1.1
+strongest brightenings
+  S8 1535.35  -13.8 +- 1.9
+  S35 2266.85  -13.1 +- 3.1
+  S111 4378.18  -12.4 +- 1.9
+  S35 2266.04  -9.1 +- 2.9
+  S36 2285.77  -6.1 +- 1.5
+  S110 4369.38  -5.9 +- 1.2
+  S8 1523.32  -5.8 +- 1.6
+  S36 2294.11  -5.6 +- 1.2
+  S36 2286.34  -5.2 +- 1.5
+
+## dips.py aliases
+period; box depth at every other predicted time (ppt)
+P 311.488  missing-transit significance max 0.0 sigma []
+P 155.744  missing-transit significance max 0.0 sigma []
+P 103.829  missing-transit significance max 0.0 sigma ['S36 2293.08 gap']
+P 77.872  missing-transit significance max 0.0 sigma ['S35 2267.12 gap']
+P 62.298  missing-transit significance max 6.7 sigma ['S62 2999.12 1.3+-0.7']
+P 51.915  missing-transit significance max 0.0 sigma ['S36 2293.08 gap']
+P 44.498  missing-transit significance max 8.4 sigma ['S8 1521.77 -0.9+-0.8', 'S35 2278.24 0.9+-0.7', 'S62 2990.22 -0.5+-0.8']
+P 38.936  missing-transit significance max 7.5 sigma ['S8 1527.33 0.1+-0.8', 'S35 2267.12 gap', 'S62 3006.90 1.9+-0.9']
+P 34.610  missing-transit significance max 8.3 sigma ['S8 1531.66 gap', 'S35 2258.47 -0.6+-0.7', 'S36 2293.08 gap']
+P 31.149  missing-transit significance max 8.4 sigma ['S8 1535.12 gap', 'S36 2282.69 -0.3+-0.6', 'S62 2999.12 1.3+-0.7']
+P 28.317  missing-transit significance max 7.6 sigma ['S8 1537.95 0.6+-0.7', 'S35 2274.20 2.5+-0.8', 'S36 2302.51 0.5+-0.8', 'S62 3010.44 0.2+-0.7', 'S89 3718.37 gap']
+P 25.957  missing-transit significance max 8.6 sigma ['S8 1540.31 -1.5+-0.8', 'S35 2267.12 gap', 'S36 2293.08 gap', 'S62 2993.92 -0.1+-0.7', 'S89 3720.73 0.6+-0.7']
+P 23.961  missing-transit significance max 9.4 sigma ['S8 1518.35 1.0+-1.0', 'S35 2261.13 -0.5+-0.8', 'S36 2285.09 -0.2+-0.9', 'S62 3003.91 -1.0+-0.7', 'S89 3722.73 -1.7+-0.7', 'S110 4345.70 gap']
+P 22.249  missing-transit significance max 8.4 sigma ['S8 1521.77 -0.9+-0.8', 'S9 1544.02 gap', 'S35 2255.99 -0.8+-0.8', 'S35 2278.24 0.9+-0.7', 'S36 2300.49 1.0+-0.9', 'S62 2990.22 -0.5+-0.8']
+P 20.766  missing-transit significance max 8.8 sigma ['S8 1524.74 0.1+-0.7', 'S9 1545.50 1.5+-0.7', 'S35 2272.31 0.0+-0.6', 'S36 2293.08 gap', 'S62 2999.12 1.3+-0.7', 'S89 3725.92 1.4+-0.9']
+P 19.468  missing-transit significance max 8.0 sigma ['S8 1527.33 0.1+-0.8', 'S9 1546.80 0.3+-0.7', 'S35 2267.12 gap', 'S36 2286.59 -3.4+-1.6', 'S62 3006.90 1.9+-0.9', 'S89 3727.22 0.8+-0.8']
+P 18.323  missing-transit significance max 8.7 sigma ['S8 1529.62 gap', 'S9 1547.95 -0.3+-0.7', 'S35 2262.54 -0.3+-0.7', 'S36 2299.18 -0.9+-1.0', 'S62 2995.45 -0.5+-0.7', 'S62 3013.77 -0.9+-0.7']
+P 17.305  missing-transit significance max 8.6 sigma ['S8 1531.66 gap', 'S9 1548.97 -0.2+-0.6', 'S35 2258.47 -0.6+-0.7', 'S35 2275.77 0.3+-0.8', 'S36 2293.08 gap', 'S62 3002.58 2.8+-0.8']
+P 16.394  missing-transit significance max 9.3 sigma ['S8 1533.48 gap', 'S9 1549.88 0.1+-0.6', 'S35 2271.22 gap', 'S36 2287.61 1.2+-0.7', 'S36 2304.01 -0.0+-0.8', 'S62 2992.56 0.3+-0.7']
+P 15.574  missing-transit significance max 8.9 sigma ['S8 1519.55 0.5+-0.7', 'S8 1535.12 gap', 'S9 1550.70 -0.5+-0.6', 'S35 2267.12 gap', 'S36 2282.69 -0.3+-0.6', 'S36 2298.27 -0.1+-0.7']
+P 14.833  missing-transit significance max 8.4 sigma ['S8 1521.77 -0.9+-0.8', 'S8 1536.60 -0.5+-1.0', 'S9 1551.44 -0.0+-0.6', 'S35 2263.41 1.0+-0.7', 'S35 2278.24 0.9+-0.7', 'S36 2293.08 gap']
+P 14.159  missing-transit significance max 9.5 sigma ['S8 1523.79 2.8+-1.1', 'S8 1537.95 0.6+-0.7', 'S9 1552.11 -1.2+-0.6', 'S35 2260.04 1.5+-0.8', 'S35 2274.20 2.5+-0.8', 'S36 2288.36 0.6+-0.7']
+P 13.543  missing-transit significance max 9.1 sigma ['S8 1525.64 -0.3+-0.7', 'S8 1539.18 1.4+-0.8', 'S9 1552.73 -0.5+-0.7', 'S35 2256.96 -0.3+-0.7', 'S35 2270.50 gap', 'S36 2284.05 -1.1+-0.7']
+P 12.979  missing-transit significance max 8.8 sigma ['S8 1527.33 0.1+-0.8', 'S8 1540.31 -1.5+-0.8', 'S9 1553.29 0.9+-0.6', 'S35 2267.12 gap', 'S36 2293.08 gap', 'S62 2993.92 -0.1+-0.7']
+P 12.460  missing-transit significance max 9.5 sigma ['S8 1528.89 gap', 'S8 1541.35 0.5+-0.8', 'S9 1553.81 -0.8+-0.6', 'S35 2264.00 1.0+-0.7', 'S35 2276.46 0.7+-0.7', 'S36 2288.92 -0.4+-0.6']
+P 11.980  missing-transit significance max 9.5 sigma ['S8 1518.35 1.0+-1.0', 'S8 1530.33 gap', 'S9 1554.29 0.4+-0.6', 'S35 2261.13 -0.5+-0.8', 'S35 2273.11 -1.4+-0.6', 'S36 2285.09 -0.2+-0.9']
+chance that a random middle dip fits any common period of 51.9 d or more within 63 min: 2.94%
+
+## dips.py duration
+P 311.49  longest possible 10.85 h, observed 6.59 h, excess -10.0 sigma
+P 155.74  longest possible 8.61 h, observed 6.59 h, excess -5.2 sigma
+P 103.83  longest possible 7.52 h, observed 6.59 h, excess -2.5 sigma
+P 77.87  longest possible 6.84 h, observed 6.59 h, excess -0.7 sigma
+P 62.30  longest possible 6.35 h, observed 6.59 h, excess 0.7 sigma
+P 51.91  longest possible 5.97 h, observed 6.59 h, excess 1.8 sigma
+P 44.50  longest possible 5.67 h, observed 6.59 h, excess 2.7 sigma
+P 38.94  longest possible 5.43 h, observed 6.59 h, excess 3.4 sigma
+P 34.61  longest possible 5.22 h, observed 6.59 h, excess 4.0 sigma
+
+## dips.py images
+S8 1522.86  peak/noise 13.0  offset from star 2.6 arcsec
+S36 2286.06  peak/noise 5.5  offset from star 2.6 arcsec
+S110 4357.77  peak/noise 15.2  offset from star 3.3 arcsec
+S9 1566.27  peak/noise 5.1  offset from star 0.9 arcsec
+S89 3746.73  peak/noise 6.1  offset from star 1.0 arcsec
+S110 4369.66  peak/noise 8.8  offset from star 2.5 arcsec
+
+## dips.py neighbours
+S8 1522.86  star 13.1+-0.8 ppt | nearby peaks ['0.5+-1.2', '5.6+-1.3']
+S36 2286.06  star 12.7+-0.8 ppt | nearby peaks ['-1.0+-1.2', '0.1+-0.9']
+S110 4357.77  star 10.4+-0.9 ppt | nearby peaks ['-4.9+-2.0', '-5.3+-1.8', '1.5+-0.9', '-1.8+-1.4']
+S9 1566.27  star 7.7+-0.6 ppt | nearby peaks ['-4.1+-1.3', '-5.4+-1.1', '-1.9+-1.1']
+S89 3746.73  star 9.5+-0.8 ppt | nearby peaks ['0.5+-1.6', '-0.8+-1.1', '2.3+-5.2']
+S110 4369.66  star 10.2+-0.9 ppt | nearby peaks ['-1.2+-2.2', '-4.4+-1.9', '-7.6+-1.4', '-1.0+-1.6']
+
+## timing_shifts.py
+P_B=311.49 ratio 2.8568: ['e=0.00 A 23 B 14 min', 'e=0.05 A 70 B 179 min', 'e=0.10 A 183 B 338 min']
+P_B=155.74 ratio 1.4284: ['e=0.00 A 1444 B 2254 min', 'e=0.05 A 36210 B 57926 min', 'e=0.10 A 71864 B 92231 min']
+P_B=103.83 ratio 1.0501: ['e=0.00 A 72668 B 67127 min', 'e=0.05 A 23263 B 30483 min', 'e=0.10 A 11542 B 14342 min']
+P_B=77.87 ratio 1.4002: ['e=0.00 A 1079 B 1194 min', 'e=0.05 A 35051 B 78542 min', 'e=0.10 A 65924 B 66272 min']
+P_B=62.30 ratio 1.7502: ['e=0.00 A 134 B 189 min', 'e=0.05 A 661 B 591 min', 'e=0.10 A 6255 B 5502 min']
+P_B=51.91 ratio 2.1003: ['e=0.00 A 53 B 161 min', 'e=0.05 A 619 B 564 min', 'e=0.10 A 818 B 626 min']
